@@ -91,6 +91,10 @@ def draw_prop(c, T, p, lt, dur, pr):
     y = py - pr.get('rise', 0) * lt + pr.get('bob', 0) * math.sin(T * 3)
     c.save(); c.translate(px, y); c.rotate(pr.get('r', 0)); sc = pr.get('s', 1.0) * ap; c.scale(sc, sc)
     col = pr.get('col', (1, 0.4, 0.4))
+    if STYLE == 'blox':
+        import blox
+        if k in blox.BLOCK_PROPS:
+            blox.prop(c, T, k, pr, col); c.restore(); return
     if k == 'plate':
         c.save(); c.scale(1, 0.3); circle(c, 0, 0, 90, (0.96, 0.96, 0.98)); circle(c, 0, 0, 70, (0.88, 0.9, 0.95)); c.restore()
     elif k == 'cookies':

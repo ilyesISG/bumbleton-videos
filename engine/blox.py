@@ -267,6 +267,78 @@ def avatar(c, x, y, s=1.0, shirt=(0.2, 0.5, 0.9), pants=(0.2, 0.2, 0.4), skin=(1
 
 # ------------------------------------------------------------------ post (numpy/OpenCV on the BGRA frame)
 _mask = None
+# ------------------------------------------------------------------ props (same placement as lib draw_prop)
+BLOCK_PROPS = {'plate', 'cookies', 'crumbs', 'lantern', 'gift', 'hat', 'bread', 'flour', 'puppy', 'purse', 'cake', 'note', 'ladder', 'trophy'}
+
+
+def shadow(c, w):
+    c.save(); c.translate(0, 8); c.scale(1, 0.22); circle(c, 0, 0, w, (0, 0, 0), 0.28); c.restore()
+
+
+def prop(c, T, k, pr, col):
+    """Block-style props. Called with the origin at the prop position (engine already translated/scaled)."""
+    if k == 'plate':
+        shadow(c, 100); cube(c, -90, -12, 180, 18, 14, (0.96, 0.96, 0.98), r=6)
+    elif k == 'cookies':
+        shadow(c, 100); cube(c, -90, -12, 180, 18, 14, (0.96, 0.96, 0.98), r=6)
+        for dx, dy in ((-52, -42), (0, -52), (52, -42), (-24, -84), (26, -86)):
+            cube(c, dx - 26, dy - 20, 52, 38, 12, (0.8, 0.54, 0.26), r=14)
+            for cx_, cy_ in ((-10, -8), (8, 0), (-2, 8)): c.rectangle(dx + cx_ - 3, dy + cy_ - 14, 7, 7); c.set_source_rgb(0.3, 0.17, 0.08); c.fill()
+    elif k == 'crumbs':
+        for i in range(pr.get('n', 8)): cube(c, i * 46, (i % 2) * 9, 12, 12, 6, (0.72, 0.46, 0.2), r=3, edge=False)
+    elif k == 'lantern':
+        for r_, a in ((120, 0.08), (86, 0.14), (58, 0.22)): circle(c, 0, 0, r_, (1, 0.8, 0.4), a)
+        cube(c, -38, -50, 76, 96, 30, (1, 0.62, 0.2), r=10)
+        cube(c, -22, -34, 44, 64, 4, (1, 0.92, 0.55), r=8, edge=False)
+        cube(c, -44, -66, 88, 18, 34, (0.42, 0.22, 0.09), r=6); cube(c, -44, 44, 88, 18, 34, (0.42, 0.22, 0.09), r=6)
+    elif k == 'trophy':
+        shadow(c, 70); cube(c, -52, 8, 104, 30, 36, (0.62, 0.42, 0.12), r=6)
+        cube(c, -12, -28, 24, 40, 10, (1, 0.8, 0.2), r=4); cube(c, -46, -108, 92, 82, 36, (1, 0.8, 0.2), r=12)
+    elif k == 'gift':
+        shadow(c, 80); cube(c, -50, -100, 100, 100, 44, col, r=8)
+        c.rectangle(-8, -100, 16, 100); c.set_source_rgb(1, 0.9, 0.3); c.fill()
+        cube(c, -50, -62, 100, 16, 0, (1, 0.9, 0.3), r=0, edge=False)
+        cube(c, -34, -126, 30, 26, 10, (1, 0.9, 0.3), r=8); cube(c, 4, -126, 30, 26, 10, (1, 0.9, 0.3), r=8)
+    elif k == 'hat':
+        shadow(c, 100); cube(c, -92, -22, 184, 22, 40, (0.1, 0.1, 0.13), r=6); cube(c, -58, -142, 116, 124, 34, (0.12, 0.12, 0.16), r=8)
+        cube(c, -58, -56, 116, 26, 34, (0.85, 0.15, 0.2), r=3)
+    elif k == 'bread':
+        shadow(c, 90); cube(c, -80, -40, 160, 70, 36, (0.88, 0.6, 0.28), r=30)
+        for dx in (-40, 0, 40): c.move_to(dx - 8, -26); c.line_to(dx + 8, 4); c.set_source_rgb(0.5, 0.3, 0.12); c.set_line_width(6); c.stroke()
+    elif k == 'flour':
+        shadow(c, 70); cube(c, -52, -86, 104, 130, 36, (0.95, 0.93, 0.85), r=14); text(c, 'FLOUR', 0, -18, 28, (0.45, 0.35, 0.25))
+    elif k == 'puppy':
+        wag = 0.5 * math.sin(T * 14); body = (0.88, 0.64, 0.36); dark = (0.6, 0.4, 0.2)
+        shadow(c, 100)
+        c.save(); c.translate(-72, -44); c.rotate(-0.6 + wag); cube(c, -9, -54, 18, 58, 8, body, r=6); c.restore()
+        cube(c, -76, -62, 150, 70, 38, body, r=18)
+        for dx in (-62, 22): cube(c, dx, 0, 26, 46, 16, sh(body, 0.9), r=6)
+        cube(c, 38, -112, 78, 70, 42, body, r=16)
+        cube(c, 22, -116, 22, 50, 10, dark, r=8); cube(c, 112, -112, 22, 46, 10, dark, r=8)
+        cube(c, 82, -82, 40, 28, 10, (0.96, 0.84, 0.62), r=10)
+        for ex in (60, 94): c.rectangle(ex, -96, 9, 12); c.set_source_rgb(0.08, 0.08, 0.1); c.fill()
+        c.rectangle(114, -78, 14, 12); c.set_source_rgb(0.08, 0.08, 0.1); c.fill()
+    elif k == 'purse':
+        shadow(c, 80); cube(c, -50, -56, 100, 74, 36, (0.58, 0.36, 0.18), r=18)
+        cube(c, -34, -76, 68, 24, 30, (0.46, 0.28, 0.14), r=10)
+        for dx, dy in ((-66, 6), (-92, 18), (72, 12)): cube(c, dx - 14, dy - 14, 28, 28, 6, (1, 0.82, 0.2), r=14)
+    elif k == 'cake':
+        shadow(c, 110)
+        if pr.get('fallen'):
+            cube(c, -84, -30, 168, 44, 44, (0.96, 0.76, 0.82), r=16); cube(c, 24, -52, 36, 28, 14, (0.9, 0.2, 0.3), r=14)
+        else:
+            cube(c, -84, -34, 168, 58, 56, (0.86, 0.6, 0.35), r=10); cube(c, -60, -84, 120, 52, 44, (0.97, 0.78, 0.84), r=10)
+            cube(c, -14, -112, 28, 28, 12, (0.9, 0.2, 0.3), r=14); cube(c, -4, -146, 8, 34, 4, (1, 0.9, 0.5), r=2, edge=False)
+            c.save(); c.translate(0, -154); circle(c, 0, 0, 14 + 3 * math.sin(T * 12), (1, 0.75, 0.2), 0.9); c.restore()
+    elif k == 'note':
+        shadow(c, 70); cube(c, -60, -82, 120, 150, 14, (0.98, 0.97, 0.9), r=6)
+        for i in range(5): c.move_to(-44, -52 + i * 28); c.line_to(44, -52 + i * 28); c.set_source_rgb(0.7, 0.75, 0.9); c.set_line_width(3); c.stroke()
+    elif k == 'ladder':
+        h = pr.get('h', 300)
+        for dx in (-40, 40): cube(c, dx - 8, -h, 16, h, 14, (0.58, 0.4, 0.2), r=3)
+        for i in range(1, 6): cube(c, -40, -i * h / 6, 80, 12, 10, (0.58, 0.4, 0.2), r=2)
+
+
 def post(frame):
     """frame: HxWx4 uint8 (BGRA). Adds warm grade, soft bloom and vignette."""
     import cv2, numpy as np
