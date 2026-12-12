@@ -1,0 +1,404 @@
+{
+ "id": "ep03_green",
+ "badge": "EP 3",
+ "world": "park",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Be Kind!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "green": [
+   0.4,
+   1,
+   0.5
+  ],
+  "kind": [
+   0.4,
+   1,
+   0.5
+  ],
+  "kindness": [
+   0.4,
+   1,
+   0.5
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "In Name Tag Town, a tag can turn green. But only for one special reason.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 420,
+     "emo": "talk"
+    },
+    {
+     "c": "mia",
+     "x": 700,
+     "emo": "idle",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.8,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "wren",
+   "text": "Wren was new in town. She stood alone by the bench, and nobody had asked her to play.",
+   "mood": "dark",
+   "bg": "day",
+   "cam": [
+    900,
+    1,
+    1100,
+    1.15
+   ],
+   "actors": [
+    {
+     "c": "wren",
+     "x": 1330,
+     "emo": "sad",
+     "look": -1
+    },
+    {
+     "c": "pip",
+     "x": 320,
+     "emo": "jump"
+    },
+    {
+     "c": "leo",
+     "x": 470,
+     "emo": "jump"
+    },
+    {
+     "c": "sam",
+     "x": 620,
+     "emo": "jump"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "sad"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "pip",
+   "text": "Pip noticed. His game of tag was going great, and he was winning.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    600,
+    1,
+    500,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 520,
+     "emo": "jump"
+    },
+    {
+     "c": "leo",
+     "x": 330,
+     "emo": "jump"
+    },
+    {
+     "c": "sam",
+     "x": 700,
+     "emo": "jump"
+    },
+    {
+     "c": "wren",
+     "x": 1330,
+     "emo": "sad",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "walk",
+   "text": "He could have kept playing. Instead, he walked over and said, want to join us?",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    1000,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": [
+      500,
+      1160
+     ],
+     "mv": [
+      0,
+      0.5
+     ],
+     "emo": "talk",
+     "talk_t": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "c": "wren",
+     "x": 1330,
+     "emo": "sad",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.62,
+     "kind": "pop"
+    }
+   ],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 1160,
+     "y": 560,
+     "s": "Want to join us?",
+     "size": 42,
+     "t": [
+      0.62,
+      0.98
+     ],
+     "tail": 1160
+    }
+   ]
+  },
+  {
+   "id": "smile",
+   "text": "Wren smiled so wide. And the whole group made room for her.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    1000,
+    1,
+    1000,
+    1.15
+   ],
+   "actors": [
+    {
+     "c": "wren",
+     "x": 1230,
+     "emo": "cheer"
+    },
+    {
+     "c": "pip",
+     "x": 1090,
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 880,
+     "emo": "cheer"
+    },
+    {
+     "c": "sam",
+     "x": 760,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.3,
+    1000
+   ]
+  },
+  {
+   "id": "green",
+   "text": "Then something magical happened. Pip's tag began to glow green.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    1000,
+    1,
+    1000,
+    1.5
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 1000,
+     "tag": "white",
+     "tag_at": [
+      0.55,
+      "green"
+     ],
+     "emo": "grin",
+     "ts": 1.2
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.55,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.55,
+    "green"
+   ]
+  },
+  {
+   "id": "mia",
+   "text": "Soon Mia's tag turned green too, because she shared her cookies with Wren.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    880,
+    1,
+    880,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 760,
+     "emo": "hold",
+     "tag": "white",
+     "tag_at": [
+      0.6,
+      "green"
+     ]
+    },
+    {
+     "c": "wren",
+     "x": 1020,
+     "emo": "grin",
+     "tag": "white",
+     "tag_at": [
+      0.8,
+      "green"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "cookies",
+     "x": 890,
+     "y": 1000,
+     "t": [
+      0.1,
+      1
+     ],
+     "s": 0.8,
+     "bob": 4
+    }
+   ],
+   "events": [
+    {
+     "at": 0.6,
+     "kind": "chime"
+    },
+    {
+     "at": 0.8,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.6,
+    "green"
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Green tags are for kind hearts. Who will you invite today? Follow for tomorrow's story.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    900,
+    1,
+    900,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 480,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "mia",
+     "x": 640,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "wren",
+     "x": 800,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "leo",
+     "x": 960,
+     "emo": "cheer"
+    },
+    {
+     "c": "sam",
+     "x": 1120,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    800
+   ]
+  }
+ ]
+}

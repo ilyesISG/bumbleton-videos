@@ -1,0 +1,347 @@
+{
+ "id": "ep14_zed",
+ "badge": "EP 14",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Second Chances!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "chance": [
+   1,
+   0.82,
+   0.2
+  ],
+  "chances": [
+   1,
+   0.82,
+   0.2
+  ],
+  "truth": [
+   1,
+   0.82,
+   0.2
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "After the big trick, Zed was all alone. Nobody in town would sit with him.",
+   "mood": "dark",
+   "bg": "day",
+   "cam": [
+    1000,
+    1,
+    1100,
+    1.15
+   ],
+   "actors": [
+    {
+     "c": "zed",
+     "x": 1330,
+     "emo": "sad",
+     "tag": "red",
+     "look": -1
+    },
+    {
+     "c": "pip",
+     "x": 360,
+     "emo": "idle"
+    },
+    {
+     "c": "mia",
+     "x": 520,
+     "emo": "idle"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "sad"
+    }
+   ],
+   "pause": 0.45,
+   "world": "park"
+  },
+  {
+   "id": "pip",
+   "text": "But Pip remembered something. Everyone deserves a chance to do better.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "think"
+    },
+    {
+     "c": "mia",
+     "x": 760,
+     "emo": "idle",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "world": "park"
+  },
+  {
+   "id": "walk",
+   "text": "So he walked over and said, Zed, do you want to help us build the lantern stand?",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    800,
+    1,
+    1000,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": [
+      480,
+      1100
+     ],
+     "mv": [
+      0,
+      0.5
+     ],
+     "emo": "talk",
+     "talk_t": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "c": "zed",
+     "x": 1330,
+     "emo": "shock",
+     "tag": "red",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "world": "park"
+  },
+  {
+   "id": "zed",
+   "text": "Zed blinked. Really? After everything I did? Yes, said Pip. If you promise to tell the truth.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    1200,
+    1,
+    1200,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "zed",
+     "x": 1330,
+     "emo": "talk",
+     "tag": "red",
+     "talk_t": [
+      0.1,
+      0.6
+     ],
+     "look": -1
+    },
+    {
+     "c": "pip",
+     "x": 1100,
+     "emo": "talk",
+     "talk_t": [
+      0.6,
+      1
+     ]
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "world": "park"
+  },
+  {
+   "id": "build",
+   "text": "Zed worked harder than anyone. He carried boards, he painted signs, and he said sorry to everyone.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    700,
+    1.15
+   ],
+   "actors": [
+    {
+     "c": "zed",
+     "x": 520,
+     "emo": "jump",
+     "tag": "red"
+    },
+    {
+     "c": "pip",
+     "x": 720,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 920,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "world": "park"
+  },
+  {
+   "id": "town",
+   "text": "Day by day, the town started to believe him again.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    600,
+    1,
+    600,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "zed",
+     "x": 600,
+     "tag": "red",
+     "tag_at": [
+      0.6,
+      "white"
+     ],
+     "emo": "grin"
+    },
+    {
+     "c": "leo",
+     "x": 380,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 820,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.6,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45,
+   "world": "park",
+   "flash": [
+    0.6,
+    "white"
+   ]
+  },
+  {
+   "id": "green",
+   "text": "And one morning, Zed's tag turned green, for the first time ever.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.4
+   ],
+   "actors": [
+    {
+     "c": "zed",
+     "x": 560,
+     "tag": "white",
+     "tag_at": [
+      0.5,
+      "green"
+     ],
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "world": "park",
+   "flash": [
+    0.5,
+    "green"
+   ],
+   "confetti": [
+    0.5,
+    560
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Everyone can change. Be kind and give second chances. Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "zed",
+     "x": 420,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "pip",
+     "x": 620,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 820,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "world": "park",
+   "confetti": [
+    0.1,
+    560
+   ]
+  }
+ ],
+ "world": "park"
+}

@@ -1,0 +1,478 @@
+{
+ "id": "ep15_thanks",
+ "badge": "EP 15",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Say Thank You!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "thank": [
+   0.4,
+   1,
+   0.5
+  ],
+  "grateful": [
+   0.4,
+   1,
+   0.5
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "In Name Tag Town, there's a special day called Thank You Day.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 420,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 700,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.4,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.4,
+    560
+   ]
+  },
+  {
+   "id": "rule",
+   "text": "The rule is simple. Everyone thanks one person, and tells them why.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 420,
+     "emo": "talk",
+     "talk_t": [
+      0.2,
+      1
+     ]
+    },
+    {
+     "c": "mia",
+     "x": 700,
+     "emo": "idle",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "baker",
+   "text": "Pip walked up to the baker. Thank you for the warm bread every morning.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": [
+      380,
+      520
+     ],
+     "mv": [
+      0,
+      0.3
+     ],
+     "emo": "talk",
+     "talk_t": [
+      0.4,
+      1
+     ]
+    },
+    {
+     "c": "baker",
+     "x": 760,
+     "emo": "grin"
+    }
+   ],
+   "props": [
+    {
+     "k": "bread",
+     "x": 700,
+     "y": 1000,
+     "t": [
+      0.3,
+      1
+     ],
+     "s": 0.8,
+     "bob": 4
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "mayor",
+   "text": "Mia thanked Mayor Block, for always keeping the town safe.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": [
+      380,
+      520
+     ],
+     "mv": [
+      0,
+      0.3
+     ],
+     "emo": "talk",
+     "talk_t": [
+      0.4,
+      1
+     ]
+    },
+    {
+     "c": "mayor",
+     "x": 760,
+     "emo": "grin"
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 760,
+     "y": 760,
+     "t": [
+      0.6,
+      1
+     ],
+     "s": 0.8,
+     "col": [
+      1,
+      0.4,
+      0.5
+     ],
+     "bob": 6
+    }
+   ],
+   "events": [
+    {
+     "at": 0.6,
+     "kind": "pop"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "cry",
+   "text": "The baker wiped a happy tear. The mayor blushed under his big top hat.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.3
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 380,
+     "emo": "grin"
+    },
+    {
+     "c": "mayor",
+     "x": 740,
+     "emo": "grin"
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 380,
+     "y": 800,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.7,
+     "col": [
+      1,
+      0.4,
+      0.5
+     ],
+     "bob": 6
+    },
+    {
+     "k": "heart",
+     "x": 740,
+     "y": 760,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.7,
+     "col": [
+      1,
+      0.4,
+      0.5
+     ],
+     "bob": 6
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "gift",
+   "text": "Soon the whole town was saying thank you, and giving little hugs.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 260,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 420,
+     "emo": "cheer"
+    },
+    {
+     "c": "baker",
+     "x": 600,
+     "emo": "cheer"
+    },
+    {
+     "c": "mayor",
+     "x": 770,
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 940,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "heart",
+     "x": 500,
+     "y": 700,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.8,
+     "col": [
+      1,
+      0.4,
+      0.5
+     ],
+     "bob": 6
+    },
+    {
+     "k": "gift",
+     "x": 850,
+     "y": 1000,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.8,
+     "col": [
+      0.4,
+      0.7,
+      1
+     ]
+    }
+   ],
+   "events": [],
+   "pause": 0.45,
+   "confetti": [
+    0.2,
+    560
+   ]
+  },
+  {
+   "id": "green",
+   "text": "Every tag in town turned green at the very same moment.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 260,
+     "tag": "white",
+     "tag_at": [
+      0.3,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 420,
+     "tag": "white",
+     "tag_at": [
+      0.4,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "baker",
+     "x": 600,
+     "tag": "white",
+     "tag_at": [
+      0.5,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "mayor",
+     "x": 770,
+     "tag": "white",
+     "tag_at": [
+      0.6,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 940,
+     "tag": "white",
+     "tag_at": [
+      0.7,
+      "green"
+     ],
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "chime"
+    },
+    {
+     "at": 0.5,
+     "kind": "chime"
+    },
+    {
+     "at": 0.7,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.7,
+    "green"
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Who will you thank today? Say it out loud. Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 320,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "mia",
+     "x": 500,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "baker",
+     "x": 700,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "mayor",
+     "x": 890,
+     "emo": "cheer",
+     "tag": "green"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    560
+   ]
+  }
+ ]
+}

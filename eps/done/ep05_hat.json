@@ -1,0 +1,467 @@
+{
+ "id": "ep05_hat",
+ "badge": "EP 5",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 112,
+ "mood": "bright",
+ "end": {
+  "big": "Teamwork!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "together": [
+   1,
+   0.82,
+   0.2
+  ],
+  "teamwork": [
+   1,
+   0.82,
+   0.2
+  ],
+  "team": [
+   1,
+   0.82,
+   0.2
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "One windy morning, a big gust blew away Mayor Block's tall top hat!",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    1900,
+    1,
+    1900,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "mayor",
+     "x": 1800,
+     "emo": "shock",
+     "look": 1
+    },
+    {
+     "c": "pip",
+     "x": 1560,
+     "emo": "idle"
+    },
+    {
+     "c": "mia",
+     "x": 1980,
+     "emo": "idle"
+    }
+   ],
+   "props": [
+    {
+     "k": "hat",
+     "x": 1850,
+     "y": 980,
+     "t": [
+      0,
+      1
+     ],
+     "to": [
+      2100,
+      520
+     ],
+     "mv": [
+      0.3,
+      1
+     ],
+     "s": 1.0,
+     "pop": 0,
+     "r": 0.4
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "whoosh"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "tower",
+   "text": "It landed at the very top of the clock tower. Way, way up high.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    1900,
+    1.0,
+    2000,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "mayor",
+     "x": 1750,
+     "emo": "sad",
+     "look": 1
+    },
+    {
+     "c": "pip",
+     "x": 1900,
+     "emo": "think",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "hat",
+     "x": 2090,
+     "y": 440,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.1,
+     "pop": 0,
+     "bob": 0
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "sad"
+    }
+   ],
+   "pause": 0.45,
+   "cy": 800
+  },
+  {
+   "id": "fail",
+   "text": "Pip jumped for it. Too high! Mia tried to climb. Too slippery!",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    1900,
+    1,
+    1900,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 1700,
+     "emo": "jump",
+     "look": 1
+    },
+    {
+     "c": "mia",
+     "x": 1930,
+     "emo": "shock",
+     "look": 1,
+     "y": [
+      1240,
+      1180
+     ]
+    },
+    {
+     "c": "mayor",
+     "x": 1500,
+     "emo": "sad",
+     "look": 1
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "boing"
+    },
+    {
+     "at": 0.7,
+     "kind": "buzz"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "idea",
+   "text": "Then Leo said, what if we work together?",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    1750,
+    1,
+    1750,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 1750,
+     "emo": "point",
+     "talk_t": [
+      0,
+      0.9
+     ],
+     "tag": "gold"
+    },
+    {
+     "c": "pip",
+     "x": 1550,
+     "emo": "think"
+    },
+    {
+     "c": "mia",
+     "x": 1950,
+     "emo": "think"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.45,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 1750,
+     "y": 560,
+     "s": "Together!",
+     "size": 52,
+     "t": [
+      0.4,
+      0.95
+     ],
+     "tail": 1750
+    }
+   ]
+  },
+  {
+   "id": "ladder",
+   "text": "The baker brought a ladder. Pip held it steady. And Mia climbed up, step by step.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    1950,
+    1,
+    2000,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": [
+      1500,
+      1800
+     ],
+     "mv": [
+      0,
+      0.4
+     ],
+     "emo": "hold"
+    },
+    {
+     "c": "pip",
+     "x": 1960,
+     "emo": "hold",
+     "look": 1
+    },
+    {
+     "c": "mia",
+     "x": 2010,
+     "y": [
+      1240,
+      880
+     ],
+     "ymv": [
+      0.5,
+      0.95
+     ],
+     "emo": "grin"
+    }
+   ],
+   "props": [
+    {
+     "k": "ladder",
+     "x": 2010,
+     "y": 1260,
+     "t": [
+      0.3,
+      1
+     ],
+     "h": 380,
+     "s": 1.0
+    }
+   ],
+   "events": [],
+   "pause": 0.45,
+   "cy": 1000
+  },
+  {
+   "id": "grab",
+   "text": "Mia stretched out her hand and grabbed the hat!",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    2000,
+    1,
+    2040,
+    1.4
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 2040,
+     "y": 880,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "ladder",
+     "x": 2010,
+     "y": 1260,
+     "t": [
+      0,
+      1
+     ],
+     "h": 380,
+     "s": 1.0,
+     "pop": 0
+    },
+    {
+     "k": "hat",
+     "x": 2090,
+     "y": 440,
+     "t": [
+      0,
+      0.5
+     ],
+     "s": 1.1,
+     "pop": 0,
+     "to": [
+      2090,
+      440
+     ]
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "cy": 900,
+   "flash": [
+    0.5,
+    "gold"
+   ]
+  },
+  {
+   "id": "gold",
+   "text": "Mayor Block put it back on, and his tag turned gold, for the best team in town.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    1800,
+    1,
+    1800,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "mayor",
+     "x": 1800,
+     "tag": "white",
+     "tag_at": [
+      0.5,
+      "gold"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "pip",
+     "x": 1600,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 2000,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.5,
+    1800
+   ],
+   "flash": [
+    0.5,
+    "gold"
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Big problems get small when we work together. Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    1800,
+    1,
+    1800,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 1500,
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 1650,
+     "emo": "cheer"
+    },
+    {
+     "c": "mayor",
+     "x": 1800,
+     "emo": "cheer",
+     "tag": "gold"
+    },
+    {
+     "c": "mia",
+     "x": 1950,
+     "emo": "cheer"
+    },
+    {
+     "c": "baker",
+     "x": 2100,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    1800
+   ]
+  }
+ ]
+}

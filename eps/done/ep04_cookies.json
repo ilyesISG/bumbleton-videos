@@ -1,0 +1,435 @@
+{
+ "id": "ep04_cookies",
+ "badge": "EP 4",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 108,
+ "mood": "warm",
+ "end": {
+  "big": "Look for Clues!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "clues": [
+   1,
+   0.82,
+   0.2
+  ],
+  "clue": [
+   1,
+   0.82,
+   0.2
+  ],
+  "fair": [
+   0.4,
+   1,
+   0.5
+  ],
+  "sorry": [
+   1,
+   0.82,
+   0.2
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Someone ate every cookie in the bakery! And the crumbs led straight to Sam.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    640,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 300,
+     "emo": "shock"
+    },
+    {
+     "c": "sam",
+     "x": 760,
+     "emo": "idle",
+     "look": -1,
+     "notag": false
+    }
+   ],
+   "props": [
+    {
+     "k": "plate",
+     "x": 300,
+     "y": 1000,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0
+    },
+    {
+     "k": "crumbs",
+     "x": 360,
+     "y": 1240,
+     "t": [
+      0,
+      1
+     ],
+     "n": 9,
+     "s": 0.9
+    }
+   ],
+   "events": [
+    {
+     "at": 0.55,
+     "kind": "buzz"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.55,
+    "red"
+   ]
+  },
+  {
+   "id": "stare",
+   "text": "Everyone stared at Sam. But his tag was still white. It wasn't me, he said.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    640,
+    1,
+    640,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 360,
+     "emo": "angry",
+     "look": 1
+    },
+    {
+     "c": "leo",
+     "x": 520,
+     "emo": "angry",
+     "look": 1
+    },
+    {
+     "c": "baker",
+     "x": 260,
+     "emo": "angry",
+     "look": 1
+    },
+    {
+     "c": "sam",
+     "x": 860,
+     "emo": "talk",
+     "look": -1,
+     "talk_t": [
+      0.4,
+      0.9
+     ]
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 860,
+     "y": 560,
+     "s": "It wasn't me!",
+     "size": 44,
+     "t": [
+      0.4,
+      0.9
+     ],
+     "tail": 860
+    }
+   ]
+  },
+  {
+   "id": "mia",
+   "text": "Mia said, of course it was him! Look at those crumbs!",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    640,
+    1,
+    740,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 480,
+     "emo": "point",
+     "talk_t": [
+      0,
+      0.9
+     ]
+    },
+    {
+     "c": "sam",
+     "x": 860,
+     "emo": "sad",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "k": "crumbs",
+     "x": 800,
+     "y": 1240,
+     "t": [
+      0,
+      1
+     ],
+     "n": 4,
+     "s": 0.9
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "pip",
+   "text": "But Pip said, wait. A tag shows what we believe, so let's look for real clues.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    640,
+    1,
+    640,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 640,
+     "emo": "point",
+     "talk_t": [
+      0,
+      0.9
+     ],
+     "look": 0.5
+    },
+    {
+     "c": "sam",
+     "x": 880,
+     "emo": "sad",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.1,
+     "kind": "pop"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "follow",
+   "text": "He followed the crumbs. They didn't stop at Sam. They kept going, all the way to the back door.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    1500,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": [
+      420,
+      1300
+     ],
+     "mv": [
+      0,
+      0.85
+     ],
+     "emo": "think"
+    }
+   ],
+   "props": [
+    {
+     "k": "crumbs",
+     "x": 460,
+     "y": 1240,
+     "t": [
+      0,
+      1
+     ],
+     "n": 20,
+     "s": 1.0,
+     "pop": 0
+    }
+   ],
+   "events": [
+    {
+     "at": 0.8,
+     "kind": "whoosh"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "puppy",
+   "text": "Behind the door sat Mayor Block's puppy, with a very full tummy.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    1500,
+    1,
+    1500,
+    1.3
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 1280,
+     "emo": "shock"
+    }
+   ],
+   "props": [
+    {
+     "k": "puppy",
+     "x": 1550,
+     "y": 1200,
+     "t": [
+      0.3,
+      1
+     ],
+     "s": 1.4,
+     "bob": 3
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "boing"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.3,
+    "white"
+   ]
+  },
+  {
+   "id": "sorry",
+   "text": "Everyone said sorry to Sam. And his tag glowed green for being so patient.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    640,
+    1,
+    640,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "sam",
+     "x": 640,
+     "tag": "white",
+     "tag_at": [
+      0.6,
+      "green"
+     ],
+     "emo": "grin"
+    },
+    {
+     "c": "mia",
+     "x": 440,
+     "emo": "sad"
+    },
+    {
+     "c": "leo",
+     "x": 340,
+     "emo": "sad"
+    },
+    {
+     "c": "baker",
+     "x": 830,
+     "emo": "sad"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.6,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.6,
+    "green"
+   ],
+   "confetti": [
+    0.6,
+    640
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Don't guess. Look for clues first, and be fair. Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 250,
+     "emo": "cheer"
+    },
+    {
+     "c": "sam",
+     "x": 420,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "mia",
+     "x": 590,
+     "emo": "cheer"
+    },
+    {
+     "c": "baker",
+     "x": 760,
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 930,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    560
+   ]
+  }
+ ]
+}

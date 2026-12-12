@@ -1,0 +1,376 @@
+{
+ "id": "ep10_turns",
+ "badge": "EP 10",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Take Turns!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "kind": [
+   0.4,
+   1,
+   0.5
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "There was only one swing left in the park. And two kids wanted it.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    500,
+    1,
+    500,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 250,
+     "emo": "jump"
+    },
+    {
+     "c": "sam",
+     "x": 760,
+     "emo": "jump",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "world": "park"
+  },
+  {
+   "id": "grab",
+   "text": "Mine! said Leo. No, mine! said Sam. They both grabbed the rope.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    500,
+    1,
+    500,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 380,
+     "emo": "angry"
+    },
+    {
+     "c": "sam",
+     "x": 640,
+     "emo": "angry",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.45,
+     "kind": "buzz"
+    }
+   ],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 380,
+     "y": 560,
+     "s": "Mine!",
+     "size": 48,
+     "t": [
+      0.1,
+      0.45
+     ],
+     "tail": 380
+    },
+    {
+     "x": 640,
+     "y": 560,
+     "s": "No, mine!",
+     "size": 44,
+     "t": [
+      0.45,
+      0.9
+     ],
+     "tail": 640
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "text": "Both of their tags started to flicker, because they were being selfish.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    500,
+    1,
+    500,
+    1.4
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 380,
+     "tag": "white",
+     "tag_at": [
+      0.4,
+      "red"
+     ],
+     "emo": "angry"
+    },
+    {
+     "c": "sam",
+     "x": 640,
+     "tag": "white",
+     "tag_at": [
+      0.4,
+      "red"
+     ],
+     "emo": "angry",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.4,
+     "kind": "buzz"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.4,
+    "red"
+   ]
+  },
+  {
+   "id": "mia",
+   "text": "Then Mia had an idea. What if we count to twenty, and then switch?",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 560,
+     "emo": "point",
+     "talk_t": [
+      0.2,
+      1
+     ]
+    },
+    {
+     "c": "leo",
+     "x": 330,
+     "emo": "sad"
+    },
+    {
+     "c": "sam",
+     "x": 800,
+     "emo": "sad",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "count",
+   "text": "Leo swung while everyone counted. One, two, three, all the way to twenty!",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    400,
+    1,
+    400,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 330,
+     "y": [
+      1240,
+      1170
+     ],
+     "ymv": [
+      0,
+      1
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "sam",
+     "x": 620,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 760,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 620,
+     "y": 560,
+     "s": "1... 2... 3...",
+     "size": 44,
+     "t": [
+      0.2,
+      0.9
+     ],
+     "tail": 620
+    }
+   ]
+  },
+  {
+   "id": "switch",
+   "text": "Then it was Sam's turn. And Leo cheered the loudest.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    400,
+    1,
+    400,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "sam",
+     "x": 330,
+     "y": [
+      1240,
+      1170
+     ],
+     "ymv": [
+      0,
+      1
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 620,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "green",
+   "text": "Their tags turned green, because waiting your turn is a kind thing to do.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    500,
+    1,
+    500,
+    1.3
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 380,
+     "tag": "red",
+     "tag_at": [
+      0.5,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "sam",
+     "x": 640,
+     "tag": "red",
+     "tag_at": [
+      0.5,
+      "green"
+     ],
+     "emo": "cheer",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.5,
+    "green"
+   ],
+   "confetti": [
+    0.5,
+    510
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Taking turns makes everything more fun. Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 380,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "sam",
+     "x": 560,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "mia",
+     "x": 740,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    560
+   ]
+  }
+ ],
+ "world": "park"
+}

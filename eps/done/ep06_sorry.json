@@ -1,0 +1,443 @@
+{
+ "id": "ep06_sorry",
+ "badge": "EP 6",
+ "world": "park",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Say Sorry!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "sorry": [
+   1,
+   0.82,
+   0.2
+  ],
+  "brave": [
+   0.4,
+   1,
+   0.5
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Leo's brand new kite was flying high over the park.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    600,
+    1,
+    600,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 520,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "kite",
+     "x": 620,
+     "y": 560,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.4,
+     "col": [
+      1,
+      0.4,
+      0.4
+     ],
+     "bob": 14
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "grab",
+   "text": "Sam wanted a turn, so he grabbed it fast. And snap! The kite broke in two.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    620,
+    1,
+    620,
+    1.15
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 480,
+     "emo": "shock"
+    },
+    {
+     "c": "sam",
+     "x": 740,
+     "emo": "shock"
+    }
+   ],
+   "props": [
+    {
+     "k": "kite",
+     "x": 620,
+     "y": 700,
+     "t": [
+      0,
+      0.5
+     ],
+     "s": 1.3,
+     "col": [
+      1,
+      0.4,
+      0.4
+     ]
+    },
+    {
+     "k": "kite",
+     "x": 620,
+     "y": 900,
+     "t": [
+      0.5,
+      1
+     ],
+     "s": 1.3,
+     "col": [
+      1,
+      0.4,
+      0.4
+     ],
+     "broken": true,
+     "pop": 0
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "buzz"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.5,
+    "white"
+   ]
+  },
+  {
+   "id": "run",
+   "text": "Sam felt terrible. He wanted to run away and hide.",
+   "mood": "dark",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    800,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "sam",
+     "x": [
+      740,
+      1000
+     ],
+     "mv": [
+      0.3,
+      1
+     ],
+     "emo": "sad",
+     "look": 1
+    },
+    {
+     "c": "leo",
+     "x": 450,
+     "emo": "sad"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.2,
+     "kind": "sad"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "brave",
+   "text": "But he took a deep breath, walked back, and said, I'm sorry. I should have asked.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    700,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "sam",
+     "x": [
+      980,
+      780
+     ],
+     "mv": [
+      0,
+      0.5
+     ],
+     "emo": "talk",
+     "talk_t": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "c": "leo",
+     "x": 560,
+     "emo": "idle",
+     "look": 1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 780,
+     "y": 560,
+     "s": "I'm sorry.",
+     "size": 48,
+     "t": [
+      0.55,
+      0.98
+     ],
+     "tail": 780
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "text": "Leo was sad, but he nodded. Thank you for telling me the truth, he said.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    660,
+    1,
+    660,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 540,
+     "emo": "talk",
+     "talk_t": [
+      0.2,
+      0.9
+     ],
+     "look": 1
+    },
+    {
+     "c": "sam",
+     "x": 780,
+     "emo": "sad",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "fix",
+   "text": "Then Sam asked, can I help fix it? And together, they taped the kite back up.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    660,
+    1,
+    660,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 540,
+     "emo": "grin"
+    },
+    {
+     "c": "sam",
+     "x": 780,
+     "emo": "grin"
+    }
+   ],
+   "props": [
+    {
+     "k": "kite",
+     "x": 660,
+     "y": 860,
+     "t": [
+      0.1,
+      0.5
+     ],
+     "s": 1.2,
+     "col": [
+      1,
+      0.4,
+      0.4
+     ],
+     "broken": true,
+     "pop": 0
+    },
+    {
+     "k": "kite",
+     "x": 660,
+     "y": 800,
+     "t": [
+      0.5,
+      1
+     ],
+     "s": 1.3,
+     "col": [
+      1,
+      0.4,
+      0.4
+     ],
+     "bob": 10
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "pop"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "green",
+   "text": "Both tags turned green, because saying sorry takes real courage.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    660,
+    1,
+    660,
+    1.3
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 540,
+     "emo": "cheer",
+     "tag": "white",
+     "tag_at": [
+      0.5,
+      "green"
+     ]
+    },
+    {
+     "c": "sam",
+     "x": 780,
+     "emo": "cheer",
+     "tag": "white",
+     "tag_at": [
+      0.5,
+      "green"
+     ]
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.5,
+    660
+   ],
+   "flash": [
+    0.5,
+    "green"
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Everyone makes mistakes. Brave people say sorry. Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    660,
+    1,
+    660,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 430,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "sam",
+     "x": 620,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "pip",
+     "x": 810,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 980,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "kite",
+     "x": 660,
+     "y": 520,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.4,
+     "col": [
+      1,
+      0.4,
+      0.4
+     ],
+     "bob": 14
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    660
+   ]
+  }
+ ]
+}

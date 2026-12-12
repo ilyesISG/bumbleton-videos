@@ -1,0 +1,491 @@
+{
+ "id": "ep02_part2",
+ "badge": "PART 2",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Part 3?",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 170
+ },
+ "keys": {
+  "trust": [
+   1,
+   0.82,
+   0.2
+  ],
+  "sorry": [
+   1,
+   0.82,
+   0.2
+  ],
+  "believe": [
+   1,
+   0.82,
+   0.2
+  ],
+  "kind": [
+   0.4,
+   1,
+   0.5
+  ],
+  "truth": [
+   1,
+   0.82,
+   0.2
+  ],
+  "red": [
+   1,
+   0.3,
+   0.3
+  ],
+  "lies": [
+   1,
+   0.3,
+   0.3
+  ]
+ },
+ "beats": [
+  {
+   "id": "recap",
+   "text": "Last time, Zed fooled the whole town, and Mayor Block's tag turned red.",
+   "pause": 0.45,
+   "mood": "dark",
+   "bg": "day",
+   "cam": [
+    560,
+    1.0,
+    560,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "mayor",
+     "x": 700,
+     "tag": "red",
+     "emo": "sad",
+     "name": "Mayor Block"
+    },
+    {
+     "c": "baker",
+     "x": 330,
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "x": 470,
+     "look": 1,
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "x": 930,
+     "emo": "grin",
+     "tag": "white",
+     "look": -1
+    }
+   ],
+   "events": [
+    {
+     "at": 0.55,
+     "kind": "sad"
+    }
+   ]
+  },
+  {
+   "id": "mia",
+   "text": "But Mia had found something at the clock tower. A page from Zed's notebook.",
+   "pause": 0.45,
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1.0,
+    620,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 500,
+     "emo": "hold"
+    },
+    {
+     "c": "pip",
+     "x": 760,
+     "emo": "think",
+     "look": -1
+    },
+    {
+     "c": "baker",
+     "x": 250,
+     "emo": "idle"
+    }
+   ],
+   "props": [
+    {
+     "k": "note",
+     "x": 500,
+     "y": 930,
+     "t": [
+      0.35,
+      1
+     ],
+     "s": 1.1,
+     "bob": 6
+    }
+   ],
+   "events": [
+    {
+     "at": 0.45,
+     "kind": "pop"
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "text": "She held it up for everyone to see. It said: lies, lies, and more lies!",
+   "pause": 0.5,
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    560,
+    1.0,
+    560,
+    1.05
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 560,
+     "arms": [
+      0,
+      2.6
+     ],
+     "emo": "point",
+     "talk_t": [
+      0,
+      0.9
+     ]
+    },
+    {
+     "c": "pip",
+     "x": 760,
+     "emo": "shock"
+    },
+    {
+     "c": "baker",
+     "x": 330,
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "x": 200,
+     "emo": "shock"
+    },
+    {
+     "c": "mayor",
+     "x": 930,
+     "tag": "red",
+     "emo": "shock"
+    }
+   ],
+   "props": [
+    {
+     "k": "note",
+     "x": 560,
+     "y": 700,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.8,
+     "bob": 8
+    }
+   ],
+   "flash": [
+    0.8,
+    "white"
+   ],
+   "bubbles": [
+    {
+     "x": 330,
+     "y": 520,
+     "s": "Gasp!",
+     "size": 44,
+     "t": [
+      0.3,
+      0.62
+     ]
+    },
+    {
+     "x": 760,
+     "y": 520,
+     "s": "Zed lied?!",
+     "size": 40,
+     "t": [
+      0.62,
+      0.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "town",
+   "text": "Suddenly, the whole town stopped believing Zed.",
+   "pause": 0.55,
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    700,
+    1.0,
+    820,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 330,
+     "emo": "angry",
+     "look": 1
+    },
+    {
+     "c": "mia",
+     "x": 500,
+     "emo": "angry",
+     "look": 1
+    },
+    {
+     "c": "pip",
+     "x": 640,
+     "emo": "angry",
+     "look": 1
+    },
+    {
+     "c": "zed",
+     "x": 900,
+     "emo": "shock",
+     "tag": "white",
+     "tag_at": [
+      0.55,
+      "red"
+     ],
+     "look": -1
+    }
+   ],
+   "events": [
+    {
+     "at": 0.55,
+     "kind": "buzz"
+    }
+   ],
+   "flash": [
+    0.55,
+    "red"
+   ]
+  },
+  {
+   "id": "mayor",
+   "text": "And Mayor Block's tag? It slowly turned back to white.",
+   "pause": 0.45,
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    640,
+    1.0,
+    640,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "mayor",
+     "x": 640,
+     "tag": "red",
+     "tag_at": [
+      0.55,
+      "white"
+     ],
+     "emo": "grin",
+     "glow": 0.0
+    },
+    {
+     "c": "pip",
+     "x": 420,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 860,
+     "emo": "cheer"
+    }
+   ],
+   "events": [
+    {
+     "at": 0.55,
+     "kind": "chime"
+    }
+   ],
+   "flash": [
+    0.55,
+    "white"
+   ]
+  },
+  {
+   "id": "zed",
+   "text": "Zed hung his head. I'm sorry, he whispered. I just wanted everyone to like me.",
+   "pause": 0.5,
+   "mood": "dark",
+   "bg": "day",
+   "cam": [
+    640,
+    1.0,
+    680,
+    1.3
+   ],
+   "actors": [
+    {
+     "c": "zed",
+     "x": 820,
+     "tag": "red",
+     "emo": "sad",
+     "look": -1
+    },
+    {
+     "c": "mayor",
+     "x": 480,
+     "emo": "idle",
+     "look": 1
+    },
+    {
+     "c": "pip",
+     "x": 300,
+     "emo": "idle",
+     "look": 1
+    }
+   ],
+   "bubbles": [
+    {
+     "x": 820,
+     "y": 560,
+     "s": "I'm sorry...",
+     "size": 44,
+     "t": [
+      0.35,
+      0.8
+     ],
+     "tail": 820
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "sad"
+    }
+   ]
+  },
+  {
+   "id": "forgive",
+   "text": "Mayor Block smiled. Tell the truth from now on, and you can stay.",
+   "pause": 0.5,
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    640,
+    1.0,
+    640,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "mayor",
+     "x": 470,
+     "emo": "point",
+     "talk_t": [
+      0,
+      0.6
+     ],
+     "tag": "white"
+    },
+    {
+     "c": "zed",
+     "x": 820,
+     "tag": "red",
+     "tag_at": [
+      0.72,
+      "green"
+     ],
+     "emo": "sad"
+    }
+   ],
+   "events": [
+    {
+     "at": 0.72,
+     "kind": "tada"
+    }
+   ],
+   "flash": [
+    0.72,
+    "green"
+   ],
+   "confetti": [
+    0.72,
+    820
+   ]
+  },
+  {
+   "id": "end",
+   "text": "A name tag shows what people believe. Kind deeds are what make them believe. Follow for the next story.",
+   "pause": 0.0,
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1.0,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 230,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 380,
+     "emo": "cheer"
+    },
+    {
+     "c": "baker",
+     "x": 540,
+     "emo": "cheer"
+    },
+    {
+     "c": "mayor",
+     "x": 720,
+     "emo": "cheer",
+     "tag": "white"
+    },
+    {
+     "c": "zed",
+     "x": 900,
+     "emo": "cheer",
+     "tag": "green"
+    }
+   ],
+   "events": [
+    {
+     "at": 0.6,
+     "kind": "ding"
+    }
+   ],
+   "confetti": [
+    0.1,
+    560
+   ]
+  }
+ ]
+}

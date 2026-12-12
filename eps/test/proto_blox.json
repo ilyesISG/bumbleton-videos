@@ -1,0 +1,383 @@
+{
+ "id": "proto_blox",
+ "badge": "EP 8",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Be Honest!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "honest": [
+   1,
+   0.82,
+   0.2
+  ],
+  "honesty": [
+   1,
+   0.82,
+   0.2
+  ],
+  "gold": [
+   1,
+   0.82,
+   0.2
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Pip was walking to school when he saw something shiny on the road.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    640,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": [
+      250,
+      520
+     ],
+     "mv": [
+      0,
+      0.7
+     ],
+     "emo": "idle"
+    }
+   ],
+   "props": [
+    {
+     "k": "purse",
+     "x": 760,
+     "y": 1215,
+     "t": [
+      0.2,
+      1
+     ],
+     "s": 1.0,
+     "pop": 1
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "find",
+   "text": "It was a little purse, full of gold coins. Nobody was around.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    640,
+    1,
+    640,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "shock"
+    }
+   ],
+   "props": [
+    {
+     "k": "purse",
+     "x": 760,
+     "y": 1215,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.1,
+     "pop": 0
+    },
+    {
+     "k": "sparkle",
+     "x": 760,
+     "y": 1120,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.2
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "think",
+   "text": "Pip thought, I could keep it. Nobody would ever know.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    640,
+    1,
+    640,
+    1.3
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "think"
+    }
+   ],
+   "props": [
+    {
+     "k": "purse",
+     "x": 760,
+     "y": 1215,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.1,
+     "pop": 0
+    }
+   ],
+   "events": [],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 560,
+     "y": 560,
+     "s": "Nobody would know...",
+     "size": 40,
+     "t": [
+      0.3,
+      0.95
+     ],
+     "tail": 560
+    }
+   ]
+  },
+  {
+   "id": "tag",
+   "text": "But then he looked down. His name tag was already starting to flicker.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.5
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "sad",
+     "tag": "white",
+     "tag_at": [
+      0.5,
+      "red"
+     ]
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "buzz"
+    }
+   ],
+   "pause": 0.45,
+   "cy": 1000,
+   "flash": [
+    0.5,
+    "red"
+   ]
+  },
+  {
+   "id": "walk",
+   "text": "So Pip picked up the purse and ran all the way to the bakery.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    1000,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": [
+      300,
+      1000
+     ],
+     "mv": [
+      0,
+      0.9
+     ],
+     "emo": "idle"
+    }
+   ],
+   "props": [
+    {
+     "k": "purse",
+     "x": 330,
+     "y": 1060,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.6,
+     "pop": 0,
+     "to": [
+      1030,
+      1060
+     ],
+     "mv": [
+      0,
+      0.9
+     ]
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "baker",
+   "text": "The baker gasped. That's mine! I've been looking everywhere!",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    700,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 860,
+     "emo": "cheer"
+    },
+    {
+     "c": "pip",
+     "x": 520,
+     "emo": "grin"
+    }
+   ],
+   "props": [
+    {
+     "k": "purse",
+     "x": 650,
+     "y": 1060,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.7,
+     "pop": 0
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "pop"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "gold",
+   "text": "Pip's tag glowed bright gold, the color of honesty.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.35
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 560,
+     "tag": "white",
+     "tag_at": [
+      0.5,
+      "gold"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "baker",
+     "x": 800,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.5,
+    "gold"
+   ],
+   "confetti": [
+    0.5,
+    560
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Doing the right thing feels better than any treasure. Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 420,
+     "emo": "cheer",
+     "tag": "gold"
+    },
+    {
+     "c": "baker",
+     "x": 700,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    560
+   ]
+  }
+ ],
+ "style": "blox"
+}

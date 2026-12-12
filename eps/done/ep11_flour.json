@@ -1,0 +1,399 @@
+{
+ "id": "ep11_flour",
+ "badge": "EP 11",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Lend a Hand!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "help": [
+   0.4,
+   1,
+   0.5
+  ],
+  "helping": [
+   0.4,
+   1,
+   0.5
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "It was the busiest morning of the year at the bakery.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    400,
+    1,
+    400,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 300,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 520,
+     "emo": "idle"
+    }
+   ],
+   "props": [
+    {
+     "k": "bread",
+     "x": 560,
+     "y": 1000,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.8,
+     "bob": 4
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "oops",
+   "text": "The baker tripped, and oh no! A huge sack of flour went everywhere.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    400,
+    1,
+    400,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 340,
+     "emo": "shock"
+    }
+   ],
+   "props": [
+    {
+     "k": "flour",
+     "x": 560,
+     "y": 1200,
+     "t": [
+      0.3,
+      1
+     ],
+     "s": 1.3,
+     "r": 1.2
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "boing"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.3,
+    "white"
+   ]
+  },
+  {
+   "id": "sad",
+   "text": "The baker sighed. Now I'll never finish the bread on time.",
+   "mood": "dark",
+   "bg": "day",
+   "cam": [
+    400,
+    1,
+    400,
+    1.35
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 400,
+     "emo": "sad"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "sad"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "mia",
+   "text": "Mia saw him from the street. She didn't wait to be asked. She ran right in.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    500,
+    1,
+    500,
+    1.15
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": [
+      1000,
+      560
+     ],
+     "mv": [
+      0,
+      0.6
+     ],
+     "emo": "idle"
+    },
+    {
+     "c": "baker",
+     "x": 380,
+     "emo": "sad"
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "team",
+   "text": "Soon Pip and Leo came too. One swept, one carried, and one kneaded the dough.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 360,
+     "emo": "jump"
+    },
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "jump"
+    },
+    {
+     "c": "leo",
+     "x": 760,
+     "emo": "jump"
+    },
+    {
+     "c": "baker",
+     "x": 930,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "bread",
+     "x": 560,
+     "y": 1000,
+     "t": [
+      0.5,
+      1
+     ],
+     "s": 0.8,
+     "bob": 4
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "done",
+   "text": "The bread was ready just in time. The baker was so happy, he almost cried.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 560,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 360,
+     "emo": "cheer"
+    },
+    {
+     "c": "pip",
+     "x": 760,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "bread",
+     "x": 360,
+     "y": 1000,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.8
+    },
+    {
+     "k": "bread",
+     "x": 560,
+     "y": 1000,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.8
+    },
+    {
+     "k": "bread",
+     "x": 760,
+     "y": 1000,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.8
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.3,
+    560
+   ]
+  },
+  {
+   "id": "green",
+   "text": "Three tags turned green all at once, for lending a hand without being asked.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 360,
+     "tag": "white",
+     "tag_at": [
+      0.4,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "pip",
+     "x": 560,
+     "tag": "white",
+     "tag_at": [
+      0.55,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 760,
+     "tag": "white",
+     "tag_at": [
+      0.7,
+      "green"
+     ],
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.4,
+     "kind": "chime"
+    },
+    {
+     "at": 0.55,
+     "kind": "chime"
+    },
+    {
+     "at": 0.7,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.7,
+    "green"
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Helping is easy. Just look around and ask, how can I help? Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 360,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "baker",
+     "x": 760,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    560
+   ]
+  }
+ ]
+}

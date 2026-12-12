@@ -1,0 +1,324 @@
+{
+ "id": "ep09_brave",
+ "badge": "EP 9",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Be Brave!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "kind": [
+   0.4,
+   1,
+   0.5
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Mia had been staring at the big swing all week. But she was too scared to try.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    400,
+    1,
+    360,
+    1.15
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 560,
+     "emo": "sad",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "world": "park"
+  },
+  {
+   "id": "friends",
+   "text": "Her friends zoomed up high. Come on, Mia, they called. It's fun!",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    400,
+    1,
+    400,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "leo",
+     "x": 220,
+     "emo": "jump"
+    },
+    {
+     "c": "sam",
+     "x": 380,
+     "emo": "jump"
+    },
+    {
+     "c": "mia",
+     "x": 620,
+     "emo": "sad",
+     "look": -1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 300,
+     "y": 560,
+     "s": "Come on, Mia!",
+     "size": 40,
+     "t": [
+      0.4,
+      0.95
+     ],
+     "tail": 300
+    }
+   ]
+  },
+  {
+   "id": "fear",
+   "text": "Mia's tummy felt wobbly. What if I fall, she whispered.",
+   "mood": "dark",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.35
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 560,
+     "emo": "sad"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "sad"
+    }
+   ],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 560,
+     "y": 560,
+     "s": "What if I fall?",
+     "size": 44,
+     "t": [
+      0.4,
+      0.95
+     ],
+     "tail": 560
+    }
+   ]
+  },
+  {
+   "id": "pip",
+   "text": "Pip walked over. I'll be right here, he said. We can go one tiny step at a time.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": [
+      900,
+      720
+     ],
+     "mv": [
+      0,
+      0.4
+     ],
+     "emo": "talk",
+     "talk_t": [
+      0.4,
+      1
+     ]
+    },
+    {
+     "c": "mia",
+     "x": 520,
+     "emo": "idle",
+     "look": 1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "step",
+   "text": "So Mia took one small step. Then another. Then she sat on the swing.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    400,
+    1,
+    400,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": [
+      560,
+      330
+     ],
+     "mv": [
+      0,
+      0.8
+     ],
+     "emo": "grin"
+    },
+    {
+     "c": "pip",
+     "x": 620,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "swing",
+   "text": "Up, up, up she went! The wind blew through her hair, and she laughed out loud.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    400,
+    1,
+    400,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 330,
+     "y": [
+      1240,
+      1160
+     ],
+     "ymv": [
+      0,
+      1
+     ],
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45,
+   "confetti": [
+    0.4,
+    330
+   ]
+  },
+  {
+   "id": "green",
+   "text": "Her tag glowed green, because being brave doesn't mean you aren't scared.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.4
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 560,
+     "tag": "white",
+     "tag_at": [
+      0.5,
+      "green"
+     ],
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.5,
+    "green"
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Brave people are scared too. They just try anyway. Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 360,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 760,
+     "emo": "cheer"
+    },
+    {
+     "c": "sam",
+     "x": 960,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    560
+   ]
+  }
+ ],
+ "world": "park"
+}

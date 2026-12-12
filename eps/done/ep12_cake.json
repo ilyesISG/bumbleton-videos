@@ -1,0 +1,355 @@
+{
+ "id": "ep12_cake",
+ "badge": "EP 12",
+ "voice": "am_liam",
+ "speed": 0.95,
+ "bpm": 104,
+ "mood": "bright",
+ "end": {
+  "big": "Try Again!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "again": [
+   1,
+   0.82,
+   0.2
+  ],
+  "try": [
+   1,
+   0.82,
+   0.2
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Ana wanted to bake a birthday cake for her grandma, all by herself.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    500,
+    1,
+    500,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 420,
+     "emo": "cheer"
+    },
+    {
+     "c": "baker",
+     "x": 760,
+     "emo": "idle"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "x": 600,
+     "y": 1090,
+     "t": [
+      0.5,
+      1
+     ],
+     "s": 1.0
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "fall",
+   "text": "But the first cake fell flat. The second one burned. The third one slid right off the plate.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    500,
+    1,
+    500,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 420,
+     "emo": "shock"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "x": 640,
+     "y": 1100,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0,
+     "fallen": true
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "boing"
+    },
+    {
+     "at": 0.65,
+     "kind": "buzz"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "sad",
+   "text": "Ana sat down and sniffled. I'm just no good at this, she said.",
+   "mood": "dark",
+   "bg": "day",
+   "cam": [
+    500,
+    1,
+    500,
+    1.35
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 500,
+     "emo": "sad"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "sad"
+    }
+   ],
+   "pause": 0.45,
+   "bubbles": [
+    {
+     "x": 500,
+     "y": 560,
+     "s": "I'm no good at this.",
+     "size": 40,
+     "t": [
+      0.4,
+      0.95
+     ],
+     "tail": 500
+    }
+   ]
+  },
+  {
+   "id": "baker",
+   "text": "The baker knelt down. Every great baker has burned a hundred cakes, he said.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 700,
+     "emo": "talk",
+     "talk_t": [
+      0.2,
+      1
+     ]
+    },
+    {
+     "c": "ana",
+     "x": 430,
+     "emo": "sad",
+     "look": 1
+    }
+   ],
+   "props": [],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "again",
+   "text": "So Ana washed her hands, tied her apron, and tried again.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 540,
+     "emo": "hold"
+    },
+    {
+     "c": "baker",
+     "x": 760,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "flour",
+     "x": 380,
+     "y": 1180,
+     "t": [
+      0.2,
+      1
+     ],
+     "s": 0.9
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "pop"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "ta",
+   "text": "This time, the cake came out golden and tall. Ana jumped for joy!",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 420,
+     "emo": "cheer"
+    },
+    {
+     "c": "baker",
+     "x": 760,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "x": 600,
+     "y": 1090,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.2
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.3,
+    560
+   ]
+  },
+  {
+   "id": "green",
+   "text": "Her tag glowed green, because she never gave up.",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.4
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 560,
+     "tag": "white",
+     "tag_at": [
+      0.5,
+      "green"
+     ],
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45,
+   "flash": [
+    0.5,
+    "green"
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Mistakes are how we learn. Don't quit. Try again! Follow for tomorrow.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 420,
+     "emo": "cheer",
+     "tag": "green"
+    },
+    {
+     "c": "baker",
+     "x": 700,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "x": 560,
+     "y": 1090,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "confetti": [
+    0.1,
+    560
+   ]
+  }
+ ]
+}

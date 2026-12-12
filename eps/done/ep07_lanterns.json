@@ -1,0 +1,678 @@
+{
+ "id": "ep07_lanterns",
+ "badge": "EP 7",
+ "world": "park",
+ "voice": "am_liam",
+ "speed": 0.93,
+ "bpm": 96,
+ "mood": "warm",
+ "end": {
+  "big": "Share the Light!",
+  "small": "Follow @bumbletontales",
+  "tail": "A new Name Tag Town story every day",
+  "bigsize": 150
+ },
+ "keys": {
+  "share": [
+   1,
+   0.82,
+   0.2
+  ],
+  "light": [
+   1,
+   0.82,
+   0.2
+  ],
+  "sharing": [
+   1,
+   0.82,
+   0.2
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Once a year, Name Tag Town lights up for the Night of the Lanterns.",
+   "mood": "bright",
+   "bg": "night",
+   "cam": [
+    700,
+    1,
+    700,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 420,
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 700,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "lantern",
+     "x": 300,
+     "y": 700,
+     "t": [
+      0.2,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 1000,
+     "y": 640,
+     "t": [
+      0.4,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45,
+   "dark": 0.45
+  },
+  {
+   "id": "bring",
+   "text": "Everyone brings one lantern, and everyone hangs it in the park.",
+   "mood": "bright",
+   "bg": "night",
+   "cam": [
+    700,
+    1,
+    800,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 420,
+     "emo": "hold"
+    },
+    {
+     "c": "mia",
+     "x": 620,
+     "emo": "hold"
+    },
+    {
+     "c": "sam",
+     "x": 820,
+     "emo": "hold"
+    },
+    {
+     "c": "leo",
+     "x": 1020,
+     "emo": "hold"
+    }
+   ],
+   "props": [
+    {
+     "k": "lantern",
+     "x": 490,
+     "y": 1110,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 690,
+     "y": 1110,
+     "t": [
+      0.1,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 890,
+     "y": 1110,
+     "t": [
+      0.2,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 1090,
+     "y": 1110,
+     "t": [
+      0.3,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    }
+   ],
+   "events": [],
+   "pause": 0.45,
+   "dark": 0.45
+  },
+  {
+   "id": "ana",
+   "text": "But little Ana forgot her lantern. She stood alone in the dark, feeling sad.",
+   "mood": "dark",
+   "bg": "night",
+   "cam": [
+    700,
+    1,
+    500,
+    1.3
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 560,
+     "emo": "sad"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.55,
+     "kind": "sad"
+    }
+   ],
+   "pause": 0.45,
+   "dark": 0.65
+  },
+  {
+   "id": "pip",
+   "text": "Pip saw her and said, you can share mine.",
+   "mood": "warm",
+   "bg": "night",
+   "cam": [
+    640,
+    1,
+    640,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": [
+      900,
+      730
+     ],
+     "mv": [
+      0,
+      0.4
+     ],
+     "emo": "talk",
+     "talk_t": [
+      0.4,
+      1
+     ]
+    },
+    {
+     "c": "ana",
+     "x": 520,
+     "emo": "sad",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "k": "lantern",
+     "x": 830,
+     "y": 1110,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0,
+     "bob": 0,
+     "front": true,
+     "to": [
+      800,
+      1110
+     ],
+     "mv": [
+      0,
+      0.4
+     ]
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "pop"
+    }
+   ],
+   "pause": 0.45,
+   "dark": 0.55
+  },
+  {
+   "id": "more",
+   "text": "Then Mia shared hers. Then Sam. Then even the baker.",
+   "mood": "magic",
+   "bg": "night",
+   "cam": [
+    700,
+    1,
+    700,
+    1.15
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 520,
+     "emo": "cheer"
+    },
+    {
+     "c": "pip",
+     "x": 680,
+     "emo": "grin"
+    },
+    {
+     "c": "mia",
+     "x": 840,
+     "emo": "grin"
+    },
+    {
+     "c": "sam",
+     "x": 1000,
+     "emo": "grin"
+    }
+   ],
+   "props": [
+    {
+     "k": "lantern",
+     "x": 750,
+     "y": 1110,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 910,
+     "y": 1110,
+     "t": [
+      0.3,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 1070,
+     "y": 1110,
+     "t": [
+      0.5,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 590,
+     "y": 1110,
+     "t": [
+      0.75,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "ding"
+    },
+    {
+     "at": 0.5,
+     "kind": "ding"
+    },
+    {
+     "at": 0.75,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "dark": 0.5
+  },
+  {
+   "id": "light",
+   "text": "Soon Ana had more light than anyone in the whole park.",
+   "mood": "magic",
+   "bg": "night",
+   "cam": [
+    700,
+    1,
+    700,
+    1.1
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 700,
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "lantern",
+     "x": 250,
+     "y": 640,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 420,
+     "y": 860,
+     "t": [
+      0.1,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 560,
+     "y": 700,
+     "t": [
+      0.2,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 840,
+     "y": 700,
+     "t": [
+      0.3,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 980,
+     "y": 860,
+     "t": [
+      0.4,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 1150,
+     "y": 640,
+     "t": [
+      0.5,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 700,
+     "y": 520,
+     "t": [
+      0.6,
+      1
+     ],
+     "s": 1.4,
+     "bob": 6,
+     "front": true
+    }
+   ],
+   "events": [
+    {
+     "at": 0.6,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45,
+   "dark": 0.25
+  },
+  {
+   "id": "green",
+   "text": "And every name tag in the park glowed green, all at once.",
+   "mood": "magic",
+   "bg": "night",
+   "cam": [
+    700,
+    1,
+    700,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 700,
+     "tag": "green",
+     "emo": "cheer"
+    },
+    {
+     "c": "pip",
+     "x": 520,
+     "tag": "white",
+     "tag_at": [
+      0.3,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 880,
+     "tag": "white",
+     "tag_at": [
+      0.45,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "sam",
+     "x": 340,
+     "tag": "white",
+     "tag_at": [
+      0.6,
+      "green"
+     ],
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 1060,
+     "tag": "white",
+     "tag_at": [
+      0.75,
+      "green"
+     ],
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "lantern",
+     "x": 250,
+     "y": 640,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 1150,
+     "y": 640,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "chime"
+    },
+    {
+     "at": 0.45,
+     "kind": "chime"
+    },
+    {
+     "at": 0.6,
+     "kind": "chime"
+    },
+    {
+     "at": 0.75,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "dark": 0.3,
+   "flash": [
+    0.75,
+    "green"
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Sharing makes the whole night brighter. Follow for tomorrow's story.",
+   "mood": "bright",
+   "bg": "night",
+   "cam": [
+    700,
+    1,
+    700,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "ana",
+     "x": 700,
+     "tag": "green",
+     "emo": "cheer"
+    },
+    {
+     "c": "pip",
+     "x": 520,
+     "tag": "green",
+     "emo": "cheer"
+    },
+    {
+     "c": "mia",
+     "x": 880,
+     "tag": "green",
+     "emo": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "k": "lantern",
+     "x": 250,
+     "y": 640,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 1150,
+     "y": 640,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.0,
+     "bob": 6,
+     "front": true
+    },
+    {
+     "k": "lantern",
+     "x": 700,
+     "y": 520,
+     "t": [
+      0,
+      1
+     ],
+     "s": 1.4,
+     "bob": 6,
+     "front": true
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "dark": 0.3,
+   "confetti": [
+    0.1,
+    700
+   ]
+  }
+ ]
+}
