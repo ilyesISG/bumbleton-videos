@@ -1,0 +1,37 @@
+import sys; sys.path.insert(0, 'tools')
+from helpers import *
+
+ep = dict(id='ep16_secret', badge='EP 16', style='blox', voice='am_liam', speed=1.0, bpm=104, mood='bright',
+  hook=dict(text="Why is Pip's tag RED?", secs=2.0, peek='red', peek_at=.75, hl=['red']),
+  end=END('Keep Promises!', 'Tomorrow: Pip learns to share'),
+  keys={'promise': [.4, 1, .5], 'secret': [1, .82, .2], 'red': [1, .3, .3], 'green': [.4, 1, .5]},
+  beats=[
+  B('hook', "Why is Pip's name tag glowing red? Let's go back to the morning.", mood='tense', cam=(560, 1, 560, 1.3),
+    actors=[A('pip', 560, emo='sad', tag='red')], events=[E(at=.55, kind='whoosh')]),
+  B('secret', "Mia whispered a secret. She was baking a surprise cake for Leo. Don't tell anyone, she said.", mood='warm', cam=(560, 1, 560, 1.2), open_loop=True,
+    actors=[A('mia', 420, emo='talk', talk_t=[.2, 1]), A('pip', 700, emo='grin', look=-1)],
+    props=[dict(k='cake', x=560, y=1090, t=[.4, 1], s=.8)]),
+  B('promise', "Pip crossed his heart. I promise, he said.", mood='bright', cam=(560, 1, 560, 1.3),
+    actors=[A('pip', 560, emo='cheer', tag='white')], events=[E(at=.4, kind='ding')]),
+  B('leo', "But then Leo asked, why are you smiling so much? And the secret wiggled in Pip's mouth.", mood='tense', cam=(700, 1, 700, 1.15), open_loop=True,
+    actors=[A('leo', 880, emo='think', look=-1), A('pip', 520, emo='shock', tag='white')]),
+  B('blurt', "Pip blurted it out. The cake is a surprise for you!", mood='tense', cam=(700, 1, 700, 1.3), rehook='BUT THEN...',
+    actors=[A('leo', 880, emo='cheer'), A('pip', 520, emo='shock'), A('mia', 1100, emo='shock', look=-1)],
+    events=[E(at=.55, kind='pop')]),
+  B('mia', "Mia heard everything. Her face fell. You promised, she said.", mood='dark', cam=(1000, 1, 1100, 1.25),
+    actors=[A('mia', 1100, emo='sad'), A('pip', 640, emo='sad', look=1)], events=[E(at=.3, kind='sad')]),
+  B('red', "Pip's tag turned bright red. He felt terrible.", mood='tense', cam=(560, 1, 560, 1.45), cy=1000,
+    actors=[A('pip', 560, emo='sad', tag='white', tag_at=[.55, 'red'])], events=[E(at=.55, kind='buzz')], flash=[.55, 'red']),
+  B('sorry', "So Pip said sorry, and he meant it. Then he asked, can I help make a new surprise?", mood='warm', cam=(700, 1, 900, 1.2),
+    actors=[A('pip', [420, 760], mv=[0, .7], emo='talk', talk_t=[.5, 1], tag='red'), A('mia', 1000, emo='think')],
+    bubbles=[dict(x=760, y=560, s="I'm so sorry.", size=44, t=[.6, .98], tail=760)]),
+  B('bake', "Together they baked a brand new cake. And this time, Pip's lips stayed sealed.", mood='bright', cam=(560, 1, 560, 1.2),
+    actors=[A('pip', 420, emo='hold', tag='red'), A('mia', 700, emo='cheer')],
+    props=[dict(k='cake', x=560, y=1090, t=[.3, 1], s=1.0), dict(k='flour', x=380, y=1180, t=[.2, 1], s=.9)], events=[E(at=.3, kind='pop')]),
+  B('green', "Leo got the best surprise ever. And Pip's tag glowed green, because he kept this promise.", mood='magic', cam=(560, 1, 560, 1.35), payoff=True,
+    actors=[A('pip', 460, emo='cheer', tag='red', tag_at=[.6, 'green']), A('leo', 700, emo='cheer'), A('mia', 880, emo='cheer')],
+    props=[dict(k='cake', x=700, y=1090, t=[0, 1], s=1.0)], events=[E(at=.6, kind='tada')], flash=[.6, 'green'], confetti=[.6, 560]),
+  B('end', "A promise is a gift. Keep it, and your tag will glow.", mood='bright', cam=(560, 1, 560, 1.0),
+    actors=[A('pip', 420, emo='cheer', tag='green'), A('mia', 640, emo='cheer'), A('leo', 860, emo='cheer')], events=[E(at=.5, kind='chime')]),
+])
+save(ep)

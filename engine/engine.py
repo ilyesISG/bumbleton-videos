@@ -296,20 +296,82 @@ def captions(c, T):
     c.restore()
 
 
+def hook_lines(txt):
+    w = txt.upper().split()
+    if len(w) <= 3: return [' '.join(w)]
+    h = (len(w) + 1) // 2
+    return [' '.join(w[:h]), ' '.join(w[h:])]
+
+
+def banner(c, txt, y, a=1.0, k=1.0, hl=(), size=118):
+    lines = hook_lines(txt)
+    c.save(); c.translate(W / 2, y); c.scale(k, k)
+    for i, ln in enumerate(lines):
+        sz = size
+        while twidth(c, ln, sz) > W - 120 and sz > 56: sz -= 4
+        words = ln.split(); gap = sz * 0.30
+        tw = sum(twidth(c, w, sz) for w in words) + gap * (len(words) - 1); x = -tw / 2
+        for w in words:
+            lw = twidth(c, w, sz); col = (1, .85, .2) if w.strip('?!.,').lower() in hl else (1, 1, 1)
+            text(c, w, x + lw / 2, i * size * 1.08, sz, col, a=a, stroke=(0.05, 0.05, 0.08), sw=sz * 0.17); x += lw + gap
+    c.restore()
+
+
+def draw_hook(c, T, hk):
+    """Cold open: a frozen glimpse of the payoff scene with the hook text over it."""
+    ids = [q['id'] for q in BEATS]; bi = ids.index(hk['peek']) if hk.get('peek') in ids else len(BEATS) - 2
+    b = BEATS[bi]; tb = TL['beats'][bi]; dur = tb['seg_end'] - tb['start']; p = hk.get('peek_at', 0.6)
+    c.set_source_rgb(0, 0, 0); c.paint()
+    c.save(); c.translate(W / 2, H / 2); z = 1 + 0.03 * min(T, 3.0); c.scale(z, z); c.translate(-W / 2, -H / 2)
+    draw_beat(c, 0.0, b, p * dur, dur, p)
+    c.restore()
+    g = cairo.LinearGradient(0, 0, 0, H * 0.55); g.add_color_stop_rgba(0, 0, 0, 0, 0.55); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+    c.rectangle(0, 0, W, H * 0.55); c.set_source(g); c.fill()
+    k = 1.0 + (0.06 * math.sin((T - 0.1) * 18) * max(0, 1 - (T - 0.1) / 0.5) if T > 0.1 else 0)
+    banner(c, hk['text'], 370, 1.0, k, tuple(x.lower() for x in hk.get('hl', [])))
+
+
+def chrome(c, T):
+    box(c, 40, 190, 230, 58, 29, (0, 0, 0), 0.45); text(c, EP['badge'], 155, 219, 30, (1, 1, 1))
+    text(c, '@bumbletontales', 880, 219, 28, (1, 1, 1), a=0.75, stroke=(0, 0, 0), sw=5)
+
+
+def hook_frame(c, T):
+    draw_hook(c, T, EP['hook']); chrome(c, T)
+
+
 def draw_frame(c, T):
+    hk = EP.get('hook')
+    if hk and T < hk.get('secs', 1.8):
+        hook_frame(c, T); captions(c, T); return
     bi = 0
     for i, q in enumerate(TL['beats']):
         if q['start'] <= T: bi = i
     tb = TL['beats'][bi]; b = BEATS[bi]
     lt = T - tb['start']; dur = tb['seg_end'] - tb['start']; p = clamp(lt / dur)
     c.set_source_rgb(0, 0, 0); c.paint()
+    rh = b.get('rehook'); c.save()
+    if rh and 0 <= lt < 0.5:
+        k = 1 + 0.09 * (1 - lt / 0.5) ** 2; c.translate(W / 2, H / 2); c.scale(k, k); c.translate(-W / 2, -H / 2)
     draw_beat(c, T, b, lt, dur, p)
-    box(c, 40, 190, 230, 58, 29, (0, 0, 0), 0.45); text(c, EP['badge'], 155, 219, 30, (1, 1, 1))
-    text(c, '@bumbletontales', 880, 219, 28, (1, 1, 1), a=0.75, stroke=(0, 0, 0), sw=5)
+    c.restore()
+    chrome(c, T)
+    if rh and 0.05 <= lt < 1.5:
+        a = smooth((lt - 0.05) / 0.15) * (1 - smooth((lt - 1.2) / 0.3))
+        banner(c, rh, 470, a, 0.85 + 0.15 * pop((lt - 0.05) / 0.25), (), 100)
     captions(c, T)
     vl = VOICE_LEN
-    if T > vl - 0.4:
-        a = smooth((T - (vl - 0.4)) / 0.9); en = EP['end']
+    en = EP['end']
+    if en.get('loop') and EP.get('hook'):
+        # loop ending: the last frame becomes the first frame, so the Short replays seamlessly
+        a = smooth((T - (vl + 0.1)) / 0.7)
+        if a > 0:
+            c.push_group(); hook_frame(c, 0.0); c.pop_group_to_source(); c.paint_with_alpha(a)
+            if T > vl + 0.5:
+                text(c, en['small'], W / 2, 1640, 52, (1, 1, 1), a=smooth((T - vl - 0.5) / 0.4), stroke=(0, 0, 0), sw=8)
+                text(c, en['tail'], W / 2, 1730, 44, (1, .85, .2), a=smooth((T - vl - 0.8) / 0.4), stroke=(0, 0, 0), sw=8)
+    elif T > vl - 0.4:
+        a = smooth((T - (vl - 0.4)) / 0.9)
         c.rectangle(0, 0, W, H); c.set_source_rgba(0.02, 0.02, 0.06, 0.88 * a); c.fill()
         k = pop((T - vl) / 0.6)
         if a > 0.3:
@@ -354,6 +416,12 @@ def sfx(kind, SR):
         for i, f in enumerate((523, 659, 784, 1047)):
             n = int(SR*0.9); t = x(n); s = np.sin(2*np.pi*f*t) * np.exp(-t*4) * 0.28; a = int(i*0.11*SR); out[a:a+n] += s[:len(out)-a]
         return out
+    if kind == 'sting':
+        n = int(SR * 0.7); t = x(n); rng = np.random.default_rng(7)
+        thump = np.sin(2*np.pi*(46 + 90*np.exp(-t*10))*t) * np.exp(-t*7) * 0.9
+        hit = np.convolve(rng.standard_normal(n), np.ones(6)/6, 'same') * np.exp(-t*30) * 0.5
+        rise = np.sin(2*np.pi*np.cumsum(300 + 900*np.minimum(t/0.25, 1))/SR) * np.exp(-t*9) * 0.22
+        return thump + hit + rise
     if kind == 'boing':
         n = int(SR * 0.5); t = x(n); return np.sin(2*np.pi*(200 + 250*np.abs(np.sin(t*18)))*t) * np.exp(-t*6) * 0.4
     return np.zeros(10)
@@ -376,7 +444,7 @@ def make_audio(epath, outdir):
         tl.append(dict(id=b['id'], text=b['text'], start=t, end=t + dur, words=ws, mood=b.get('mood', ep.get('mood', 'bright'))))
         chunks.append(s); chunks.append(np.zeros(int(b.get('pause', 0.45)*SR), dtype=np.float32)); t += dur + b.get('pause', 0.45)
     voice = np.concatenate(chunks).astype(np.float32); voice_len = len(voice) / SR
-    tail = ep['end'].get('tail_secs', 3.4); total = voice_len + tail
+    tail = ep['end'].get('tail_secs', 2.4 if ep['end'].get('loop') else 3.4); total = voice_len + tail
     voice = np.concatenate([voice, np.zeros(int(tail*SR), dtype=np.float32)]); voice = voice / np.max(np.abs(voice)) * 0.9
     for i, b in enumerate(tl): b['seg_end'] = tl[i+1]['start'] if i + 1 < len(tl) else total
     json.dump(dict(beats=tl, total=total, voice_len=voice_len), open(f'{outdir}/timeline.json', 'w'), indent=1)
@@ -407,6 +475,9 @@ def make_audio(epath, outdir):
         for e in b.get('events', []):
             B = tb[b['id']]; ts = B['start'] + e['at'] * (B['end'] - B['start']); evt.append(dict(t=ts, kind=e['kind']))
             s = sfx(e['kind'], SR).astype(np.float32); a = int(ts*SR); L = min(len(s), N-a); sf[a:a+L] += s[:L]
+    stings = ([0.02] if ep.get('hook') else []) + [tb[b['id']]['start'] + 0.02 for b in ep['beats'] if b.get('rehook')]
+    for ts in stings:
+        s_ = sfx('sting', SR).astype(np.float32); a = int(ts*SR); L = min(len(s_), N-a); sf[a:a+L] += s_[:L]
     mix = voice + music + sf*0.9; mix = mix / max(1.0, np.max(np.abs(mix))/0.95)
     import scipy.io.wavfile as wf
     wf.write(f'{outdir}/mix.wav', SR, (mix*32767).astype(np.int16))
