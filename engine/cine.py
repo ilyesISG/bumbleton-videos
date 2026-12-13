@@ -25,12 +25,12 @@ TAGS = {'blue': (0.25, 0.55, 1.0), 'green': (0.25, 0.9, 0.4), 'gold': (1.0, 0.82
         'cyan': (0.3, 0.9, 1.0), 'none': None}
 
 DEFAULT_VOICES = {
-    'narrator': dict(voice='am_liam', speed=0.97, pitch=1.0),
+    'narrator': dict(voice='am_fenrir', speed=0.96, pitch=0.97, fx='narr'),
     'pip': dict(voice='am_puck', speed=0.95, pitch=1.16),
-    'mia': dict(voice='af_nicole', speed=0.95, pitch=1.10),
+    'mia': dict(voice='af_heart', speed=0.97, pitch=1.06),
     'leo': dict(voice='am_michael', speed=0.95, pitch=1.14),
     'sam': dict(voice='am_echo', speed=0.95, pitch=1.14),
-    'ana': dict(voice='af_bella', speed=0.95, pitch=1.10),
+    'ana': dict(voice='af_bella', speed=0.97, pitch=1.08),
     'zed': dict(voice='am_onyx', speed=0.92, pitch=1.0),
     'wren': dict(voice='af_sky', speed=0.95, pitch=1.05),
     'mayor': dict(voice='bm_george', speed=0.88, pitch=1.0),
@@ -91,6 +91,25 @@ def tts_clip(k, text_, spec):
     return s.astype(np.float32)
 
 
+def voice_fx(s, kind='char'):
+    """Studio-style chain: high-pass, presence, soft compression, short room reverb."""
+    from scipy.signal import butter, lfilter, fftconvolve
+    b, a = butter(2, 75 / (SR / 2), btype='high'); s = lfilter(b, a, s).astype(np.float32)
+    b, a = butter(2, [2200 / (SR / 2), 5200 / (SR / 2)], btype='band')
+    s = s + 0.30 * lfilter(b, a, s).astype(np.float32)                 # presence / clarity
+    if kind == 'narr':
+        b, a = butter(2, 260 / (SR / 2), btype='low'); s = s + 0.22 * lfilter(b, a, s).astype(np.float32)   # warmth
+    rms = np.sqrt(np.mean(s ** 2) + 1e-9); s = s / rms * 0.11                  # level
+    s = np.tanh(s * 2.2) / 2.2 * 2.0                                            # soft compression
+    wet, T = (0.16, 0.55) if kind == 'narr' else (0.08, 0.30)
+    n = int(SR * T); rng = np.random.RandomState(7)
+    ir = rng.randn(n).astype(np.float32) * np.exp(-np.arange(n) / SR * (6.0 / T)); ir[:int(0.012 * SR)] = 0
+    ir /= np.sqrt(np.sum(ir ** 2)) + 1e-9
+    r = fftconvolve(s, ir)[:len(s)].astype(np.float32)
+    out = s + wet * r * 3.0
+    m = np.max(np.abs(out)); return (out / m * 0.9).astype(np.float32) if m > 0 else out
+
+
 def noise_band(n, lo, hi, rng):
     x = rng.randn(n).astype(np.float32)
     from scipy.signal import butter, lfilter
@@ -127,6 +146,8 @@ def sfx(kind, dur=None):
     if kind == 'rain':
         n = int(SR * (dur or 4.0)); x = noise_band(n, 1500, 9000, rng) * 0.10
         return x
+    if kind == 'pop':
+        n = int(SR * 0.16); t = np.arange(n) / SR; return (np.sin(2 * np.pi * (520 + 1400 * t) * t) * np.exp(-t * 28) * 0.45).astype(np.float32)
     if kind == 'ding':
         n = int(SR * 0.9); t = np.arange(n) / SR; return (np.sin(2 * np.pi * 1568 * t) * np.exp(-t * 6) * 0.35).astype(np.float32)
     return np.zeros(int(SR * 0.1), dtype=np.float32)
@@ -150,7 +171,7 @@ def make_audio(epath, outdir):
         pause = sh.get('pause', 0.22)
         if sh.get('text'):
             who = sh.get('who', 'narrator'); spec = ep['voices'].get(who) or ep['voices']['narrator']
-            s = tts_clip(k, sh['text'], spec); dur = len(s) / SR
+            s = voice_fx(tts_clip(k, sh['text'], spec), spec.get('fx', 'char')); dur = len(s) / SR
         else:
             s = np.zeros(0, dtype=np.float32); dur = float(sh.get('dur', 1.5))
         words = sh['text'].split() if sh.get('text') else []
@@ -221,6 +242,13 @@ def make_audio(epath, outdir):
     if ep.get('hook'):
         put('hit', 0.02, 0.9)
     for sh, ti in zip(ep['shots'], shots):
+        if ti['start'] > 0.5 and not any(e['kind'] == 'whoosh' for e in sh.get('sfx', [])):
+            put('whoosh', max(0.0, ti['start'] - 0.12), 0.30)
+        hl = {re.sub(r'\W', '', h).lower() for h in sh.get('hl', [])}
+        for w in ti['words']:
+            if re.sub(r'\W', '', w['w']).lower() in hl:
+                put('pop', w['start'], 0.55)
+    for sh, ti in zip(ep['shots'], shots):
         for e in sh.get('sfx', []):
             put(e['kind'], ti['start'] + e.get('at', 0.0), e.get('gain', 1.0), e.get('dur'))
         if sh.get('rain'):
@@ -232,8 +260,16 @@ def make_audio(epath, outdir):
             for q in np.arange(0.2, ti['end'] - ti['start'] - 0.1, 0.38):
                 put('step', ti['start'] + q, 0.7)
     put('hit', total - tail - 0.05, 1.0) if end.get('hit', True) and end else None
-    mix = voice * 0.95 + music + sf * 0.9
-    mix = mix / max(1.0, np.max(np.abs(mix)) / 0.95)
+    # cinematic pulse under tense / magic parts, then duck the music under the voice
+    for sec in np.arange(0, total - 1.0, bar):
+        if mood_at(sec) in ('magic', 'tense', 'dark'):
+            hb = sfx('boom'); a = int(sec * SR); L = min(len(hb), N - a, int(SR * 1.2)); music[a:a + L] += hb[:L] * 0.10
+    from scipy.signal import butter, filtfilt
+    env = np.abs(voice); b, a_ = butter(2, 6 / (SR / 2)); env = filtfilt(b, a_, env)
+    duck = 1.0 - 0.62 * np.clip(env / 0.07, 0, 1)
+    music = music * 1.5 * duck.astype(np.float32)
+    mix = voice * 0.97 + music + sf * 0.9
+    mix = 0.89 * np.tanh(1.05 * mix / 0.89)   # loudness lift + soft limiter, peak below -1 dBFS
     import scipy.io.wavfile as wf
     wf.write(f'{outdir}/mix.wav', SR, (mix * 32767).astype(np.int16))
     return total
