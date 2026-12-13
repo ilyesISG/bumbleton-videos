@@ -62,7 +62,12 @@ jobs:
           while read -r ep; do
             [ -z "$ep" ] && continue
             id=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$ep")
-            python3 engine/engine.py build "$ep"
+            style=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('style',''))" "$ep")
+            if [ "$style" = "cine" ]; then
+              PARTS=4 python3 engine/cine.py build "$ep"
+            else
+              python3 engine/engine.py build "$ep"
+            fi
             mp4="engine/out/$id/$id.mp4"
             ffprobe -v error -show_entries format=duration,size -of default=nw=1 "$mp4"
             gh release delete "$id" --yes --cleanup-tag 2>/dev/null || true

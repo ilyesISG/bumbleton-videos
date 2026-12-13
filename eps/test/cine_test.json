@@ -1,0 +1,947 @@
+{
+ "id": "cine_test",
+ "title": "Why Is Pip's Tag Empty?",
+ "style": "cine",
+ "bpm": 78,
+ "hook": {
+  "text": "PIP'S TAG|HAS NO COLOR",
+  "secs": 2.8,
+  "hl": [
+   "NO",
+   "COLOR"
+  ]
+ },
+ "cast": {
+  "pip": {
+   "scarf": [
+    0.95,
+    0.55,
+    0.3
+   ]
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "In Name Tag Academy, your tag glows with your special power.",
+   "hl": [
+    "glows",
+    "power"
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "mia",
+     "pip",
+     "ana"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.9,
+      6
+     ],
+     "tag": "blue",
+     "glow": true,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.3,
+      6
+     ],
+     "tag": "green",
+     "glow": true,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.3,
+      6
+     ],
+     "tag": "white",
+     "glow": false,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      3.9,
+      6
+     ],
+     "tag": "gold",
+     "glow": true,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 30
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Blue means brave. Green means kind. Gold means clever.",
+   "hl": [
+    "brave",
+    "kind",
+    "clever"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "mia",
+     "ana"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "anim": "cheer"
+    },
+    {
+     "c": "mia",
+     "anim": "wave"
+    },
+    {
+     "c": "ana",
+     "anim": "cheer"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 30
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Pip's tag was plain white. No glow. No color. Nothing.",
+   "hl": [
+    "plain",
+    "nothing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Why is mine empty?",
+   "hl": [
+    "empty"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "side": -20,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So every morning, Pip hid his tag under a big scarf.",
+   "hl": [
+    "hid"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "pip",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      9
+     ],
+     "to": [
+      0,
+      4.5
+     ],
+     "emo": "worry"
+    }
+   ],
+   "walk": true
+  },
+  {
+   "who": "mia",
+   "text": "Pip, why do you hide it?",
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "az": 195,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -2.6,
+      3.6
+     ],
+     "toward": "pip",
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      4.5
+     ],
+     "toward": "mia",
+     "anim": "hide",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Because maybe I don't have a power.",
+   "hl": [
+    "power"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "side": -25,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Everyone has a power, Pip. Yours is just waiting.",
+   "hl": [
+    "waiting"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.2,
+      5
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 195
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Pip smiled a little. But he kept his scarf on anyway.",
+   "hl": [
+    "scarf"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "pip",
+     "mia"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      1.1,
+      5
+     ],
+     "anim": "sad",
+     "emo": "smile",
+     "yaw": 165
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.1,
+      5
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 195
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then came Festival Day. And the great bell tower began to shake.",
+   "hl": [
+    "shake"
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "clear": true,
+   "cam": {
+    "shot": "establish",
+    "shake": {
+     "at": 1.8,
+     "amp": 0.6
+    }
+   },
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 1.8
+    }
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      8
+     ]
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3,
+      9
+     ]
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      9
+     ]
+    },
+    {
+     "c": "ana",
+     "pos": [
+      6,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "A giant storm rolled over the town. Every glowing tag began to flicker.",
+   "hl": [
+    "storm",
+    "flicker"
+   ],
+   "time": "storm",
+   "rain": true,
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "mia",
+     "pip",
+     "ana"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.9,
+      6
+     ],
+     "tag": "blue",
+     "tag_to": "grey",
+     "tag_at": 0.7,
+     "glow": true,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.3,
+      6
+     ],
+     "tag": "green",
+     "tag_to": "grey",
+     "tag_at": 0.75,
+     "glow": true,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.3,
+      6
+     ],
+     "tag": "white",
+     "glow": false,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      3.9,
+      6
+     ],
+     "tag": "gold",
+     "tag_to": "grey",
+     "tag_at": 0.8,
+     "glow": true,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "k": "rain"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "My tag is fading!",
+   "hl": [
+    "fading"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 20,
+    "move": "push"
+   },
+   "rain": true,
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -2.0,
+      5
+     ],
+     "toward": [
+      0,
+      -20
+     ],
+     "tag": "blue",
+     "tag_to": "grey",
+     "tag_at": 0.5,
+     "glow": true,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "k": "rain"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "One by one, the colors went out. Everyone was scared.",
+   "hl": [
+    "scared"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mia",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "rain": true,
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5
+     ],
+     "tag": "grey",
+     "glow": false,
+     "anim": "hide",
+     "emo": "worry"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.6,
+      5
+     ],
+     "tag": "grey",
+     "glow": false,
+     "anim": "hide",
+     "emo": "worry"
+    }
+   ],
+   "fx": [
+    {
+     "k": "rain"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Everyone, except Pip. Because his tag started to glow.",
+   "hl": [
+    "except",
+    "glow"
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "rain": true,
+   "cam": {
+    "shot": "low",
+    "on": "pip",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "tag": "white",
+     "glow": true,
+     "glow_at": 0.6,
+     "anim": "power",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 2.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "rain"
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2.4,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "What is happening to me?",
+   "hl": [
+    "happening"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "side": 10,
+    "move": "push"
+   },
+   "rain": true,
+   "actors": [
+    {
+     "c": "pip",
+     "anim": "power",
+     "emo": "shock",
+     "glow": true
+    }
+   ],
+   "fx": [
+    {
+     "k": "rain",
+     "a": 0.8
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5
+     ],
+     "r": 1.8,
+     "n": 20
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The whole town stared at Pip. Nobody said a word.",
+   "hl": [
+    "stared",
+    "word"
+   ],
+   "mood": "magic",
+   "rain": true,
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "pip",
+     "mia",
+     "leo",
+     "ana"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "power",
+     "emo": "shock",
+     "glow": true,
+     "yaw": 180
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "ana",
+     "pos": [
+      6,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    {
+     "k": "rain"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Pip! You are glowing!",
+   "hl": [
+    "glowing"
+   ],
+   "mood": "magic",
+   "rain": true,
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.2,
+      5
+     ],
+     "anim": "cheer",
+     "emo": "shock",
+     "yaw": 195
+    }
+   ],
+   "fx": [
+    {
+     "k": "rain"
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      -1.2,
+      3.2,
+      5
+     ],
+     "r": 1.6,
+     "n": 14
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "A beam of light shot into the sky, and the dark clouds began to open.",
+   "hl": [
+    "light",
+    "open"
+   ],
+   "mood": "magic",
+   "rain": true,
+   "cam": {
+    "a": {
+     "eye": [
+      0,
+      1.4,
+      -2
+     ],
+     "tgt": [
+      0,
+      4,
+      5
+     ],
+     "fov": 56
+    },
+    "b": {
+     "eye": [
+      0,
+      1.4,
+      -2
+     ],
+     "tgt": [
+      0,
+      15,
+      9
+     ],
+     "fov": 58
+    }
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "anim": "power",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "rain",
+     "a": 0.6
+    },
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.2,
+      5
+     ],
+     "b": [
+      0,
+      24,
+      9
+     ],
+     "from_u": 0.2,
+     "to_u": 0.9,
+     "size": 1.1
+    },
+    {
+     "k": "flash",
+     "at": 0.75,
+     "a": 0.7
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But the light was not gold, or blue, or green. It was a color nobody had ever seen.",
+   "hl": [
+    "nobody",
+    "seen"
+   ],
+   "time": "dusk",
+   "mood": "magic",
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "pip",
+     "mia",
+     "leo",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "power",
+     "emo": "happy",
+     "glow": true
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      6,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      5
+     ],
+     "r": 5,
+     "n": 36,
+     "col": [
+      1,
+      0.6,
+      0.95
+     ]
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Then... what is my power?",
+   "hl": [
+    "power"
+   ],
+   "mood": "magic",
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "idle",
+     "emo": "determined",
+     "glow": true,
+     "yaw": 165
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      5
+     ],
+     "r": 1.8,
+     "n": 20,
+     "col": [
+      1,
+      0.6,
+      0.95
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "What is Pip's power?",
+  "tail_line": "Part 2 next",
+  "tail": 2.6
+ }
+}
