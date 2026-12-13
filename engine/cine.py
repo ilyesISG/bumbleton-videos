@@ -249,14 +249,30 @@ def make_audio(epath, outdir):
         music[a:a + len(b)] += (b * np.minimum(np.arange(len(b)) / (0.4 * SR), 1) * np.exp(-np.arange(len(b)) / SR * 0.5)).astype(np.float32)
     ambient = ep.get('music') == 'ambient'
     if ambient:
+        # cinematic dark bed that is audible on phone speakers: mid-register pad, slow swells, glass tones, heartbeat pulse
         for sec in np.arange(0, total, bar * 2):
-            ch = chord_at(sec); a = int(sec * SR); L = min(int(SR * bar * 2.3), N - a)
+            ch = chord_at(sec); a = int(sec * SR); L = min(int(SR * bar * 2.4), N - a)
             if L <= 0:
                 break
             ar = np.arange(L) / SR
-            d = (np.sin(2 * np.pi * note(ch[0] - 36) * ar) * 0.5 + np.sin(2 * np.pi * note(ch[0] - 24) * ar) * 0.25 + np.sin(2 * np.pi * note(ch[1] - 24) * ar) * 0.18) * (0.75 + 0.25 * np.sin(2 * np.pi * 0.22 * ar))
-            w = np.minimum(ar / 1.5, 1) * np.minimum((L / SR - ar) / 1.5, 1)
-            music[a:a + L] += (d * w * 0.20).astype(np.float32)
+            lfo = 0.8 + 0.2 * np.sin(2 * np.pi * 0.17 * ar + sec)
+            pad = np.zeros(L)
+            for m in (ch[0], ch[1], ch[2], ch[0] + 12, ch[1] + 12):
+                f0 = note(m)
+                for det in (-0.6, 0.0, 0.6):
+                    fd = f0 * 2 ** (det / 1200 * 8)
+                    pad += (np.sin(2 * np.pi * fd * ar) + 0.5 * np.sin(2 * np.pi * 2 * fd * ar) + 0.25 * np.sin(2 * np.pi * 3 * fd * ar)) * 0.06
+            pad += np.sin(2 * np.pi * note(ch[0] - 12) * ar) * 0.14      # low body
+            w = np.minimum(ar / 2.2, 1) * np.minimum((L / SR - ar) / 2.2, 1)
+            music[a:a + L] += (pad * lfo * w * 0.9).astype(np.float32)
+        for sec in np.arange(0, total - 1.0, bar):          # soft heartbeat pulse every bar
+            hb = sfx('heartbeat'); a = int(sec * SR); L = min(len(hb), N - a)
+            music[a:a + L] += hb[:L] * 0.16
+        for sec in np.arange(bar * 1.5, total - 1.0, bar * 2):   # high glass tone
+            ch = chord_at(sec); n = int(SR * 2.4); ar = np.arange(n) / SR; a = int(sec * SR); L = min(n, N - a)
+            if L > 0:
+                g = (np.sin(2 * np.pi * note(ch[2] + 24) * ar) + 0.3 * np.sin(2 * np.pi * note(ch[2] + 31) * ar)) * np.exp(-ar * 1.6) * 0.13
+                music[a:a + L] += g[:L].astype(np.float32)
     step = beat / 2
     for i in range(int(total / step) + 2):
         if ambient:
@@ -308,9 +324,10 @@ def make_audio(epath, outdir):
             hb = sfx('boom'); a = int(sec * SR); L = min(len(hb), N - a, int(SR * 1.2)); music[a:a + L] += hb[:L] * 0.10
     from scipy.signal import butter, filtfilt
     env = np.abs(voice); b, a_ = butter(2, 6 / (SR / 2)); env = filtfilt(b, a_, env)
-    duck = 1.0 - 0.62 * np.clip(env / 0.07, 0, 1)
-    music = music * 1.5 * duck.astype(np.float32)
+    duck = 1.0 - (0.42 if ambient else 0.62) * np.clip(env / 0.07, 0, 1)
+    music = music * (2.1 if ambient else 1.5) * duck.astype(np.float32)
     mix = voice * 0.97 + music + sf * 0.9
+    import scipy.io.wavfile as _wf; _wf.write(f'{outdir}/music_stem.wav', SR, (np.clip(music, -1, 1) * 32767).astype(np.int16))
     mix = 0.89 * np.tanh(1.05 * mix / 0.89)   # loudness lift + soft limiter, peak below -1 dBFS
     import scipy.io.wavfile as wf
     wf.write(f'{outdir}/mix.wav', SR, (mix * 32767).astype(np.int16))
