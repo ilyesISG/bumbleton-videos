@@ -11,6 +11,7 @@ import numpy as np
 import cairo
 from r3d import Camera, draw_soups, W, H, norm, rot_y
 import cine_world as cw
+import cine_sets as cs
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_part import text, twidth, circle, star4, clamp, lerp, smooth, pop   # noqa
@@ -146,6 +147,35 @@ def sfx(kind, dur=None):
     if kind == 'rain':
         n = int(SR * (dur or 4.0)); x = noise_band(n, 1500, 9000, rng) * 0.10
         return x
+    if kind == 'click':
+        n = int(SR * 0.5); t = np.arange(n) / SR
+        return (np.sin(2 * np.pi * 1900 * t) * np.exp(-t * 90) * 0.5 + np.sin(2 * np.pi * 420 * t) * np.exp(-t * 30) * 0.5 + noise_band(n, 800, 6000, rng) * np.exp(-t * 120) * 0.3).astype(np.float32)
+    if kind == 'creak':
+        n = int(SR * 1.3); t = np.arange(n) / SR
+        f = 180 + 60 * np.sin(2 * np.pi * 2.2 * t) + 40 * t
+        return (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.18 * np.sin(np.pi * t / t[-1]) + noise_band(n, 300, 1800, rng) * 0.12 * np.sin(np.pi * t / t[-1])).astype(np.float32)
+    if kind == 'scratch':
+        n = int(SR * 0.7); t = np.arange(n) / SR
+        return (noise_band(n, 2000, 7000, rng) * (0.5 + 0.5 * np.sin(2 * np.pi * 9 * t)) ** 2 * np.sin(np.pi * t / t[-1]) * 0.4).astype(np.float32)
+    if kind == 'wind':
+        n = int(SR * (dur or 4.0)); t = np.arange(n) / SR
+        return (noise_band(n, 150, 900, rng) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.35 * t)) * 0.22).astype(np.float32)
+    if kind == 'tick':
+        n = int(SR * 0.08); t = np.arange(n) / SR
+        return (np.sin(2 * np.pi * 1200 * t) * np.exp(-t * 90) * 0.4).astype(np.float32)
+    if kind == 'heartbeat':
+        n = int(SR * 1.0); t = np.arange(n) / SR
+        b = lambda t0: np.where(t > t0, np.sin(2 * np.pi * 55 * (t - t0)) * np.exp(-(t - t0) * 14), 0)
+        return ((b(0.0) + 0.7 * b(0.22)) * 0.8).astype(np.float32)
+    if kind == 'hum':
+        n = int(SR * 4.0); t = np.arange(n) / SR
+        seq = [261.6, 329.6, 392.0, 329.6]; x = np.zeros(n)
+        for i in range(8):
+            f = seq[i % 4] * 0.5; a = int(i * 0.5 * SR); L = min(int(0.62 * SR), n - a)
+            if L > 0:
+                q = np.arange(L) / SR
+                x[a:a + L] += (np.sin(2 * np.pi * f * q + 0.5 * np.sin(2 * np.pi * 5 * q)) + 0.4 * np.sin(2 * np.pi * 2 * f * q)) * np.sin(np.pi * q / q[-1]) ** 0.7 * 0.22
+        return x.astype(np.float32)
     if kind == 'pop':
         n = int(SR * 0.16); t = np.arange(n) / SR; return (np.sin(2 * np.pi * (520 + 1400 * t) * t) * np.exp(-t * 28) * 0.45).astype(np.float32)
     if kind == 'ding':
@@ -168,7 +198,7 @@ def make_audio(epath, outdir):
     k = Kokoro(f'{MODELS}/kokoro-v1.0.onnx', f'{MODELS}/voices-v1.0.bin')
     t = 0.0; chunks = []; shots = []
     for sh in ep['shots']:
-        pause = sh.get('pause', 0.22)
+        pause = sh.get('pause', ep.get('pause', 0.22))
         if sh.get('text'):
             who = sh.get('who', 'narrator'); spec = ep['voices'].get(who) or ep['voices']['narrator']
             s = voice_fx(tts_clip(k, sh['text'], spec), spec.get('fx', 'char')); dur = len(s) / SR
@@ -217,8 +247,20 @@ def make_audio(epath, outdir):
         music[a:a + L] += (pad * w * 0.12).astype(np.float32)
         bn = int(SR * bar); b = np.sin(2 * np.pi * note(ch[0] - 24) * (np.arange(min(bn, N - a)) / SR)) * 0.25
         music[a:a + len(b)] += (b * np.minimum(np.arange(len(b)) / (0.4 * SR), 1) * np.exp(-np.arange(len(b)) / SR * 0.5)).astype(np.float32)
+    ambient = ep.get('music') == 'ambient'
+    if ambient:
+        for sec in np.arange(0, total, bar * 2):
+            ch = chord_at(sec); a = int(sec * SR); L = min(int(SR * bar * 2.3), N - a)
+            if L <= 0:
+                break
+            ar = np.arange(L) / SR
+            d = (np.sin(2 * np.pi * note(ch[0] - 36) * ar) * 0.5 + np.sin(2 * np.pi * note(ch[0] - 24) * ar) * 0.25 + np.sin(2 * np.pi * note(ch[1] - 24) * ar) * 0.18) * (0.75 + 0.25 * np.sin(2 * np.pi * 0.22 * ar))
+            w = np.minimum(ar / 1.5, 1) * np.minimum((L / SR - ar) / 1.5, 1)
+            music[a:a + L] += (d * w * 0.20).astype(np.float32)
     step = beat / 2
     for i in range(int(total / step) + 2):
+        if ambient:
+            break
         st = i * step
         if st >= total - 0.3:
             break
@@ -282,7 +324,12 @@ STATIC = {}
 def get_static(setname, tod):
     key = (setname, tod)
     if key not in STATIC:
-        STATIC[key] = cw.build_hall(tod) if setname == 'hall' else cw.build_town(tod)
+        if setname == 'hall':
+            STATIC[key] = cw.build_hall(tod)
+        elif setname in cs.SETS:
+            STATIC[key] = cs.SETS[setname](tod)
+        else:
+            STATIC[key] = cw.build_town(tod)
     return STATIC[key]
 
 
@@ -384,6 +431,15 @@ class Show:
         dist, ey, ty, fov = P
         if len(pts) > 1:
             dist = max(dist, (2 * spread + 3.0) / 0.52)
+        if shot in ('aerial', 'drone'):
+            x0 = c.get('x', 0)
+            if shot == 'aerial':
+                ev = dict(eye=[x0, c.get('h', 46), c.get('z', -26)], tgt=[0, 2, 36], fov=58)
+                ev2 = dict(eye=[x0, c.get('h', 46) - 14, c.get('z', -26) + 20], tgt=[0, 4, 44], fov=58)
+            else:
+                ev = dict(eye=[x0 - 14, 16, -10], tgt=[x0, 5, 30], fov=60)
+                ev2 = dict(eye=[x0 + 14, 14, 0], tgt=[x0, 5, 34], fov=60)
+            return dict(a=ev, b=ev2, shake=c.get('shake'))
         if shot == 'establish':
             ev = dict(eye=[c.get('x', 0), c.get('h', 13), c.get('z', -26)], tgt=[0, 7, 40], fov=58)
             ev2 = dict(eye=[c.get('x', 0), c.get('h', 13) - 3, c.get('z', -26) + 14], tgt=[0, 6, 40], fov=58)
@@ -562,8 +618,9 @@ def draw_frame(ctx, T, show, cache):
             tgt = [tgt[0] + dec * math.sin(q * 53), tgt[1] + dec * math.cos(q * 71), tgt[2]]
     # end-card slow push on the last shot
     cam = Camera(eye, tgt, fov)
-    light = cw.make_light('indoor' if r['set'] == 'hall' else tod)
-    cw.draw_sky(ctx, cam, 'indoor' if r['set'] == 'hall' else tod, T)
+    ltod = cs.SET_LIGHT.get(r['set']) or tod
+    light = cw.make_light(ltod)
+    cw.draw_sky(ctx, cam, ltod, T)
     static = get_static(r['set'], 'night' if tod == 'night' else 'day')
     soups = [static]; fxp = []
     talker = sh.get('who') if sh.get('text') else None
@@ -595,8 +652,10 @@ def draw_frame(ctx, T, show, cache):
         if glw and a.get('glow_at') is not None and lt < a['glow_at'] * dur:
             glw = None
         sp, fxs = cw.build_actor(look, pos, yaw, anim, T, talking, emo, tag, glw, scale=a.get('scale', 1.0), blink_seed=hash(a['c']) % 10 / 3.0,
-                                 sink=a.get('sink', 0.0))
+                                 sink=a.get('sink', 0.0), opts=dict(hold=a.get('hold'), tally=a.get('tally')))
         soups.append(sp); fxp.extend(fxs)
+    for pp in sh.get('props', []):
+        soups.append(cs.build_prop(pp, T))
     draw_soups(ctx, cam, light, soups)
     for (pos, col, rad) in fxp:
         sx, sy, z = cam.project(pos)

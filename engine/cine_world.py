@@ -21,6 +21,8 @@ TOD = {
     'dusk':  dict(sky=((0.32, 0.30, 0.62), (1.0, 0.66, 0.45)), light=dict(direction=(0.7, 0.35, -0.3), amb=0.50, dif=0.60, tint=(1.0, 0.86, 0.78), fog=(0.95, 0.72, 0.62), fog_near=50.0, fog_far=220.0)),
     'night': dict(sky=((0.03, 0.04, 0.15), (0.15, 0.18, 0.38)), light=dict(direction=(0.3, 0.8, -0.4), amb=0.42, dif=0.32, tint=(0.62, 0.70, 1.0), fog=(0.10, 0.13, 0.28), fog_near=40.0, fog_far=180.0)),
     'storm': dict(sky=((0.22, 0.26, 0.34), (0.50, 0.56, 0.64)), light=dict(direction=(0.3, 0.9, -0.2), amb=0.52, dif=0.28, tint=(0.82, 0.88, 0.98), fog=(0.45, 0.52, 0.60), fog_near=35.0, fog_far=150.0)),
+    'dim': dict(sky=((0.04, 0.05, 0.14), (0.12, 0.14, 0.30)), light=dict(direction=(0.2, 0.9, -0.4), amb=0.50, dif=0.30, tint=(1.0, 0.88, 0.74), fog=(0.08, 0.09, 0.14), fog_near=45.0, fog_far=170.0)),
+    'dread': dict(sky=((0.02, 0.05, 0.05), (0.06, 0.12, 0.10)), light=dict(direction=(0.1, 0.9, -0.3), amb=0.62, dif=0.34, tint=(0.85, 1.0, 0.92), fog=(0.03, 0.07, 0.06), fog_near=70.0, fog_far=260.0)),
     'indoor': dict(sky=((0.5, 0.7, 0.95), (0.85, 0.93, 1.0)), light=dict(direction=(0.35, 0.8, -0.45), amb=0.64, dif=0.40, tint=(1.0, 0.97, 0.9), fog=(0.9, 0.88, 0.8), fog_near=60.0, fog_far=200.0)),
 }
 
@@ -243,6 +245,17 @@ def pose_for(anim, t, speed=1.0):
         p.update(la=(1.2, 0.25), ra=(1.2, 0.25), hp=0.2, lean=0.1)
     elif anim == 'wave':
         p.update(ra=(math.pi - 0.5, 0.3 + 0.3 * math.sin(t * 8)), la=(0.05, 0.05))
+    elif anim == 'stiff':      # frozen, arms straight, no bob
+        p.update(la=(0.0, 0.02), ra=(0.0, 0.02))
+    elif anim == 'stare':      # frozen, head up slightly
+        p.update(la=(0.0, 0.02), ra=(0.0, 0.02), hp=-0.08)
+    elif anim == 'count':      # hand to chin, thinking
+        p.update(ra=(1.9, 0.15), la=(0.05, 0.05), hp=0.12, bob=0.02 * s)
+    elif anim == 'handshake':  # pumping hand forward
+        p.update(ra=(1.35 + 0.35 * math.sin(t * 9), 0.05), la=(0.05, 0.05), bob=0.02 * s)
+    elif anim == 'carry':      # one arm slightly out for a suitcase, calm walk
+        a = math.sin(t * 6.5)
+        p.update(la=(0.5 * a, 0.05), ra=(0.0, 0.08), ll=-0.55 * a, rl=0.55 * a, bob=0.05 * abs(math.cos(t * 6.5)))
     elif anim == 'power':      # arms spread
         p.update(la=(0.3, 1.2), ra=(0.3, 1.2), hp=-0.25, bob=0.05 * math.sin(t * 4))
     else:  # idle
@@ -262,7 +275,8 @@ class Actor:
         self.look = look
 
 
-def build_actor(look, pos, yaw, anim, t, talking, emo, tag, glow, scale=1.0, blink_seed=0.0, sink=0.0):
+def build_actor(look, pos, yaw, anim, t, talking, emo, tag, glow, scale=1.0, blink_seed=0.0, sink=0.0, opts=None):
+    opts = opts or {}
     """returns (Soup, [fxpoints]). yaw in radians, 0 faces +z."""
     s = Soup()
     px, pz = pos
@@ -313,6 +327,16 @@ def build_actor(look, pos, yaw, anim, t, talking, emo, tag, glow, scale=1.0, bli
         Rp = rot_z(sign * spread) @ rot_x(-pitch)
         s.box(oid, Wd(sh_ + Rp @ np.array([0, -0.38, 0])), (0.52 * sc, 0.76 * sc, 0.56 * sc), shirt, R=RL @ Rp)
         s.box(oid, Wd(sh_ + Rp @ np.array([0, -0.98, 0])), (0.48 * sc, 0.48 * sc, 0.52 * sc), skin, R=RL @ Rp)
+    if look.get('tally') or opts.get('tally'):
+        s.box(oid, Wd(tc + np.array([-0.05, 0.05, 0.385])), (0.85, 1.0, 0.04), (0.98, 0.98, 0.96), R=RL, bias=0.5)
+        for j in range(5):
+            s.box(oid, Wd(tc + np.array([-0.05, 0.38 - j * 0.19, 0.41])), (0.65, 0.04, 0.02), (0.15, 0.15, 0.2), R=RL, bias=0.7)
+    hold = opts.get('hold') or look.get('hold')
+    if hold == 'suitcase':
+        s.box(oid, Wd(np.array([1.12, 0.95, 0.15])), (0.4, 1.0, 1.4), (0.78, 0.80, 0.84), R=RL, bias=0.1)
+        s.box(oid, Wd(np.array([1.12, 1.55, 0.15])), (0.2, 0.15, 0.6), (0.25, 0.25, 0.28), R=RL, bias=0.1)
+    elif hold == 'notebook':
+        s.box(oid, Wd(np.array([0.95, 1.4, 0.45])), (0.7, 0.15, 0.9), (0.2, 0.3, 0.6), R=RL)
     # head
     neck = np.array([0, 2.5, 0])
     Rh = rot_y(P['hy']) @ rot_x(P['hp'])
@@ -330,13 +354,15 @@ def build_actor(look, pos, yaw, anim, t, talking, emo, tag, glow, scale=1.0, bli
     def hb(off, size, col, R2=None):
         s.box(oid, HP(off), (size[0] * sc, size[1] * sc, size[2] * sc), col, R=RHW @ (np.eye(3) if R2 is None else R2))
 
-    blink = ((t + blink_seed) % 3.3) > 3.18
+    blink = ((t + blink_seed) % 3.3) > 3.18 and emo not in ('creepy', 'blank')
     ey = 0.06
     eh = 0.05 if blink else 0.24
     ecol = tuple(look.get('eyes', (0.08, 0.08, 0.1)))
     glow_eyes = (glow == 'eyes')
     if emo == 'shock':
         eh *= 1.35
+    if emo in ('creepy', 'blank'):
+        eh = 0.30
     for ex in (-0.22, 0.22):
         if glow_eyes:
             gc = tuple(look.get('glow', (1.0, 0.9, 0.3)))
@@ -344,8 +370,12 @@ def build_actor(look, pos, yaw, anim, t, talking, emo, tag, glow, scale=1.0, bli
             Fq(ex, ey, 0.14, eh * 0.7, gc, bias=1.2, glw=1.0)
             fx.append((HP((ex, ey, 0.55)), gc, 0.55 * sc))
         else:
-            Fq(ex, ey, 0.13, eh, ecol, bias=1.0)
-            if not blink:
+            if emo in ('creepy', 'blank'):
+                Fq(ex, ey, 0.24, 0.30, (1, 1, 1), bias=1.0)
+                Fq(ex, ey, 0.10, 0.12, ecol, bias=1.2)
+            else:
+                Fq(ex, ey, 0.13, eh, ecol, bias=1.0)
+            if not blink and emo not in ('creepy', 'blank'):
                 Fq(ex + 0.025, ey + eh * 0.2, 0.045, 0.07, (1, 1, 1), zoff=0.509, bias=1.2)
     brow = dark(hair, 0.85)
     if emo in ('worry', 'sad'):
@@ -362,6 +392,11 @@ def build_actor(look, pos, yaw, anim, t, talking, emo, tag, glow, scale=1.0, bli
         Fq(0, -0.26, 0.26, 0.05 + 0.17 * talking, mcol, bias=1.0)
     elif emo in ('sad', 'worry'):
         Fq(0, -0.30, 0.22, 0.05, mcol); Fq(-0.12, -0.33, 0.06, 0.05, mcol); Fq(0.12, -0.33, 0.06, 0.05, mcol)
+    elif emo == 'creepy':
+        Fq(0, -0.22, 0.74, 0.10, (0.15, 0.05, 0.05), bias=1.0); Fq(0, -0.20, 0.64, 0.05, (1, 1, 1), bias=1.2)
+        Fq(-0.40, -0.16, 0.08, 0.12, (0.15, 0.05, 0.05)); Fq(0.40, -0.16, 0.08, 0.12, (0.15, 0.05, 0.05))
+    elif emo == 'blank':
+        Fq(0, -0.28, 0.3, 0.04, mcol)
     elif emo == 'shock':
         Fq(0, -0.27, 0.16, 0.2, mcol)
     elif emo == 'determined':

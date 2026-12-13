@@ -32,3 +32,13 @@ Hook (cold open, a question or a strange fact) -> normal world in 2 shots -> a p
 
 ## Check and render
 `python3 tools/cine_validate.py eps/queue/<id>.json` must pass (length, voices, hook, kid-safe words, cliffhanger). Push the JSON to `eps/queue/` and the "Render episode" workflow renders it.
+
+## Mystery format (narrator-led, 90-115 s) - see eps/test/mystery1.json and tools/make_mystery1.py
+Top level extras: `"music":"ambient"` (dark drone instead of arpeggio), `"pause":0.12`, narrator voice override `{"voice":"am_onyx","speed":1.07,"pitch":0.96}`, first-person narrator ("I'm Kai...").
+Extra sets (`set`): `plaza` (two giant doors, wall, crowd, barriers), `chamber` (two doors, dark corridor), `bank`, `bakery`, `bedroom` (bed, window, calendar with crossed days), `nightstreet` (lit windows with silhouettes), `hall` (classroom), `town`.
+Cameras: `aerial` (high flyover), `drone` (sweep), plus `az` (absolute azimuth degrees; `180` = camera behind a character with `yaw:0`, looking toward the doors/windows).
+Anims: stiff, stare, count, handshake, carry. Emotions: creepy (wide eyes, huge grin), blank. Actor keys: `hold` (`notebook`/`suitcase`), `tally` (tally sheet on the chest), `tag:"gold"`+`glow:true` = a glowing medal.
+Props (shot key `props`): `{k:"cake",pos:[x,z],y,frosting}`, `{k:"countdown",pos:[x,z],y,text:"10",w,h}`, `suitcase`, `door`, `notebook`, `cakes`.
+SFX: click, creak, scratch, wind, tick, heartbeat, hum (four-note hum), plus whoosh/hit/boom/riser/shimmer.
+Story recipe: hook rule -> normal life -> the rule everyone follows -> a friend changes -> clues counted by the hero -> the secret reveal at 60% -> the plan -> climax at the doors -> cliffhanger. Keep it a gentle mystery for kids: nobody is hurt; the "scary" part is people who stopped laughing.
+Beware: wall objects are sorted by their centre; give back walls a centre behind everything in front of them.

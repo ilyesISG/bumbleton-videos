@@ -1,0 +1,1326 @@
+{
+ "id": "mystery1",
+ "title": "The Bright Door (Lantern Town)",
+ "style": "cine",
+ "music": "ambient",
+ "bpm": 66,
+ "pause": 0.12,
+ "hook": {
+  "text": "AT THIRTEEN|YOU MUST CHOOSE|A DOOR",
+  "secs": 2.8,
+  "hl": [
+   "CHOOSE",
+   "DOOR"
+  ]
+ },
+ "cast": {
+  "kai": {
+   "name": "Kai",
+   "skin": [
+    0.97,
+    0.8,
+    0.25
+   ],
+   "shirt": [
+    0.55,
+    0.3,
+    0.7
+   ],
+   "pants": [
+    0.2,
+    0.2,
+    0.3
+   ],
+   "hair": [
+    0.2,
+    0.15,
+    0.1
+   ],
+   "hairstyle": "short",
+   "hat": "cap",
+   "hatcol": [
+    0.9,
+    0.7,
+    0.2
+   ],
+   "tally": true
+  },
+  "theo": {
+   "name": "Theo",
+   "skin": [
+    0.97,
+    0.8,
+    0.25
+   ],
+   "shirt": [
+    0.25,
+    0.55,
+    0.9
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.35
+   ],
+   "hair": [
+    0.5,
+    0.25,
+    0.1
+   ],
+   "hairstyle": "spiky"
+  },
+  "mira": {
+   "name": "Mira",
+   "skin": [
+    0.97,
+    0.8,
+    0.25
+   ],
+   "shirt": [
+    0.9,
+    0.4,
+    0.55
+   ],
+   "pants": [
+    0.3,
+    0.25,
+    0.4
+   ],
+   "hair": [
+    0.15,
+    0.1,
+    0.1
+   ],
+   "hairstyle": "long"
+  },
+  "mom": {
+   "name": "Mom",
+   "skin": [
+    0.97,
+    0.8,
+    0.25
+   ],
+   "shirt": [
+    0.35,
+    0.7,
+    0.55
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.4
+   ],
+   "hair": [
+    0.45,
+    0.25,
+    0.15
+   ],
+   "hairstyle": "bun"
+  },
+  "stu1": {
+   "name": "S1",
+   "skin": [
+    0.97,
+    0.8,
+    0.25
+   ],
+   "shirt": [
+    0.9,
+    0.5,
+    0.2
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.4
+   ],
+   "hair": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "hairstyle": "curly"
+  },
+  "stu2": {
+   "name": "S2",
+   "skin": [
+    0.97,
+    0.8,
+    0.25
+   ],
+   "shirt": [
+    0.3,
+    0.7,
+    0.4
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.4
+   ],
+   "hair": [
+    0.7,
+    0.5,
+    0.2
+   ],
+   "hairstyle": "short"
+  },
+  "stu3": {
+   "name": "S3",
+   "skin": [
+    0.97,
+    0.8,
+    0.25
+   ],
+   "shirt": [
+    0.8,
+    0.3,
+    0.3
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.4
+   ],
+   "hair": [
+    0.2,
+    0.1,
+    0.1
+   ],
+   "hairstyle": "spiky"
+  }
+ },
+ "voices": {
+  "narrator": {
+   "voice": "am_onyx",
+   "speed": 1.07,
+   "pitch": 0.96
+  },
+  "theo": {
+   "voice": "am_michael",
+   "speed": 0.8,
+   "pitch": 0.93
+  },
+  "mira": {
+   "voice": "af_heart",
+   "speed": 0.82,
+   "pitch": 0.98
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "In Lantern Town, there are two giant doors.",
+   "hl": [
+    "two",
+    "giant"
+   ],
+   "cam": {
+    "shot": "aerial"
+   },
+   "actors": [],
+   "set": "plaza",
+   "time": "day",
+   "mood": "dark"
+  },
+  {
+   "who": "narrator",
+   "text": "One glows bright green. The other is pitch black.",
+   "hl": [
+    "green",
+    "black"
+   ],
+   "cam": {
+    "a": {
+     "eye": [
+      0,
+      2.5,
+      22
+     ],
+     "tgt": [
+      0,
+      12,
+      49
+     ],
+     "fov": 62
+    },
+    "b": {
+     "eye": [
+      0,
+      3.5,
+      32
+     ],
+     "tgt": [
+      0,
+      12,
+      49
+     ],
+     "fov": 60
+    }
+   },
+   "actors": []
+  },
+  {
+   "who": "narrator",
+   "text": "When you turn thirteen, you must walk in and choose.",
+   "hl": [
+    "thirteen",
+    "choose"
+   ],
+   "cam": {
+    "shot": "full",
+    "on": "theo",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "theo",
+     "pos": [
+      0,
+      8
+     ],
+     "yaw": 180,
+     "to": [
+      0,
+      14
+     ],
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Everyone picks the bright door.",
+   "hl": [
+    "bright"
+   ],
+   "cam": {
+    "shot": "drone",
+    "x": 0
+   },
+   "actors": [
+    {
+     "c": "theo",
+     "pos": [
+      0,
+      14
+     ],
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "And everyone comes back wearing a golden medal.",
+   "hl": [
+    "golden",
+    "medal"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "mira",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mira",
+     "pos": [
+      0,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "mira",
+   "text": "Everything is wonderful.",
+   "hl": [
+    "wonderful"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mira",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mira",
+     "pos": [
+      0,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy",
+     "tag": "gold",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "I'm Kai, and I count everything.",
+   "hl": [
+    "count"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "kai",
+    "side": 25,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "count",
+     "emo": "smile"
+    }
+   ],
+   "set": "bedroom",
+   "time": "night",
+   "mood": "dark"
+  },
+  {
+   "who": "narrator",
+   "text": "Steps to school: four hundred and twelve. Streetlights: thirty-one.",
+   "hl": [
+    "four",
+    "thirty-one"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "kai",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -2,
+      4
+     ],
+     "yaw": 180,
+     "to": [
+      2,
+      14
+     ],
+     "emo": "smile"
+    }
+   ],
+   "set": "plaza",
+   "time": "day",
+   "walk": true
+  },
+  {
+   "who": "narrator",
+   "text": "My best friend Theo laughs at everything. Loud, late, and always there.",
+   "hl": [
+    "Theo",
+    "laughs"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "kai",
+     "theo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -1.6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "handshake",
+     "emo": "happy"
+    },
+    {
+     "c": "theo",
+     "pos": [
+      1.6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "handshake",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Last Friday, Theo turned thirteen.",
+   "hl": [
+    "Theo",
+    "thirteen"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "theo",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "theo",
+     "pos": [
+      0,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "kai",
+     "pos": [
+      -3,
+      6
+     ],
+     "yaw": 180,
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "He walked through the bright door.",
+   "hl": [
+    "bright"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "theo",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "theo",
+     "pos": [
+      0,
+      8
+     ],
+     "yaw": 180,
+     "to": [
+      0,
+      28
+     ],
+     "emo": "smile"
+    },
+    {
+     "c": "kai",
+     "pos": [
+      -3,
+      6
+     ],
+     "yaw": 180,
+     "emo": "worry"
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "creak",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Three hours later, he came out wearing a golden medal.",
+   "hl": [
+    "golden",
+    "medal"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "theo",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "theo",
+     "pos": [
+      0,
+      24
+     ],
+     "yaw": 180,
+     "to": [
+      0,
+      8
+     ],
+     "anim": "stiff",
+     "emo": "creepy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 2.2
+    }
+   ],
+   "mood": "dark"
+  },
+  {
+   "who": "theo",
+   "text": "Everything is wonderful.",
+   "hl": [
+    "wonderful"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "theo",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "theo",
+     "pos": [
+      0,
+      7
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy",
+     "tag": "gold",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "I told him my best joke. He smiled for exactly two seconds. He did not laugh.",
+   "hl": [
+    "two",
+    "not"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "kai",
+     "theo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -1.6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "theo",
+     "pos": [
+      1.6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy",
+     "tag": "gold",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That night I wrote in my notebook: Theo has stopped laughing.",
+   "hl": [
+    "stopped",
+    "laughing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "kai",
+    "side": -20,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "count",
+     "emo": "worry",
+     "hold": "notebook"
+    }
+   ],
+   "set": "bedroom",
+   "time": "night"
+  },
+  {
+   "who": "narrator",
+   "text": "At school, I checked every kid who had come back. Not one laugh. Not one.",
+   "hl": [
+    "Not",
+    "one"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kai",
+     "stu1",
+     "stu2",
+     "stu3"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -4.5,
+      4
+     ],
+     "yaw": 180,
+     "anim": "stare",
+     "emo": "worry"
+    },
+    {
+     "c": "stu1",
+     "pos": [
+      -1.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "stu2",
+     "pos": [
+      1.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "stu3",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "props": [
+    {
+     "k": "countdown",
+     "pos": [
+      0,
+      12.0
+     ],
+     "y": 9.0,
+     "text": "03",
+     "w": 7.0,
+     "h": 1.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then, at nine o'clock that night, I heard it.",
+   "hl": [
+    "nine",
+    "heard"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "kai",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "stare",
+     "emo": "worry"
+    }
+   ],
+   "set": "bedroom",
+   "time": "night",
+   "riser": 2.0,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 1.2
+    },
+    {
+     "kind": "heartbeat",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "A soft hum. Four notes. Over and over.",
+   "hl": [
+    "hum",
+    "Four"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "kai",
+    "az": 180,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      -2
+     ],
+     "yaw": 0,
+     "anim": "stare",
+     "emo": "worry"
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "sfx": [
+    {
+     "kind": "hum",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "I looked outside. Every grown-up in town stood at their window, humming the same tune.",
+   "hl": [
+    "Every",
+    "same"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "kai",
+    "az": 180,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "anim": "stare",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hum",
+     "at": 0.0,
+     "gain": 0.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Not moving. Not blinking. For exactly sixty seconds.",
+   "hl": [
+    "sixty"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "kai",
+    "az": 180,
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "anim": "stare",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hum",
+     "at": 0.0,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then the lights went out, and they all went back to bed.",
+   "hl": [
+    "lights",
+    "out"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "kai",
+    "az": 180,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      -2
+     ],
+     "yaw": 0,
+     "anim": "stare",
+     "emo": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "k": "darken",
+     "a": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "click",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That's when I understood. The bright door doesn't give you a medal.",
+   "hl": [
+    "understood",
+    "medal"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "kai",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "shock"
+    }
+   ],
+   "set": "plaza",
+   "time": "dusk",
+   "mood": "dark"
+  },
+  {
+   "who": "narrator",
+   "text": "It takes something. It takes their laughter.",
+   "hl": [
+    "takes",
+    "laughter"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "kai",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "riser": 1.8,
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "My birthday was in forty days. So I made a plan.",
+   "hl": [
+    "forty",
+    "plan"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "kai",
+    "side": 40,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -2.5,
+      5
+     ],
+     "yaw": 180,
+     "anim": "count",
+     "emo": "determined"
+    }
+   ],
+   "set": "bedroom",
+   "time": "night"
+  },
+  {
+   "who": "narrator",
+   "text": "For forty days, I smiled for exactly two seconds, and said the magic words.",
+   "hl": [
+    "smiled",
+    "words"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "kai",
+     "mom"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -1.6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy"
+    },
+    {
+     "c": "mom",
+     "pos": [
+      1.8,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy"
+    }
+   ],
+   "set": "bakery",
+   "time": "day"
+  },
+  {
+   "who": "narrator",
+   "text": "On my birthday, my mom baked me a silver cake. I didn't laugh once.",
+   "hl": [
+    "silver",
+    "once"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "kai",
+     "mom"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      -1.6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy"
+    },
+    {
+     "c": "mom",
+     "pos": [
+      1.8,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0,
+      3.0
+     ],
+     "y": 3.15,
+     "frosting": [
+      0.82,
+      0.85,
+      0.92
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "At sunrise, the whole town walked me to the doors.",
+   "hl": [
+    "whole",
+    "town"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kai",
+     "mom",
+     "theo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "worry",
+     "to": [
+      0,
+      9
+     ]
+    },
+    {
+     "c": "mom",
+     "pos": [
+      -3,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy"
+    },
+    {
+     "c": "theo",
+     "pos": [
+      3,
+      6
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "creepy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "set": "plaza",
+   "time": "dusk",
+   "walk": true,
+   "mood": "dark"
+  },
+  {
+   "who": "narrator",
+   "text": "The crowd went silent. I stepped inside, and the door locked behind me.",
+   "hl": [
+    "silent",
+    "locked"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "kai",
+    "az": 180,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 0,
+     "anim": "stare",
+     "emo": "worry"
+    }
+   ],
+   "set": "chamber",
+   "time": "dusk",
+   "sfx": [
+    {
+     "kind": "click",
+     "at": 2.8
+    },
+    {
+     "kind": "boom",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Two doors. One bright. One dark. And a clock counting down from ten.",
+   "hl": [
+    "bright",
+    "dark",
+    "ten"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "kai",
+    "az": 180,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      4
+     ],
+     "yaw": 0,
+     "anim": "stare",
+     "emo": "worry"
+    }
+   ],
+   "props": [
+    {
+     "k": "countdown",
+     "pos": [
+      0,
+      16.8
+     ],
+     "y": 9.0,
+     "text": "10",
+     "w": 4.6,
+     "h": 1.7
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 1.0
+    },
+    {
+     "kind": "tick",
+     "at": 2.0
+    },
+    {
+     "kind": "tick",
+     "at": 3.0
+    },
+    {
+     "kind": "tick",
+     "at": 4.0
+    }
+   ],
+   "riser": 3.0
+  },
+  {
+   "who": "narrator",
+   "text": "I took a breath... and did the one thing nobody in Lantern Town had done in years.",
+   "hl": [
+    "one",
+    "thing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "kai",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kai",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "stiff",
+     "emo": "determined"
+    }
+   ],
+   "props": [
+    {
+     "k": "countdown",
+     "pos": [
+      0,
+      16.8
+     ],
+     "y": 9.0,
+     "text": "02",
+     "w": 4.6,
+     "h": 1.7
+    }
+   ],
+   "riser": 2.5
+  }
+ ],
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "What did Kai do?",
+  "tail_line": "Part 2 next",
+  "tail": 2.6
+ }
+}

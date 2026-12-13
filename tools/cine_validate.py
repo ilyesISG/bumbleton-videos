@@ -17,13 +17,13 @@ def main(path):
     secs += ep.get('end', {}).get('tail', 2.6)
     voices = {s.get('who') for s in shots if s.get('text')}
     texts = ' '.join(s.get('text', '') for s in shots)
-    if not (52 <= secs <= 90): errs.append(f'estimated length {secs:.0f}s, want 55-85')
-    if not (14 <= len(shots) <= 26): errs.append(f'{len(shots)} shots, want 14-26')
-    if len(voices) < 3: errs.append('need at least 3 speaking voices (narrator + 2 characters)')
+    if not (52 <= secs <= 125): errs.append(f'estimated length {secs:.0f}s, want 55-120')
+    if not (14 <= len(shots) <= 40): errs.append(f'{len(shots)} shots, want 14-40')
+    if len(voices) < 2: errs.append('need at least 2 speaking voices (narrator + 1 character)')
     if not ep.get('hook', {}).get('text'): errs.append('missing hook text')
     end = ep.get('end', {})
     if not (end.get('big') and end.get('small')): errs.append('missing cliffhanger end card (end.big / end.small)')
-    if not any(s.get('time') == 'storm' or s.get('fx') for s in shots): errs.append('no fx at all, add rain/sparkle/orb')
+    if not any(s.get('time') in ('storm', 'night') or s.get('fx') or s.get('riser') or s.get('sfx') for s in shots): errs.append('no fx or sfx at all')
     m = BAD.findall(texts)
     if m: errs.append('kid-safe words: ' + ', '.join(sorted(set(x.lower() for x in m))))
     for s in shots:
