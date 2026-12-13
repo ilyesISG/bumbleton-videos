@@ -22,5 +22,17 @@
   "revision": "a5eea27e-fd5b5386",
   "planned_publish": "2026-12-21T17:00:00+01:00",
   "status": "DRAFT_SAVED_PRIVATE"
+ },
+ {
+  "code": "ep18_sock",
+  "title": "Why Did Mia's Tag Turn Grey?",
+  "style": "cine",
+  "hook": "cold open + lumpy-sock twist + midnight-message cliffhanger",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep18_sock/ep18_sock.mp4",
+  "vidiq_post_id": "7d02e848-c037-4e25-aa1f-9afbfb8b49d8",
+  "revision": "cf806a92-f7a89e0c",
+  "planned_publish": "2026-12-21T21:30:00+01:00",
+  "next": "Who Shoveled the Snow?",
+  "status": "DRAFT_SAVED_PRIVATE"
  }
 ]
