@@ -1,0 +1,846 @@
+{
+ "id": "ep18_sock",
+ "title": "Why Did Mia's Tag Turn Grey?",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "MIA'S TAG|TURNED GREY",
+  "secs": 2.8,
+  "hl": [
+   "TURNED",
+   "GREY"
+  ]
+ },
+ "cast": {},
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "It was Gift Day in Name Tag Town, the happiest day of the year.",
+   "hl": [
+    "Gift",
+    "happiest"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "leo",
+     "mia",
+     "pip",
+     "ana"
+    ]
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.9,
+      6
+     ],
+     "tag": "blue",
+     "glow": true,
+     "anim": "idle",
+     "emo": "happy",
+     "yaw": 180
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.3,
+      6
+     ],
+     "tag": "green",
+     "glow": true,
+     "anim": "idle",
+     "emo": "happy",
+     "yaw": 180
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.3,
+      6
+     ],
+     "tag": "orange",
+     "glow": true,
+     "anim": "idle",
+     "emo": "happy",
+     "yaw": 180
+    },
+    {
+     "c": "ana",
+     "pos": [
+      3.9,
+      6
+     ],
+     "tag": "gold",
+     "glow": true,
+     "anim": "idle",
+     "emo": "happy",
+     "yaw": 180
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 30
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Everyone hoped for something shiny.",
+   "hl": [
+    "shiny"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "leo",
+     "mia",
+     "pip",
+     "ana"
+    ]
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.9,
+      6
+     ],
+     "anim": "cheer"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.3,
+      6
+     ],
+     "anim": "wave"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.3,
+      6
+     ],
+     "anim": "cheer"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      3.9,
+      6
+     ],
+     "anim": "wave"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 5,
+     "n": 26
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "I got a shiny new kite! Thank you, Ana!",
+   "hl": [
+    "kite",
+    "Thank"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "leo",
+    "side": 18
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 190
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "And I got a golden pencil. It's perfect!",
+   "hl": [
+    "golden",
+    "perfect"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "ana",
+    "side": -18
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 170
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then it was Mia's turn. Her box was plain and small.",
+   "hl": [
+    "Mia's",
+    "plain"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "pull",
+    "on": "mia"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Ooh! What could it be?",
+   "hl": [
+    "What"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Inside was one lumpy, bumpy, mismatched sock.",
+   "hl": [
+    "lumpy",
+    "sock"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "One sock? Just one? I wanted something shiny!",
+   "hl": [
+    "sock",
+    "shiny"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": -20
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "sad",
+     "emo": "sad",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "And right then, her green tag turned grey.",
+   "hl": [
+    "tag",
+    "grey"
+   ],
+   "cam": {
+    "shot": "low",
+    "move": "push",
+    "on": "mia"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "tag": "green",
+     "tag_to": "grey",
+     "tag_at": 1.4,
+     "glow": true,
+     "anim": "sad",
+     "emo": "worry",
+     "yaw": 180
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Mia, your tag is fading!",
+   "hl": [
+    "fading"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "pip",
+     "mia"
+    ]
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      1.3,
+      5
+     ],
+     "anim": "shock",
+     "emo": "worry",
+     "yaw": 195
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.3,
+      5
+     ],
+     "tag": "grey",
+     "glow": false,
+     "anim": "sad",
+     "emo": "sad",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "I don't care. It's just a silly sock.",
+   "hl": [
+    "silly"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": 15
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "tag": "grey",
+     "glow": false,
+     "anim": "sad",
+     "emo": "sad",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "She dropped it on a bench and walked home alone.",
+   "hl": [
+    "dropped",
+    "alone"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": "mia"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "tag": "grey",
+     "to": [
+      0,
+      12
+     ],
+     "anim": "walk",
+     "emo": "sad"
+    }
+   ],
+   "time": "night",
+   "mood": "calm",
+   "walk": true
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, in the dark, the sock began to glow.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "glow"
+   ],
+   "cam": {
+    "shot": "low",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -1.5,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      0.8,
+      5
+     ],
+     "r": 1.6,
+     "n": 28
+    },
+    {
+     "k": "flash",
+     "at": 1.6,
+     "a": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Pip, look! The sock is shining like a star!",
+   "hl": [
+    "shining",
+    "star"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "leo",
+    "side": 15
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 185
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.5,
+      5
+     ],
+     "r": 1.6,
+     "n": 18
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "There are tiny words stitched inside!",
+   "hl": [
+    "words",
+    "stitched"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "pip",
+    "side": -15
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      1.5,
+      5
+     ],
+     "anim": "point",
+     "emo": "shock",
+     "yaw": 175
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They ran to Mia's house and put the sock in her hands.",
+   "hl": [
+    "ran",
+    "hands"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "pip",
+     "leo",
+     "mia"
+    ]
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      9
+     ],
+     "to": [
+      -3,
+      5.5
+     ],
+     "anim": "run",
+     "emo": "determined"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      9
+     ],
+     "to": [
+      0,
+      5.5
+     ],
+     "anim": "run",
+     "emo": "determined"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      3,
+      5.5
+     ],
+     "tag": "grey",
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180
+    }
+   ],
+   "walk": true
+  },
+  {
+   "who": "mia",
+   "text": "Wait. Somebody made this just for me.",
+   "hl": [
+    "made",
+    "me"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "tag": "grey",
+     "tag_to": "green",
+     "tag_at": 1.6,
+     "glow": true,
+     "glow_at": 1.6,
+     "anim": "power",
+     "emo": "smile",
+     "yaw": 180
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 1.8,
+     "n": 22
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The stitches spelled: Meet me at midnight, when the snow falls.",
+   "hl": [
+    "midnight",
+    "snow"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "pip",
+     "mia",
+     "leo"
+    ]
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.5
+     ],
+     "anim": "power",
+     "emo": "shock",
+     "glow": true,
+     "tag": "green",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.3,
+      5.5
+     ],
+     "b": [
+      0,
+      22,
+      10
+     ],
+     "from_u": 0.2,
+     "to_u": 0.9,
+     "size": 1.1
+    },
+    {
+     "k": "flash",
+     "at": 0.6,
+     "a": 0.6
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 5,
+     "n": 36,
+     "col": [
+      0.8,
+      0.9,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "But who knitted this for me?",
+   "hl": [
+    "who",
+    "knitted"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "idle",
+     "emo": "determined",
+     "glow": true,
+     "yaw": 170
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      5
+     ],
+     "r": 1.6,
+     "n": 18,
+     "col": [
+      0.8,
+      0.9,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "Who knitted the sock?",
+  "tail_line": "Next: Who Shoveled the Snow?",
+  "tail": 2.6
+ }
+}
