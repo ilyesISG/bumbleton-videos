@@ -1,0 +1,35 @@
+import sys; sys.path.insert(0, 'tools')
+from helpers import *
+
+ep = dict(id='ep17_share', badge='EP 17', style='blox', voice='am_liam', speed=1.0, bpm=104, mood='bright',
+  hook=dict(text="Why is Pip all alone?", secs=2.0, peek='alone', peek_at=.75, hl=['alone']),
+  end=END('Share!', 'Tomorrow: The Gift Nobody Wanted'),
+  keys={'bread': [1, .82, .45], 'gold': [1, .85, .2], 'red': [1, .3, .3], 'alone': [.6, .7, 1]},
+  beats=[
+  B('hook', "Why is Pip eating all alone? Let's go back to the bakery.", mood='tense', cam=(560, 1, 560, 1.3),
+    actors=[A('pip', 560, emo='sad', tag='red')],
+    props=[dict(k='bread', x=560, y=1090, t=[.2, 1], s=.9)], events=[E(at=.55, kind='whoosh')]),
+  B('loaf', "The baker gave Pip the very last warm loaf. Mmm, it smelled so good!", mood='warm', cam=(560, 1, 560, 1.2), open_loop=True,
+    actors=[A('baker', 420, emo='talk', talk_t=[.2, 1]), A('pip', 700, emo='cheer', tag='white')],
+    props=[dict(k='bread', x=560, y=1090, t=[.3, 1], s=.8)], events=[E(at=.4, kind='ding')]),
+  B('mine', "Mia and Leo asked for a bite. Mine, said Pip, and ran away.", mood='tense', cam=(700, 1, 700, 1.25), open_loop=True,
+    actors=[A('mia', 900, emo='point', look=-1), A('leo', 1100, emo='sad', look=-1), A('pip', 520, emo='hold', tag='white', tag_at=[.7, 'red'])],
+    events=[E(at=.7, kind='buzz')]),
+  B('bite', "Behind a tree, Pip took a big bite. But then, it did not taste good.", mood='tense', cam=(560, 1, 560, 1.3), rehook='BUT THEN...',
+    actors=[A('pip', 560, emo='shock', tag='red')],
+    props=[dict(k='bread', x=560, y=1090, t=[0, 1], s=.8), dict(k='crumbs', x=470, y=1170, t=[.3, 1], s=.8)], events=[E(at=.5, kind='pop')]),
+  B('alone', "He heard his friends laughing far away. His heart felt empty.", mood='dark', bg='dusk', cam=(560, 1, 560, 1.45), cy=1000,
+    actors=[A('pip', 560, emo='sad', tag='red', look=1)], events=[E(at=.3, kind='sad')]),
+  B('back', "So Pip walked back. Here, he said. Let's share.", mood='warm', cam=(700, 1, 900, 1.2),
+    actors=[A('pip', [420, 760], mv=[0, .7], emo='talk', talk_t=[.5, 1], tag='red'), A('mia', 1000, emo='think'), A('leo', 1150, emo='think')],
+    props=[dict(k='bread', x=760, y=1090, t=[.5, 1], s=.8)]),
+  B('break', "He broke the loaf into pieces, one for everyone.", mood='bright', cam=(700, 1, 700, 1.2),
+    actors=[A('pip', 500, emo='hold', tag='red'), A('mia', 740, emo='cheer'), A('leo', 940, emo='cheer'), A('sam', 1120, emo='wave')],
+    props=[dict(k='bread', x=500, y=1090, t=[0, 1], s=.8), dict(k='crumbs', x=620, y=1170, t=[.4, 1], s=.8)], events=[E(at=.3, kind='pop')]),
+  B('gold', "Pip's tag glowed gold. Shared bread tastes best!", mood='magic', cam=(700, 1, 700, 1.35), payoff=True,
+    actors=[A('pip', 520, emo='cheer', tag='red', tag_at=[.4, 'gold']), A('mia', 740, emo='cheer'), A('leo', 940, emo='cheer')],
+    events=[E(at=.4, kind='tada')], flash=[.4, 'gold'], confetti=[.4, 640]),
+  B('end', "Share, and everyone smiles.", mood='bright', cam=(560, 1, 560, 1.0),
+    actors=[A('pip', 420, emo='cheer', tag='gold'), A('mia', 640, emo='cheer'), A('leo', 860, emo='cheer')], events=[E(at=.3, kind='chime')]),
+])
+save(ep)

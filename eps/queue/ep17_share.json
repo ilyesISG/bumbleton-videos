@@ -1,0 +1,470 @@
+{
+ "id": "ep17_share",
+ "badge": "EP 17",
+ "style": "blox",
+ "voice": "am_liam",
+ "speed": 1.0,
+ "bpm": 104,
+ "mood": "bright",
+ "hook": {
+  "text": "Why is Pip all alone?",
+  "secs": 2.0,
+  "peek": "alone",
+  "peek_at": 0.75,
+  "hl": [
+   "alone"
+  ]
+ },
+ "end": {
+  "big": "Share!",
+  "small": "Follow @bumbletontales",
+  "tail": "Tomorrow: The Gift Nobody Wanted",
+  "bigsize": 150,
+  "loop": true
+ },
+ "keys": {
+  "bread": [
+   1,
+   0.82,
+   0.45
+  ],
+  "gold": [
+   1,
+   0.85,
+   0.2
+  ],
+  "red": [
+   1,
+   0.3,
+   0.3
+  ],
+  "alone": [
+   0.6,
+   0.7,
+   1
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Why is Pip eating all alone? Let's go back to the bakery.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.3
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "sad",
+     "tag": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "bread",
+     "x": 560,
+     "y": 1090,
+     "t": [
+      0.2,
+      1
+     ],
+     "s": 0.9
+    }
+   ],
+   "events": [
+    {
+     "at": 0.55,
+     "kind": "whoosh"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "loaf",
+   "text": "The baker gave Pip the very last warm loaf. Mmm, it smelled so good!",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "baker",
+     "x": 420,
+     "emo": "talk",
+     "talk_t": [
+      0.2,
+      1
+     ]
+    },
+    {
+     "c": "pip",
+     "x": 700,
+     "emo": "cheer",
+     "tag": "white"
+    }
+   ],
+   "props": [
+    {
+     "k": "bread",
+     "x": 560,
+     "y": 1090,
+     "t": [
+      0.3,
+      1
+     ],
+     "s": 0.8
+    }
+   ],
+   "events": [
+    {
+     "at": 0.4,
+     "kind": "ding"
+    }
+   ],
+   "pause": 0.45,
+   "open_loop": true
+  },
+  {
+   "id": "mine",
+   "text": "Mia and Leo asked for a bite. Mine, said Pip, and ran away.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    700,
+    1.25
+   ],
+   "actors": [
+    {
+     "c": "mia",
+     "x": 900,
+     "emo": "point",
+     "look": -1
+    },
+    {
+     "c": "leo",
+     "x": 1100,
+     "emo": "sad",
+     "look": -1
+    },
+    {
+     "c": "pip",
+     "x": 520,
+     "emo": "hold",
+     "tag": "white",
+     "tag_at": [
+      0.7,
+      "red"
+     ]
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.7,
+     "kind": "buzz"
+    }
+   ],
+   "pause": 0.45,
+   "open_loop": true
+  },
+  {
+   "id": "bite",
+   "text": "Behind a tree, Pip took a big bite. But then, it did not taste good.",
+   "mood": "tense",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.3
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "shock",
+     "tag": "red"
+    }
+   ],
+   "props": [
+    {
+     "k": "bread",
+     "x": 560,
+     "y": 1090,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.8
+    },
+    {
+     "k": "crumbs",
+     "x": 470,
+     "y": 1170,
+     "t": [
+      0.3,
+      1
+     ],
+     "s": 0.8
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "kind": "pop"
+    }
+   ],
+   "pause": 0.45,
+   "rehook": "BUT THEN..."
+  },
+  {
+   "id": "alone",
+   "text": "He heard his friends laughing far away. His heart felt empty.",
+   "mood": "dark",
+   "bg": "dusk",
+   "cam": [
+    560,
+    1,
+    560,
+    1.45
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 560,
+     "emo": "sad",
+     "tag": "red",
+     "look": 1
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "sad"
+    }
+   ],
+   "pause": 0.45,
+   "cy": 1000
+  },
+  {
+   "id": "back",
+   "text": "So Pip walked back. Here, he said. Let's share.",
+   "mood": "warm",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    900,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": [
+      420,
+      760
+     ],
+     "mv": [
+      0,
+      0.7
+     ],
+     "emo": "talk",
+     "talk_t": [
+      0.5,
+      1
+     ],
+     "tag": "red"
+    },
+    {
+     "c": "mia",
+     "x": 1000,
+     "emo": "think"
+    },
+    {
+     "c": "leo",
+     "x": 1150,
+     "emo": "think"
+    }
+   ],
+   "props": [
+    {
+     "k": "bread",
+     "x": 760,
+     "y": 1090,
+     "t": [
+      0.5,
+      1
+     ],
+     "s": 0.8
+    }
+   ],
+   "events": [],
+   "pause": 0.45
+  },
+  {
+   "id": "break",
+   "text": "He broke the loaf into pieces, one for everyone.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    700,
+    1.2
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 500,
+     "emo": "hold",
+     "tag": "red"
+    },
+    {
+     "c": "mia",
+     "x": 740,
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 940,
+     "emo": "cheer"
+    },
+    {
+     "c": "sam",
+     "x": 1120,
+     "emo": "wave"
+    }
+   ],
+   "props": [
+    {
+     "k": "bread",
+     "x": 500,
+     "y": 1090,
+     "t": [
+      0,
+      1
+     ],
+     "s": 0.8
+    },
+    {
+     "k": "crumbs",
+     "x": 620,
+     "y": 1170,
+     "t": [
+      0.4,
+      1
+     ],
+     "s": 0.8
+    }
+   ],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "pop"
+    }
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "gold",
+   "text": "Pip's tag glowed gold. Shared bread tastes best!",
+   "mood": "magic",
+   "bg": "day",
+   "cam": [
+    700,
+    1,
+    700,
+    1.35
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 520,
+     "emo": "cheer",
+     "tag": "red",
+     "tag_at": [
+      0.4,
+      "gold"
+     ]
+    },
+    {
+     "c": "mia",
+     "x": 740,
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 940,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.4,
+     "kind": "tada"
+    }
+   ],
+   "pause": 0.45,
+   "payoff": true,
+   "flash": [
+    0.4,
+    "gold"
+   ],
+   "confetti": [
+    0.4,
+    640
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Share, and everyone smiles.",
+   "mood": "bright",
+   "bg": "day",
+   "cam": [
+    560,
+    1,
+    560,
+    1.0
+   ],
+   "actors": [
+    {
+     "c": "pip",
+     "x": 420,
+     "emo": "cheer",
+     "tag": "gold"
+    },
+    {
+     "c": "mia",
+     "x": 640,
+     "emo": "cheer"
+    },
+    {
+     "c": "leo",
+     "x": 860,
+     "emo": "cheer"
+    }
+   ],
+   "props": [],
+   "events": [
+    {
+     "at": 0.3,
+     "kind": "chime"
+    }
+   ],
+   "pause": 0.45
+  }
+ ]
+}
