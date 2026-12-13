@@ -26,7 +26,7 @@ TAGS = {'blue': (0.25, 0.55, 1.0), 'green': (0.25, 0.9, 0.4), 'gold': (1.0, 0.82
         'cyan': (0.3, 0.9, 1.0), 'none': None}
 
 DEFAULT_VOICES = {
-    'narrator': dict(voice='am_adam', speed=0.98, pitch=1.04, fx='narr'),
+    'narrator': dict(voice='am_adam', speed=1.10, pitch=1.04, fx='narr'),
     'pip': dict(voice='am_puck', speed=0.95, pitch=1.16),
     'mia': dict(voice='af_heart', speed=0.97, pitch=1.06),
     'leo': dict(voice='am_michael', speed=0.95, pitch=1.14),

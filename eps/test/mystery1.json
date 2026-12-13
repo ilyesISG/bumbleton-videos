@@ -193,7 +193,7 @@
  "voices": {
   "narrator": {
    "voice": "am_adam",
-   "speed": 1.04,
+   "speed": 1.15,
    "pitch": 1.05
   },
   "theo": {

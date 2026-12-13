@@ -12,7 +12,7 @@ cast = {
     'stu3': dict(name='S3', skin=Y, shirt=[0.8, 0.3, 0.3], pants=[0.25, 0.25, 0.4], hair=[0.2, 0.1, 0.1], hairstyle='spiky'),
 }
 voices = {
-    'narrator': dict(voice='am_adam', speed=1.04, pitch=1.05),
+    'narrator': dict(voice='am_adam', speed=1.15, pitch=1.05),
     'theo': dict(voice='am_michael', speed=0.80, pitch=0.93),
     'mira': dict(voice='af_heart', speed=0.82, pitch=0.98),
 }
