@@ -1,0 +1,978 @@
+{
+ "id": "ep19_snow",
+ "title": "Who Shoveled the Snow?",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "WHO SHOVELED|THE SNOW?",
+  "secs": 2.8,
+  "hl": [
+   "SHOVELED",
+   "SNOW"
+  ]
+ },
+ "cast": {},
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "Where is the other sock?",
+  "tail_line": "Next: Where Is the Other Sock?",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Midnight in Name Tag Town. The magic sock had said: wait for the snow.",
+   "hl": [
+    "Midnight",
+    "snow"
+   ],
+   "set": "town",
+   "time": "night",
+   "mood": "calm",
+   "cam": {
+    "shot": "establish",
+    "move": "pull",
+    "on": [
+     "pip",
+     "mia",
+     "leo"
+    ]
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      6
+     ],
+     "tag": "orange",
+     "glow": true,
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.5
+     ],
+     "tag": "green",
+     "glow": true,
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      6
+     ],
+     "tag": "blue",
+     "glow": true,
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      8,
+      6
+     ],
+     "r": 6,
+     "n": 24,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "I'm a little nervous. But I have to know who made it.",
+   "hl": [
+    "nervous",
+    "know"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Don't worry, Mia. We're right here with you.",
+   "hl": [
+    "right",
+    "here"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "pip",
+    "side": 16
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      1.5,
+      5
+     ],
+     "anim": "point",
+     "emo": "determined",
+     "yaw": 175
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Look up! The first snowflakes are falling!",
+   "hl": [
+    "Look",
+    "snowflakes"
+   ],
+   "cam": {
+    "shot": "low",
+    "move": "push",
+    "on": "leo"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      6
+     ],
+     "r": 5,
+     "n": 60,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then they heard a sound in the dark. Scrape. Scrape. Scrape.",
+   "hl": [
+    "dark",
+    "Scrape"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "pip",
+     "mia",
+     "leo"
+    ]
+   },
+   "mood": "tense",
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      6
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.5
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      6
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 1.4
+    },
+    {
+     "kind": "step",
+     "at": 2.0
+    },
+    {
+     "kind": "step",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Someone is shoveling the snow!",
+   "hl": [
+    "Someone",
+    "shoveling"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "pip",
+    "side": -16
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Shh! Let's follow the sound. Quietly!",
+   "hl": [
+    "follow",
+    "Quietly"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "leo",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "point",
+     "emo": "determined",
+     "yaw": 185
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They tiptoed down the street, one careful step at a time.",
+   "hl": [
+    "tiptoed",
+    "careful"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "pip",
+     "mia",
+     "leo"
+    ]
+   },
+   "walk": true,
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      6
+     ],
+     "to": [
+      -3,
+      10
+     ],
+     "anim": "walk",
+     "emo": "worry"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.5
+     ],
+     "to": [
+      0,
+      9.5
+     ],
+     "anim": "walk",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      6
+     ],
+     "to": [
+      3,
+      10
+     ],
+     "anim": "walk",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "A tiny shadow was clearing a path, straight to Mia's front door.",
+   "hl": [
+    "shadow",
+    "path"
+   ],
+   "cam": {
+    "shot": "high",
+    "move": "static",
+    "on": [
+     "mia",
+     "pip",
+     "leo"
+    ]
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      7
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      6.5
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      7
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 6,
+     "n": 30,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.6
+    },
+    {
+     "kind": "step",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "A path, just for me. But why?",
+   "hl": [
+    "path",
+    "why"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the clouds opened, and the shadow turned around.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "turned"
+   ],
+   "cam": {
+    "shot": "low",
+    "move": "push"
+   },
+   "mood": "magic",
+   "riser": 2.0,
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.5
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      6
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 1.7,
+     "a": 0.5
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "r": 3,
+     "n": 30,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "It's Wren! The quiet new kid!",
+   "hl": [
+    "Wren",
+    "quiet"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "pip",
+     "mia",
+     "wren"
+    ]
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3.3,
+      5.5
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 185
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.5
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3.3,
+      5.5
+     ],
+     "tag": "white",
+     "glow": false,
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -6,
+      6.5
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "I'm sorry! I shoveled the snow so your feet would stay warm.",
+   "hl": [
+    "sorry",
+    "shoveled",
+    "warm"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "wren",
+    "side": -15
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 170
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Wren? You knitted my sock? Why?",
+   "hl": [
+    "knitted",
+    "Why"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "You were the only one who ever said hello to me.",
+   "hl": [
+    "only",
+    "hello"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "wren",
+    "side": 15
+   },
+   "time": "dusk",
+   "mood": "calm",
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "sad",
+     "emo": "sad",
+     "yaw": 185
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Mia smiled. A lumpy, bumpy sock was worth more than gold.",
+   "hl": [
+    "lumpy",
+    "gold"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "pull",
+    "on": [
+     "mia",
+     "wren"
+    ]
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.5
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 185
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.5,
+      5.5
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 175
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Thank you, Wren. It's the best gift ever.",
+   "hl": [
+    "Thank",
+    "best"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": -12
+   },
+   "mood": "magic",
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "tag": "green",
+     "glow": true,
+     "anim": "power",
+     "emo": "happy",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2,
+     "n": 26
+    },
+    {
+     "k": "flash",
+     "at": 0.5,
+     "a": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "As the sun rose, Wren's tag glowed cyan for the very first time.",
+   "hl": [
+    "sun",
+    "glowed"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "pip",
+     "mia",
+     "wren",
+     "leo"
+    ]
+   },
+   "time": "day",
+   "mood": "bright",
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3.9,
+      6
+     ],
+     "tag": "orange",
+     "glow": true,
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.3,
+      5.5
+     ],
+     "tag": "green",
+     "glow": true,
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.3,
+      5.5
+     ],
+     "tag": "white",
+     "tag_to": "cyan",
+     "tag_at": 1.4,
+     "glow": true,
+     "glow_at": 1.4,
+     "anim": "power",
+     "emo": "happy",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3.9,
+      6
+     ],
+     "tag": "blue",
+     "glow": true,
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 5,
+     "n": 40
+    },
+    {
+     "k": "flash",
+     "at": 1.4,
+     "a": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "But I only knitted one sock. The other is for someone else.",
+   "hl": [
+    "one",
+    "other",
+    "someone"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "wren",
+    "side": -14
+   },
+   "mood": "tense",
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "idle",
+     "emo": "determined",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Someone else? But who?",
+   "hl": [
+    "who"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "anim": "shock",
+     "emo": "shock",
+     "yaw": 175
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      5
+     ],
+     "r": 1.6,
+     "n": 18,
+     "col": [
+      0.8,
+      0.9,
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}
