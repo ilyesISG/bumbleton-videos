@@ -34,5 +34,17 @@
   "planned_publish": "2026-12-21T21:30:00+01:00",
   "next": "Who Shoveled the Snow?",
   "status": "DRAFT_SAVED_PRIVATE"
+ },
+ {
+  "code": "ep19_snow",
+  "title": "Who Shoveled the Snow?",
+  "style": "cine",
+  "hook": "midnight snow mystery + shadow twist + other-sock cliffhanger",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep19_snow/ep19_snow.mp4",
+  "vidiq_post_id": "4a4f7aaf-b32a-468f-bf1a-e9c47be69192",
+  "revision": "36993760-b2e0ac50",
+  "planned_publish": "2026-12-22T17:00:00+01:00",
+  "next": "Where Is the Other Sock?",
+  "status": "DRAFT_SAVED_PRIVATE"
  }
 ]
