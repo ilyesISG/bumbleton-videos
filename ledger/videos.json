@@ -46,5 +46,20 @@
   "planned_publish": "2026-12-22T17:00:00+01:00",
   "next": "Where Is the Other Sock?",
   "status": "DRAFT_SAVED_PRIVATE"
+ },
+ {
+  "code": "ep20_othersock",
+  "title": "Where Is the Other Sock?",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep20_othersock/ep20_othersock.mp4",
+  "vidiq_post_id": "322102a9-c526-4bd1-9fe1-0ed008ec6108",
+  "revision": "830b01c2-c9614209",
+  "planned_publish": "2026-12-22T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "lost-and-found journey + funny mishap (honesty payoff to the sock trilogy)",
+  "setting": "town (day) > bakery > academy hall (dusk) > town (night)",
+  "hook_type": "sound-first (crunching snow) + ticking clock (before the first star)",
+  "hook": "crunch cold open + clue trail + Leo confesses + warm gift to Zed",
+  "next": "(open) a new Name Tag Town story"
  }
 ]
