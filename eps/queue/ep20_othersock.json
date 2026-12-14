@@ -1,0 +1,1083 @@
+{
+ "id": "ep20_othersock",
+ "title": "Where Is the Other Sock?",
+ "style": "cine",
+ "bpm": 80,
+ "hook": {
+  "text": "ONE SOCK|IS MISSING!",
+  "secs": 2.6,
+  "hl": [
+   "SOCK",
+   "MISSING"
+  ]
+ },
+ "cast": {},
+ "end": {
+  "big": "SAY IT. FIX IT.",
+  "small": "Telling the truth fixes things",
+  "tail_line": "A new Name Tag Town story soon!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Crunch, crunch! Snow, a worried Wren, and a shivering Zed.",
+   "hl": [
+    "Crunch",
+    "worried",
+    "shivering"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "pull",
+    "on": [
+     "wren",
+     "mia",
+     "pip",
+     "zed"
+    ]
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -6.5,
+      6.5
+     ],
+     "yaw": 180,
+     "tag": "green",
+     "glow": true,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -2.2,
+      5.5
+     ],
+     "yaw": 180,
+     "tag": "cyan",
+     "glow": true,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0.8,
+      5.5
+     ],
+     "yaw": 180,
+     "tag": "green",
+     "glow": true,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.8,
+      6
+     ],
+     "yaw": 180,
+     "tag": "orange",
+     "glow": true,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      6
+     ],
+     "r": 8,
+     "n": 50,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.2
+    },
+    {
+     "kind": "step",
+     "at": 0.65
+    },
+    {
+     "kind": "step",
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "My second sock is gone! It was on my windowsill!",
+   "hl": [
+    "second",
+    "gone",
+    "windowsill"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "wren",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "The sock for someone special? Who?",
+   "hl": [
+    "special",
+    "Who"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "mia",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "I can't say yet. But it must arrive before the first star.",
+   "hl": [
+    "before",
+    "first",
+    "star"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "pull",
+    "on": "wren",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.6
+    },
+    {
+     "kind": "tick",
+     "at": 1.4
+    },
+    {
+     "kind": "tick",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Then we have until sunset! Follow me!",
+   "hl": [
+    "sunset",
+    "follow"
+   ],
+   "cam": {
+    "shot": "low",
+    "move": "push",
+    "on": "pip"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "In the snow lay a trail of tiny orange threads.",
+   "hl": [
+    "trail",
+    "orange"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "wren",
+     "mia",
+     "pip"
+    ]
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -3,
+      6
+     ],
+     "yaw": 180,
+     "to": [
+      -3,
+      10
+     ],
+     "anim": "walk",
+     "emo": "worry"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.5
+     ],
+     "yaw": 180,
+     "to": [
+      0,
+      9.5
+     ],
+     "anim": "walk",
+     "emo": "worry"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3,
+      6
+     ],
+     "yaw": 180,
+     "to": [
+      3,
+      10
+     ],
+     "anim": "walk",
+     "emo": "determined"
+    }
+   ],
+   "walk": true,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      0.5,
+      8
+     ],
+     "r": 5,
+     "n": 20,
+     "col": [
+      1,
+      0.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Orange threads? Weird! Bye! Sledding time!",
+   "hl": [
+    "Weird",
+    "bye",
+    "Sledding"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "wren",
+     "leo"
+    ]
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -3.3,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -0.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3.3,
+      5.5
+     ],
+     "yaw": 195,
+     "anim": "wave",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The threads led into the warm bakery.",
+   "hl": [
+    "threads",
+    "bakery"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "push",
+    "on": [
+     "wren",
+     "mia",
+     "pip",
+     "baker"
+    ]
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      4.2,
+      6.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -3.6,
+      3.5
+     ],
+     "yaw": 180,
+     "to": [
+      -3.6,
+      5.5
+     ],
+     "anim": "walk",
+     "emo": "worry"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.2,
+      3.2
+     ],
+     "yaw": 180,
+     "to": [
+      -1.2,
+      5.2
+     ],
+     "anim": "walk",
+     "emo": "worry"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.2,
+      3.5
+     ],
+     "yaw": 180,
+     "to": [
+      1.2,
+      5.5
+     ],
+     "anim": "walk",
+     "emo": "determined"
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "calm",
+   "walk": true
+  },
+  {
+   "who": "baker",
+   "text": "A sled zoomed past, trailing orange thread, toward the Academy!",
+   "hl": [
+    "sled",
+    "Academy"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "baker",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "At the Academy hall, the sky turned pink and the sun sank low.",
+   "hl": [
+    "pink",
+    "sank"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "wren",
+     "mia",
+     "pip",
+     "ana"
+    ]
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -3.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.2,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.2,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      4.2,
+      6.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "set": "hall",
+   "time": "dusk",
+   "mood": "tense"
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, Leo came running in, out of breath.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "Leo"
+   ],
+   "cam": {
+    "shot": "low",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -3.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.2,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.2,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.2,
+      11
+     ],
+     "yaw": 180,
+     "to": [
+      3.6,
+      6.5
+     ],
+     "anim": "run",
+     "emo": "worry"
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "fx": [
+    {
+     "k": "flash",
+     "at": 1.6,
+     "a": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Wait! It was me! I took your sock, and it flew off my sled!",
+   "hl": [
+    "me",
+    "flew"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "leo",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "I was scared to tell you. I'm so sorry.",
+   "hl": [
+    "scared",
+    "sorry"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "leo",
+    "side": 15
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 185,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "wren",
+   "text": "Thank you for telling the truth, Leo. Now we fix it together.",
+   "hl": [
+    "truth",
+    "together"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "wren",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "smile",
+     "tag": "cyan",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2,
+     "n": 24
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "I found a sock on the hill and hung it with the party lights!",
+   "hl": [
+    "found",
+    "party",
+    "lights"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "ana",
+     "wren",
+     "leo"
+    ]
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -3.4,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3.4,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.4,
+     "a": 0.35
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      8,
+      6
+     ],
+     "r": 5,
+     "n": 30,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Outside, the first star appeared. Wren's sock glowed, right on time.",
+   "hl": [
+    "first",
+    "star",
+    "glowed"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "wren",
+     "zed",
+     "leo",
+     "pip"
+    ]
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -3.9,
+      6
+     ],
+     "yaw": 180,
+     "tag": "cyan",
+     "glow": true,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      -1.3,
+      5.5
+     ],
+     "yaw": 180,
+     "tag": "green",
+     "glow": true,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.3,
+      5.5
+     ],
+     "yaw": 180,
+     "tag": "blue",
+     "glow": true,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.9,
+      6
+     ],
+     "yaw": 180,
+     "tag": "orange",
+     "glow": true,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "town",
+   "time": "night",
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      9,
+      6
+     ],
+     "r": 7,
+     "n": 40,
+     "col": [
+      1,
+      0.95,
+      0.7
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 1.5,
+     "a": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Zed, this one is for you. I saw your cold toes.",
+   "hl": [
+    "Zed",
+    "cold"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "wren",
+     "zed"
+    ]
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "toward": "zed",
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "toward": "wren",
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "hide": true
+    },
+    {
+     "c": "pip",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "You noticed? Thank you, Wren. My toes are warm.",
+   "hl": [
+    "noticed",
+    "warm"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "zed",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2,
+     "n": 24
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Next time, I will say sorry before I go sledding!",
+   "hl": [
+    "next",
+    "sorry"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "wren",
+     "zed",
+     "leo",
+     "pip"
+    ]
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -3.9,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      -1.3,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.3,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "hide": false
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.9,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "hide": false
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 6,
+     "n": 40
+    }
+   ]
+  }
+ ]
+}
