@@ -1,0 +1,1067 @@
+{
+ "id": "ep21_nose",
+ "title": "The Snowman Who Lost His Nose",
+ "style": "cine",
+ "bpm": 84,
+ "hook": {
+  "text": "TWO FRIENDS|STOPPED TALKING",
+  "secs": 2.8,
+  "hl": [
+   "STOPPED",
+   "TALKING"
+  ]
+ },
+ "cast": {
+  "snowman": {
+   "name": "Snowman",
+   "shirt": [
+    0.97,
+    0.98,
+    1.0
+   ],
+   "pants": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "hair": [
+    0.9,
+    0.95,
+    1.0
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.96,
+    0.98,
+    1.0
+   ],
+   "hat": "top",
+   "hatcol": [
+    0.15,
+    0.15,
+    0.2
+   ],
+   "scarf": [
+    0.9,
+    0.2,
+    0.25
+   ],
+   "scale": 1.3
+  }
+ },
+ "end": {
+  "big": "ASK FIRST",
+  "small": "Friends ask before they blame",
+  "tail_line": "More winter fun in Name Tag Town soon!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Sam and Leo were best friends. Today, they would not look at each other.",
+   "hl": [
+    "best",
+    "friends",
+    "not",
+    "look"
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "calm",
+   "cam": {
+    "shot": "establish",
+    "move": "pull",
+    "on": [
+     "sam",
+     "snowman",
+     "leo"
+    ]
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -5.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "sad"
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      8.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      5.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "sad"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      6
+     ],
+     "r": 8,
+     "n": 40,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "The party is tonight, and our snowman has no nose!",
+   "hl": [
+    "tonight",
+    "no",
+    "nose"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "ana",
+     "snowman"
+    ]
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.8,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      1.8,
+      6.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "hide": true
+    },
+    {
+     "c": "leo",
+     "hide": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Leo, you hid the carrot nose! Give it back!",
+   "hl": [
+    "hid",
+    "carrot",
+    "back"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "sam",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    },
+    {
+     "c": "ana",
+     "hide": true
+    },
+    {
+     "c": "snowman",
+     "hide": true
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "I never touched it! Why blame me?",
+   "hl": [
+    "never",
+    "blame"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "leo",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Fine! Then I am not talking to you!",
+   "hl": [
+    "Fine",
+    "not",
+    "talking"
+   ],
+   "cam": {
+    "shot": "low",
+    "move": "push",
+    "on": "sam"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Fine. Me neither.",
+   "hl": [
+    "neither"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "pull",
+    "on": [
+     "leo"
+    ]
+   },
+   "time": "dusk",
+   "mood": "calm",
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "to": [
+      4,
+      9
+     ],
+     "anim": "walk",
+     "emo": "sad"
+    }
+   ],
+   "walk": true
+  },
+  {
+   "who": "narrator",
+   "text": "That night, Sam walked home alone, under the stars.",
+   "hl": [
+    "alone",
+    "stars"
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "calm",
+   "cam": {
+    "shot": "wide",
+    "move": "push",
+    "on": [
+     "sam"
+    ]
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -3.5,
+      6
+     ],
+     "yaw": 180,
+     "to": [
+      -1.5,
+      5
+     ],
+     "anim": "walk",
+     "emo": "sad"
+    }
+   ],
+   "walk": true,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      8,
+      6
+     ],
+     "r": 8,
+     "n": 40,
+     "col": [
+      0.9,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.2
+    },
+    {
+     "kind": "step",
+     "at": 0.7
+    },
+    {
+     "kind": "step",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Leo? Why are you still out here?",
+   "hl": [
+    "Leo",
+    "cold"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "sam",
+     "leo"
+    ]
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -2.2,
+      5.5
+     ],
+     "yaw": 150,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      2.2,
+      5.5
+     ],
+     "yaw": 210,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "I am carving a new nose. The party is for everyone.",
+   "hl": [
+    "carving",
+    "everybody"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "leo",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    },
+    {
+     "c": "sam",
+     "hide": true
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2,
+     "n": 24
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Even after I blamed you?",
+   "hl": [
+    "blamed"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "sam",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "leo",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, Sam pushed his cold hands into his coat pockets.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "pockets"
+   ],
+   "cam": {
+    "shot": "low",
+    "move": "push",
+    "on": "sam"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "fx": [
+    {
+     "k": "flash",
+     "at": 1.8,
+     "a": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "A carrot! The nose was in my pocket the whole time!",
+   "hl": [
+    "carrot",
+    "pocket",
+    "whole"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "sam",
+    "side": -15
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.3,
+     "a": 0.4
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2,
+     "n": 30,
+     "col": [
+      1,
+      0.6,
+      0.2
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "I kept it safe, then forgot. I am so sorry, Leo.",
+   "hl": [
+    "forgot",
+    "sorry",
+    "Leo"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "sam",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 185,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "leo",
+   "text": "Thank you for telling me. Next time, ask me first.",
+   "hl": [
+    "thank",
+    "ask",
+    "first"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "leo",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "smile",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2,
+     "n": 24
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Together, they ran back to the glowing town square.",
+   "hl": [
+    "Together",
+    "glowing"
+   ],
+   "set": "town",
+   "time": "night",
+   "mood": "bright",
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "sam",
+     "leo",
+     "snowman"
+    ]
+   },
+   "actors": [
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -4,
+      3.5
+     ],
+     "yaw": 180,
+     "to": [
+      -1.8,
+      6
+     ],
+     "anim": "run",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4,
+      3.5
+     ],
+     "yaw": 180,
+     "to": [
+      1.8,
+      6
+     ],
+     "anim": "run",
+     "emo": "happy"
+    }
+   ],
+   "walk": true,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      7,
+      7
+     ],
+     "r": 9,
+     "n": 50,
+     "col": [
+      1,
+      0.9,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Sam pressed in the carrot. Leo added the wooden nose, just for fun.",
+   "hl": [
+    "carrot",
+    "wooden",
+    "fun"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "sam",
+     "snowman",
+     "leo"
+    ]
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -3,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      6.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 3,
+     "n": 30,
+     "col": [
+      1,
+      0.8,
+      0.3
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Two noses! Magnificent! He can smell cocoa from the bakery!",
+   "hl": [
+    "Two",
+    "noses",
+    "cocoa"
+   ],
+   "cam": {
+    "shot": "medium",
+    "move": "push",
+    "on": [
+     "mayor",
+     "ana"
+    ]
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -1.8,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.8,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "hide": true
+    },
+    {
+     "c": "leo",
+     "hide": true
+    },
+    {
+     "c": "snowman",
+     "hide": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Let the Winter Lights begin!",
+   "hl": [
+    "count",
+    "Lights",
+    "begin"
+   ],
+   "cam": {
+    "shot": "wide",
+    "move": "pull",
+    "on": [
+     "sam",
+     "leo",
+     "ana",
+     "mayor"
+    ]
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      9.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.8,
+     "a": 0.5
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      8,
+      6
+     ],
+     "r": 9,
+     "n": 60,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.0
+    },
+    {
+     "kind": "boom",
+     "at": 0.8
+    },
+    {
+     "kind": "shimmer",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "And I promise, I will always ask first!",
+   "hl": [
+    "promise",
+    "ask",
+    "first"
+   ],
+   "cam": {
+    "shot": "close",
+    "move": "push",
+    "on": "sam",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "leo",
+     "hide": true
+    },
+    {
+     "c": "ana",
+     "hide": true
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    },
+    {
+     "c": "snowman",
+     "hide": true
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2,
+     "n": 30
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  }
+ ]
+}
