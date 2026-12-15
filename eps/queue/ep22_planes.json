@@ -1,0 +1,1251 @@
+{
+ "id": "ep22_planes",
+ "title": "3, 2, 1, Launch! The Paper Plane Race",
+ "style": "cine",
+ "bpm": 90,
+ "hook": {
+  "text": "THREE, TWO, ONE|LAUNCH!",
+  "secs": 2.6,
+  "hl": [
+   "LAUNCH"
+  ]
+ },
+ "cast": {
+  "tobi": {
+   "name": "Tobi",
+   "shirt": [
+    1.0,
+    0.6,
+    0.2
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.2,
+    0.12,
+    0.08
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.8,
+    0.58,
+    0.42
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.35,
+    0.3
+   ],
+   "scarf": [
+    0.95,
+    0.9,
+    0.5
+   ],
+   "scale": 0.92
+  }
+ },
+ "voices": {
+  "tobi": {
+   "voice": "am_eric",
+   "speed": 1.0,
+   "pitch": 1.2
+  }
+ },
+ "end": {
+  "big": "CLAP FIRST",
+  "small": "Helping a friend is the real win",
+  "tail_line": "Next: Oops! The Midnight Bell",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Three, two, one, launch! It's Paper Plane Day in Name Tag Town.",
+   "hl": [
+    "launch",
+    "Paper",
+    "Plane"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "tobi",
+     "ana",
+     "leo",
+     "mayor"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tobi",
+     "pos": [
+      -4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -7,
+      2.5,
+      4
+     ],
+     "b": [
+      9,
+      6.5,
+      12
+     ],
+     "from_u": 0.05,
+     "to_u": 0.6,
+     "size": 0.7,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      7
+     ],
+     "r": 7,
+     "n": 30
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.0
+    },
+    {
+     "kind": "tick",
+     "at": 0.5
+    },
+    {
+     "kind": "tick",
+     "at": 1.0
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Whose plane flies the farthest wins the Golden Fold!",
+   "hl": [
+    "farthest",
+    "Golden",
+    "Fold"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      5
+     ],
+     "r": 2.5,
+     "n": 24,
+     "col": [
+      1,
+      0.85,
+      0.3
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "I have folded forty-one planes. Number forty-two is perfect!",
+   "hl": [
+    "forty-two",
+    "perfect"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      6.5,
+      7
+     ],
+     "yaw": 200,
+     "anim": "idle"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Mine has eleven wings! Eleven is way more than two!",
+   "hl": [
+    "eleven",
+    "wings"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "leo",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Tobi, the new kid, had a plane that only spun in circles.",
+   "hl": [
+    "Tobi",
+    "circles"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "tobi",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tobi",
+     "pos": [
+      -3.2,
+      5.6
+     ],
+     "yaw": 170,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      0.8,
+      5.6
+     ],
+     "yaw": 165,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.4
+     ],
+     "yaw": 200,
+     "anim": "idle"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Ana saw why. One wing was a tiny bit shorter.",
+   "hl": [
+    "problem",
+    "shorter"
+   ],
+   "cam": {
+    "shot": "ots",
+    "on": [
+     "ana",
+     "tobi"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.8,
+      5
+     ],
+     "yaw": 165,
+     "anim": "idle",
+     "emo": "determined"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.8,
+      5
+     ],
+     "yaw": 205,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "If she helped, he might win. And the last bell was near.",
+   "hl": [
+    "win",
+    "last",
+    "bell"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.2
+    },
+    {
+     "kind": "tick",
+     "at": 0.8
+    },
+    {
+     "kind": "tick",
+     "at": 1.4
+    },
+    {
+     "kind": "tick",
+     "at": 2.0
+    },
+    {
+     "kind": "tick",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Tobi, fold this wing down, just a little. Like this.",
+   "hl": [
+    "fold",
+    "wing",
+    "little"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "ana",
+     "tobi"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.6,
+      5
+     ],
+     "yaw": 160,
+     "anim": "point",
+     "emo": "smile"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.6,
+      5
+     ],
+     "yaw": 205,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "warm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5
+     ],
+     "r": 3,
+     "n": 22
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "tobi",
+   "text": "Look! It flies straight! Thank you, Ana!",
+   "hl": [
+    "straight",
+    "Thank"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "tobi"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      1.0,
+      3.2,
+      5.2
+     ],
+     "b": [
+      -9,
+      6,
+      14
+     ],
+     "from_u": 0.05,
+     "to_u": 0.75,
+     "size": 0.7,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    },
+    {
+     "kind": "chime",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN a gust of wind swept Ana's plane onto the bell tower!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "wind",
+    "tower"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "tobi",
+     "leo"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.2,
+     "amp": 0.3
+    }
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 190,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -1.5,
+      3.2,
+      5.6
+     ],
+     "b": [
+      -6,
+      14,
+      16
+     ],
+     "from_u": 0.45,
+     "to_u": 1.0,
+     "size": 0.8,
+     "col": [
+      1,
+      0.9,
+      0.6
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.4,
+     "a": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.3
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.2
+    },
+    {
+     "kind": "gasp",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "My perfect plane! And there's no time to fold another!",
+   "hl": [
+    "perfect",
+    "no",
+    "time"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.2
+    },
+    {
+     "kind": "tick",
+     "at": 0.9
+    },
+    {
+     "kind": "tick",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "tobi",
+   "text": "You helped me, Ana. Now we help you!",
+   "hl": [
+    "helped",
+    "help"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobi",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tobi",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined"
+    }
+   ],
+   "mood": "warm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Leo gave paper. Tobi held corners. Ana folded faster than ever.",
+   "hl": [
+    "paper",
+    "corners",
+    "faster"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "ana",
+     "tobi"
+    ],
+    "move": "orbit"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3,
+      5.4
+     ],
+     "yaw": 165,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      3,
+      5.4
+     ],
+     "yaw": 195,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.3,
+      5.2
+     ],
+     "r": 3.5,
+     "n": 45,
+     "col": [
+      1,
+      0.95,
+      0.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.0
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "The last bell rings! Final flights! Three, two, one!",
+   "hl": [
+    "last",
+    "bell",
+    "Three"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "tobi",
+     "leo",
+     "mayor"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.1
+    },
+    {
+     "kind": "ding",
+     "at": 0.5
+    },
+    {
+     "kind": "ding",
+     "at": 0.9
+    },
+    {
+     "kind": "whoosh",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Tobi's plane sailed past the lamps and landed on the Mayor's hat!",
+   "hl": [
+    "lamps",
+    "hat"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "tobi",
+     "mayor"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -1.5,
+      3.4,
+      5.6
+     ],
+     "b": [
+      4.5,
+      6.3,
+      6.2
+     ],
+     "from_u": 0.1,
+     "to_u": 0.85,
+     "size": 0.8,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.85,
+     "a": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "hit",
+     "at": 2.8
+    },
+    {
+     "kind": "gasp",
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "The Golden Fold goes to Tobi!",
+   "hl": [
+    "Golden",
+    "Tobi"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      5
+     ],
+     "r": 2.5,
+     "n": 30,
+     "col": [
+      1,
+      0.85,
+      0.3
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    },
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Congratulations, Tobi! Best fold in town!",
+   "hl": [
+    "Congratulations",
+    "Best"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "warm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "tobi",
+   "text": "We won it together, Ana!",
+   "hl": [
+    "Ana's",
+    "together"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "ana",
+     "tobi"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.4,
+      5.2
+     ],
+     "yaw": 170,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.4,
+      5.2
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      5.2
+     ],
+     "r": 3,
+     "n": 36
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Ana shared her trick. Tobi shared the trophy. And Leo's plane? Still flying.",
+   "hl": [
+    "trick",
+    "trophy",
+    "Still"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "tobi",
+     "leo",
+     "mayor"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "smile"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      3,
+      5,
+      8
+     ],
+     "b": [
+      12,
+      14,
+      40
+     ],
+     "from_u": 0.3,
+     "to_u": 1.0,
+     "size": 0.6,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      8,
+      6
+     ],
+     "r": 9,
+     "n": 50,
+     "col": [
+      1,
+      0.9,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  }
+ ]
+}
