@@ -76,5 +76,20 @@
   "hook_type": "surprising statement (two friends stopped talking)",
   "hook": "statement cold open + pocket twist at 58% + warm resolution with a small joke (two noses)",
   "next": "(open) a new Name Tag Town story"
+ },
+ {
+  "code": "ep22_planes",
+  "title": "Can a Crooked Paper Plane Win? 3, 2, 1, Launch! #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep22_planes/ep22_planes.mp4",
+  "vidiq_post_id": "d9706033-f9a2-4b53-ae85-ef0655d86354",
+  "revision": "32623721-ed2ce51d",
+  "planned_publish": "2026-12-23T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "contest (paper plane race) + helper choice: the rival teaches the new kid, then the team helps her back",
+  "setting": "town (day) > town (dusk, ticking last bell) > town (night, sparkle finish)",
+  "hook_type": "countdown (Three, two, one, launch!) + ticking clock (last bell before sunset)",
+  "hook": "countdown cold open + Ana helps Tobi (choice) + gust twist at 55% + team re-fold + plane lands on the Mayor's hat + small joke ending",
+  "next": "Oops! The Midnight Bell"
  }
 ]
