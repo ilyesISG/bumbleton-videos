@@ -61,5 +61,20 @@
   "hook_type": "sound-first (crunching snow) + ticking clock (before the first star)",
   "hook": "crunch cold open + clue trail + Leo confesses + warm gift to Zed",
   "next": "(open) a new Name Tag Town story"
+ },
+ {
+  "code": "ep21_nose",
+  "title": "Who Took the Snowman's Nose? Two Friends Stopped Talking",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep21_nose/ep21_nose.mp4",
+  "vidiq_post_id": "f07b02fc-168a-45d9-ae66-4012ec1cda0a",
+  "revision": "0cee3298-8daa3532",
+  "planned_publish": "2026-12-23T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "friendship repair (blame, then a real sorry shown by helping) + funny mishap reveal",
+  "setting": "town (day) > town (dusk) > night street > town (night, party lights)",
+  "hook_type": "surprising statement (two friends stopped talking)",
+  "hook": "statement cold open + pocket twist at 58% + warm resolution with a small joke (two noses)",
+  "next": "(open) a new Name Tag Town story"
  }
 ]
