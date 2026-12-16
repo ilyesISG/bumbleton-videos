@@ -91,5 +91,20 @@
   "hook_type": "countdown (Three, two, one, launch!) + ticking clock (last bell before sunset)",
   "hook": "countdown cold open + Ana helps Tobi (choice) + gust twist at 55% + team re-fold + plane lands on the Mayor's hat + small joke ending",
   "next": "Oops! The Midnight Bell"
+ },
+ {
+  "code": "ep23_bell",
+  "title": "Why Did the Bell Ring 12 Times at Sunset? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep23_bell/ep23_bell.mp4",
+  "vidiq_post_id": "d9d2274f-0d01-486c-8d6c-54b516623e3d",
+  "revision": "b320cefc-d767a951",
+  "planned_publish": "2026-12-24T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "funny mishap (lost count of the bell) + honesty choice + team fix; cozy magical discovery cliffhanger",
+  "setting": "bedroom (night) > academy bell room (day/dusk/night) > town (dusk, night lanterns)",
+  "hook_type": "character mistake (Zed counted wrong) + opens mid-problem, then flashback",
+  "hook": "mid-problem cold open (Pip in pajamas) + flashback + sparkle distraction + 'But then' Lantern Supper twist at 63% + Zed confesses + silver key cliffhanger",
+  "next": "The Silver Key"
  }
 ]
