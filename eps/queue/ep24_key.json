@@ -1,0 +1,1216 @@
+{
+ "id": "ep24_key",
+ "title": "The Silver Key",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "A GOLDEN DOOR|STARTED TO GLOW",
+  "secs": 2.6,
+  "hl": [
+   "GOLDEN",
+   "GLOW"
+  ]
+ },
+ "cast": {
+  "tobi": {
+   "name": "Tobi",
+   "shirt": [
+    1.0,
+    0.6,
+    0.2
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.2,
+    0.12,
+    0.08
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.8,
+    0.58,
+    0.42
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.35,
+    0.3
+   ],
+   "scarf": [
+    0.95,
+    0.9,
+    0.5
+   ],
+   "scale": 0.92
+  }
+ },
+ "voices": {
+  "tobi": {
+   "voice": "am_eric",
+   "speed": 1.0,
+   "pitch": 1.2
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Click! In the dark street, a golden door began to glow.",
+   "hl": [
+    "Click",
+    "glow"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mia",
+     "tobi",
+     "leo",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -4.5,
+      5.6
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "cheer",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      4.5,
+      5.6
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "magic",
+   "props": [
+    {
+     "k": "door",
+     "pos": [
+      0,
+      11
+     ],
+     "col": [
+      1.0,
+      0.8,
+      0.25
+     ],
+     "glow": 0.95
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      11
+     ],
+     "r": 4,
+     "n": 30,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.3,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Hours earlier, Mia studied the silver key from the bell.",
+   "hl": [
+    "Mia",
+    "silver",
+    "key"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mia",
+     "tobi",
+     "leo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -2.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      0.1,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      2.8,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      6.0,
+      7.0
+     ],
+     "yaw": 200,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -2.6,
+      3.4,
+      5.4
+     ],
+     "r": 1.5,
+     "n": 14
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Look! A tiny riddle is tied to the key.",
+   "hl": [
+    "tiny",
+    "riddle"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.2,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "It says, I open where the lanterns go to sleep.",
+   "hl": [
+    "lanterns",
+    "sleep"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.2,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "leo",
+   "text": "Easy! I'll try the key on every door in town!",
+   "hl": [
+    "every",
+    "door"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "mia"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      1.8,
+      5.4
+     ],
+     "yaw": 170,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5.4
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "mia",
+   "text": "Leo, wait! Let's think about it together first.",
+   "hl": [
+    "wait",
+    "together"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": -12,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.2,
+      5.2
+     ],
+     "yaw": 190,
+     "anim": "wave",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Leo zoomed off, and flour puffed up like snow.",
+   "hl": [
+    "zoomed",
+    "flour"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mia",
+     "tobi",
+     "baker"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      1.8,
+      5.4
+     ],
+     "to": [
+      1.8,
+      -2.0
+     ],
+     "anim": "run",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -2.6,
+      5.6
+     ],
+     "yaw": 185,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      0.1,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      6.0,
+      7.0
+     ],
+     "yaw": 200,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    },
+    {
+     "kind": "hit",
+     "at": 1.1
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      3,
+      2.5,
+      5
+     ],
+     "r": 3,
+     "n": 30,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Snow in my bakery? Lovely! Warm bun, anyone?",
+   "hl": [
+    "Snow",
+    "bun"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      4.0,
+      6.0
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "narrator",
+   "text": "By sunset, Leo had tried forty doors. None opened.",
+   "hl": [
+    "forty",
+    "open"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "leo",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.5,
+      5.4
+     ],
+     "yaw": 175,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 185,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      3.4,
+      6.0
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "calm"
+  },
+  {
+   "who": "leo",
+   "text": "This key is broken! It opens nothing!",
+   "hl": [
+    "broken",
+    "nothing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.5,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "tobi",
+   "text": "Lanterns sleep in daylight. Maybe the door wakes at night?",
+   "hl": [
+    "Lanterns",
+    "night"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobi",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tobi",
+     "pos": [
+      1.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "leo",
+   "text": "Not now, Tobi! Door number forty-one!",
+   "hl": [
+    "forty-one"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "tobi"
+    ],
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -0.9,
+      5.4
+     ],
+     "yaw": 170,
+     "anim": "run",
+     "emo": "determined"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "who": "mia",
+   "text": "Stop, Leo. Tobi has a good idea. Let's listen.",
+   "hl": [
+    "Stop",
+    "listen"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.2,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They waited for night. BUT THEN, a faint glow flickered nearby.",
+   "hl": [
+    "night",
+    "glow"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mia",
+     "tobi",
+     "leo",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -4.5,
+      5.6
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      4.5,
+      5.6
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "magic",
+   "props": [
+    {
+     "k": "door",
+     "pos": [
+      0,
+      11
+     ],
+     "col": [
+      0.42,
+      0.32,
+      0.2
+     ],
+     "glow": 0.08
+    }
+   ],
+   "riser": 1.8,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      11
+     ],
+     "r": 1.4,
+     "n": 16,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "tobi",
+   "text": "There! A tiny keyhole, hiding in the dark!",
+   "hl": [
+    "tiny",
+    "keyhole"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobi",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tobi",
+     "pos": [
+      1.0,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "pos": [
+      0,
+      11
+     ],
+     "col": [
+      0.42,
+      0.32,
+      0.2
+     ],
+     "glow": 0.08
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The key slid in, but it would not turn.",
+   "hl": [
+    "slid",
+    "not"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mia",
+     "leo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.6,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "pos": [
+      0,
+      11
+     ],
+     "col": [
+      0.42,
+      0.32,
+      0.2
+     ],
+     "glow": 0.08
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "creak",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Seven rings, seven turns. I will count them right!",
+   "hl": [
+    "Seven",
+    "count"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      1.2,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "pos": [
+      0,
+      11
+     ],
+     "col": [
+      0.42,
+      0.32,
+      0.2
+     ],
+     "glow": 0.08
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "One... two... seven! The door swung open, and the Winter Star rose!",
+   "hl": [
+    "seven",
+    "Winter",
+    "Star"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "mia",
+     "tobi",
+     "leo",
+     "zed"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -4.5,
+      5.6
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "cheer",
+     "emo": "shock"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "cheer",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      4.5,
+      5.6
+     ],
+     "toward": [
+      0,
+      14
+     ],
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "props": [
+    {
+     "k": "door",
+     "pos": [
+      0,
+      11
+     ],
+     "col": [
+      1.0,
+      0.8,
+      0.25
+     ],
+     "glow": 0.95
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 1.0
+    },
+    {
+     "kind": "boom",
+     "at": 2.6
+    },
+    {
+     "kind": "shimmer",
+     "at": 3.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 2.6,
+     "a": 0.7
+    },
+    {
+     "k": "orb",
+     "a": [
+      0,
+      4,
+      11
+     ],
+     "b": [
+      0,
+      22,
+      14
+     ],
+     "from_u": 0.1,
+     "to_u": 0.95,
+     "size": 1.3
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      11
+     ],
+     "r": 4,
+     "n": 36,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "The Winter Star! It waited for patient friends who listen.",
+   "hl": [
+    "Winter",
+    "listen"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mayor",
+     "mia",
+     "tobi"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      0.0,
+      6.0
+     ],
+     "yaw": 185,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      3.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "town",
+   "time": "night",
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      9
+     ],
+     "r": 6,
+     "n": 40,
+     "col": [
+      1,
+      0.9,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Forty doors, and Tobi's one idea won! Thank you, Tobi!",
+   "hl": [
+    "Forty",
+    "Tobi"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "tobi",
+     "mia",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.9,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      -1.3,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      1.3,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3.9,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 5,
+     "n": 30
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "LISTEN TO EVERY VOICE",
+  "small": "The quietest idea opened the door",
+  "tail_line": "A new Name Tag Town story soon!",
+  "tail": 2.6
+ }
+}
