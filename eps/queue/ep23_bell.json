@@ -1,0 +1,1035 @@
+{
+ "id": "ep23_bell",
+ "title": "Oops! The Midnight Bell",
+ "style": "cine",
+ "bpm": 84,
+ "hook": {
+  "text": "ZED COUNTED|WRONG!",
+  "secs": 2.6,
+  "hl": [
+   "WRONG"
+  ]
+ },
+ "cast": {
+  "tobi": {
+   "name": "Tobi",
+   "shirt": [
+    1.0,
+    0.6,
+    0.2
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.2,
+    0.12,
+    0.08
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.8,
+    0.58,
+    0.42
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.35,
+    0.3
+   ],
+   "scarf": [
+    0.95,
+    0.9,
+    0.5
+   ],
+   "scale": 0.92
+  },
+  "pip": {
+   "hat": "beanie",
+   "hatcol": [
+    0.45,
+    0.6,
+    0.95
+   ]
+  }
+ },
+ "voices": {
+  "tobi": {
+   "voice": "am_eric",
+   "speed": 1.0,
+   "pitch": 1.2
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Pip put on his pajamas, because the bell rang twelve times.",
+   "hl": [
+    "pajamas",
+    "twelve"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "pip",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      5.5
+     ],
+     "yaw": 165,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "set": "bedroom",
+   "time": "night",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Midnight already? I haven't even had supper!",
+   "hl": [
+    "midnight",
+    "supper"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "side": -18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 170,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Two hours earlier, Zed got the biggest job in the Academy.",
+   "hl": [
+    "Zed",
+    "biggest"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "mayor"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      2.2,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 4,
+     "n": 24
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Zed, ring the evening bell seven times. Not one more.",
+   "hl": [
+    "seven",
+    "more"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      2.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Easy! I can count to seven in my sleep.",
+   "hl": [
+    "count",
+    "sleep"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -15,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "He pulled the big rope. One... two... three...",
+   "hl": [
+    "rope",
+    "three"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "zed",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.9
+    },
+    {
+     "kind": "ding",
+     "at": 1.7
+    },
+    {
+     "kind": "ding",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "A glowing sparkle floated past. Zed followed it, and forgot to count.",
+   "hl": [
+    "sparkle",
+    "forgot"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "zed",
+    "side": 20,
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy",
+     "toward": [
+      3,
+      9
+     ]
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -4,
+      3,
+      5
+     ],
+     "b": [
+      4,
+      6,
+      9
+     ],
+     "from_u": 0.1,
+     "to_u": 0.9,
+     "size": 0.5,
+     "col": [
+      1,
+      0.95,
+      0.6
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 3,
+     "n": 16
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.4
+    },
+    {
+     "kind": "ding",
+     "at": 2.8
+    },
+    {
+     "kind": "ding",
+     "at": 3.4
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Was that five? Or nine? Oh no, oh no, oh no!",
+   "hl": [
+    "five",
+    "nine"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 10,
+    "move": "push",
+    "shake": {
+     "at": 0.3,
+     "amp": 0.3
+    }
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.1
+    },
+    {
+     "kind": "ding",
+     "at": 0.45
+    },
+    {
+     "kind": "ding",
+     "at": 0.8
+    },
+    {
+     "kind": "ding",
+     "at": 1.15
+    },
+    {
+     "kind": "ding",
+     "at": 1.5
+    },
+    {
+     "kind": "ding",
+     "at": 1.85
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The bell went ding-dong twelve times across the whole town.",
+   "hl": [
+    "twelve",
+    "town"
+   ],
+   "cam": {
+    "shot": "establish",
+    "shake": {
+     "at": 0.5,
+     "amp": 0.5
+    }
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -3,
+      9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      0,
+      8.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      3,
+      9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "tense",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.5
+    },
+    {
+     "kind": "ding",
+     "at": 1.2
+    },
+    {
+     "kind": "ding",
+     "at": 1.8
+    },
+    {
+     "kind": "ding",
+     "at": 2.4
+    },
+    {
+     "kind": "ding",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Midnight! Time to bake the morning bread!",
+   "hl": [
+    "Midnight",
+    "bread"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -2.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "narrator",
+   "text": "In the bell room, Zed could hide, and nobody would ever know.",
+   "hl": [
+    "hide",
+    "know"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "zed",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    }
+   ],
+   "set": "hall",
+   "time": "dusk",
+   "mood": "tense",
+   "clear": true
+  },
+  {
+   "who": "narrator",
+   "text": "But then Mia rushed in. The sleepy town forgot the Lantern Supper!",
+   "hl": [
+    "But then",
+    "Lantern"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "mia"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      4.0,
+      3.2
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "shock",
+     "to": [
+      1.8,
+      5.6
+     ]
+    }
+   ],
+   "mood": "tense",
+   "walk": true,
+   "riser": 1.5,
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.3,
+     "a": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Nobody lit the lanterns, Zed! Everyone thinks it's midnight!",
+   "hl": [
+    "lanterns",
+    "midnight"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      1.8,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "It's my fault. I lost count. I have to tell the truth.",
+   "hl": [
+    "fault",
+    "truth"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.5,
+      5.4
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "mayor",
+   "text": "Thank you for telling me. A mistake told early is easy to fix.",
+   "hl": [
+    "telling",
+    "early",
+    "fix"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mayor",
+     "zed"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -5.5,
+      5.8
+     ],
+     "yaw": 165,
+     "anim": "walk",
+     "emo": "smile",
+     "to": [
+      -3.0,
+      5.8
+     ]
+    },
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 195,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "walk": true,
+   "mood": "magic"
+  },
+  {
+   "who": "narrator",
+   "text": "Zed pulled, Tobi counted, and everyone helped. Seven rings, exactly!",
+   "hl": [
+    "pulled",
+    "Seven"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mayor",
+     "zed",
+     "mia",
+     "tobi"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.5
+    },
+    {
+     "kind": "ding",
+     "at": 0.95
+    },
+    {
+     "kind": "ding",
+     "at": 1.4
+    },
+    {
+     "kind": "ding",
+     "at": 1.85
+    },
+    {
+     "kind": "ding",
+     "at": 2.3
+    },
+    {
+     "kind": "ding",
+     "at": 2.75
+    },
+    {
+     "kind": "ding",
+     "at": 3.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 5,
+     "n": 28
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Every lantern glowed. Telling the truth early turned a big oops into a happy night.",
+   "hl": [
+    "lantern",
+    "truth"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "baker",
+     "mia",
+     "tobi",
+     "mayor"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "town",
+   "time": "night",
+   "mood": "bright",
+   "clear": true,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      7
+     ],
+     "r": 7,
+     "n": 40,
+     "col": [
+      1,
+      0.85,
+      0.5
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.4,
+     "a": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then something silver slipped out of the bell and clinked down.",
+   "hl": [
+    "silver",
+    "clinked"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "zed",
+     "tobi"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "set": "hall",
+   "time": "night",
+   "mood": "magic",
+   "clear": true,
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      9,
+      7
+     ],
+     "b": [
+      0,
+      0.5,
+      5.6
+     ],
+     "from_u": 0.1,
+     "to_u": 0.8,
+     "size": 0.35,
+     "col": [
+      0.85,
+      0.92,
+      1.0
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      1,
+      5.6
+     ],
+     "r": 2,
+     "n": 18,
+     "col": [
+      0.85,
+      0.92,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    },
+    {
+     "kind": "ding",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "A tiny silver key! What does it open?",
+   "hl": [
+    "silver",
+    "key",
+    "open"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -8,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock",
+     "glow": false
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.2
+     ],
+     "r": 1.6,
+     "n": 20,
+     "col": [
+      0.85,
+      0.92,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.3
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "What does the silver key open?",
+  "tail_line": "Next: The Silver Key",
+  "tail": 2.6
+ }
+}
