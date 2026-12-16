@@ -106,5 +106,20 @@
   "hook_type": "character mistake (Zed counted wrong) + opens mid-problem, then flashback",
   "hook": "mid-problem cold open (Pip in pajamas) + flashback + sparkle distraction + 'But then' Lantern Supper twist at 63% + Zed confesses + silver key cliffhanger",
   "next": "The Silver Key"
+ },
+ {
+  "archetype": "team puzzle (riddle on a silver key) + patience; moral: listen to the quiet idea",
+  "code": "ep24_key",
+  "hook": "opens on the ending image (glowing golden door, click) then rewinds; Mia chooses to stop Leo and listen to Tobi; Zed counts seven turns right (bell callback); warm resolution + small joke",
+  "hook_type": "sound-first (click) + opens on the ending image, then flashback",
+  "next": "(open) a new Name Tag Town story",
+  "planned_publish": "2026-12-24T21:30:00+01:00",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep24_key/ep24_key.mp4",
+  "revision": "16303342-7c84a22e",
+  "setting": "night street (golden door) > bakery (day) > town (dusk) > night street (night) > town (night)",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "style": "cine",
+  "title": "A Golden Door Glowed at Night! The Silver Key Puzzle #Shorts",
+  "vidiq_post_id": "6c585dd9-2498-40f0-a0ec-319064f5109f"
  }
 ]
