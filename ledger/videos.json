@@ -121,5 +121,20 @@
   "style": "cine",
   "title": "A Golden Door Glowed at Night! The Silver Key Puzzle #Shorts",
   "vidiq_post_id": "6c585dd9-2498-40f0-a0ec-319064f5109f"
+ },
+ {
+  "code": "ep25_mail",
+  "title": "Where Did Little Gus Go? A Parcel Pile Surprise #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep25_mail/ep25_mail.mp4",
+  "vidiq_post_id": "f616e236-f80c-4bc0-887b-d3eb10c9e6d8",
+  "revision": "4dbab9d8-a2f56840",
+  "planned_publish": "2026-12-25T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "helper-saves-the-day + seasonal (Winter Wish Day) + gratitude; moral: say thank you, small helpers matter",
+  "setting": "post office (bank set, day) > town (dusk, windy storm) > town (night, warm lights)",
+  "hook_type": "question (Where did Gus go?) + opens mid-problem (parcel tower just fell)",
+  "hook": "question hook, mid-problem open, wind twist at 60%, hidden thank-you letter reveal, small-joke ending",
+  "next": "(open) a new Name Tag Town story"
  }
 ]
