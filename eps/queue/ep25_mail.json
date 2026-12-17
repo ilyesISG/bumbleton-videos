@@ -1,0 +1,1013 @@
+{
+ "id": "ep25_mail",
+ "title": "Where Did Gus Go?",
+ "style": "cine",
+ "bpm": 80,
+ "hook": {
+  "text": "WHERE DID|GUS GO?",
+  "secs": 2.6,
+  "hl": [
+   "WHERE",
+   "GUS"
+  ]
+ },
+ "cast": {
+  "gus": {
+   "name": "Gus",
+   "shirt": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.35
+   ],
+   "hair": [
+    0.35,
+    0.2,
+    0.1
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.93,
+    0.74,
+    0.55
+   ],
+   "hat": "cap",
+   "hatcol": [
+    0.9,
+    0.25,
+    0.25
+   ],
+   "scarf": [
+    1.0,
+    0.85,
+    0.3
+   ],
+   "scale": 0.85
+  }
+ },
+ "voices": {
+  "gus": {
+   "voice": "am_eric",
+   "speed": 1.02,
+   "pitch": 1.3
+  }
+ },
+ "end": {
+  "big": "SAY THANK YOU",
+  "small": "Small helpers make big days",
+  "tail_line": "Special delivery: more stories soon!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Thump! A tower of parcels fell, and little Gus vanished underneath!",
+   "hl": [
+    "Thump",
+    "vanished"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "gus",
+     "mayor"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 0.3,
+     "amp": 0.5
+    }
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -3.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "gus",
+     "pos": [
+      0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "shock",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      3.4,
+      6.4
+     ],
+     "yaw": 190,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "set": "bank",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.25
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.25,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "gus",
+   "text": "I'm okay! Just a little squished!",
+   "hl": [
+    "okay",
+    "squished"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "gus",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "gus",
+     "pos": [
+      0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Hold on, Gus! I'll help you dig out!",
+   "hl": [
+    "help",
+    "dig"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.4,
+      5.4
+     ],
+     "yaw": 165,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "gus",
+   "text": "Every kid wrote a wish letter! I must deliver them all before sunset!",
+   "hl": [
+    "wish",
+    "sunset"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "gus",
+    "side": -20,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "gus",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "determined"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "The star lights at sunset, Gus. Off you go!",
+   "hl": [
+    "sunset",
+    "Off"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      2.4,
+      5.6
+     ],
+     "yaw": 195,
+     "anim": "point",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So Ana grabbed a big sack, and they raced from door to door.",
+   "hl": [
+    "sack",
+    "raced"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "gus"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -5,
+      9
+     ],
+     "to": [
+      -1.6,
+      5.6
+     ],
+     "anim": "run",
+     "emo": "happy"
+    },
+    {
+     "c": "gus",
+     "pos": [
+      -7,
+      9.5
+     ],
+     "to": [
+      1.6,
+      5.6
+     ],
+     "anim": "run",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      5.2,
+      6.2
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "orange",
+     "glow": true
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "warm",
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "A wish letter! Yay! Bye!",
+   "hl": [
+    "Yay",
+    "Bye"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "sam",
+     "gus",
+     "ana"
+    ],
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      3.0,
+      5.6
+     ],
+     "yaw": 185,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "gus",
+     "pos": [
+      0,
+      5.6
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -3.0,
+      5.6
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      6.0,
+      6.6
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Letter after letter, nobody said thank you. Gus grew quieter and quieter.",
+   "hl": [
+    "nobody",
+    "quieter"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "gus",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      7,
+      8
+     ],
+     "anim": "run",
+     "to": [
+      12,
+      8
+     ],
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      8.5,
+      8
+     ],
+     "anim": "run",
+     "to": [
+      13,
+      9
+     ],
+     "emo": "happy"
+    },
+    {
+     "c": "gus",
+     "pos": [
+      0.8,
+      5.4
+     ],
+     "yaw": 170,
+     "anim": "sad",
+     "emo": "sad",
+     "tag_to": "grey",
+     "tag_at": 0.6
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.8,
+      5.4
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "gus",
+   "text": "Does my job even matter?",
+   "hl": [
+    "even",
+    "matter"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "gus",
+    "side": -20,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "gus",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 170,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "It matters, Gus! Every wish needs a messenger.",
+   "hl": [
+    "matters",
+    "messenger"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.4,
+      5.2
+     ],
+     "yaw": 165,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -1.4,
+      3.4,
+      5.2
+     ],
+     "r": 1.2,
+     "n": 12,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, a big wind swept down the street, and every wish letter flew away!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "wind",
+    "flew"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "gus"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 0.5,
+     "amp": 0.6
+    }
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -2.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "gus",
+     "pos": [
+      1.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "time": "storm",
+   "mood": "tense",
+   "riser": 1.8,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.4
+    },
+    {
+     "kind": "gasp",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "darken",
+     "a": 0.25
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      8
+     ],
+     "r": 7,
+     "n": 60,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "gus",
+   "text": "My wishes! I can't catch them all alone!",
+   "hl": [
+    "wishes",
+    "alone"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "gus",
+    "side": -18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "gus",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 170,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "You are not alone! Everybody, please help!",
+   "hl": [
+    "alone",
+    "help"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "ana",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.2,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "determined"
+    }
+   ],
+   "time": "dusk",
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Sam and Mia ran out first. Soon the whole street was catching wishes!",
+   "hl": [
+    "Sam",
+    "Mia",
+    "helping"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "sam",
+     "mia",
+     "gus",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -4.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "gus",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "smile"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      4.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "time": "night",
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.5,
+      6
+     ],
+     "r": 6,
+     "n": 36,
+     "col": [
+      1,
+      0.95,
+      0.7
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Thank you for bringing our wishes, Gus!",
+   "hl": [
+    "Thank",
+    "Gus"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -2.6,
+      5.2
+     ],
+     "yaw": 170,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "We forgot to say it before. Thank you!",
+   "hl": [
+    "forgot",
+    "Thank"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -0.2,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "gus",
+     "pos": [
+      2.8,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag_to": "green",
+     "tag_at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      2.8,
+      3.4,
+      5.4
+     ],
+     "r": 1.4,
+     "n": 14,
+     "col": [
+      0.5,
+      1,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then Gus found one last letter. It said, To Gus, our best mail helper.",
+   "hl": [
+    "last",
+    "Gus"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "gus",
+     "ana"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "gus",
+     "pos": [
+      -0.8,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "shock",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      2.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.3
+    },
+    {
+     "kind": "ding",
+     "at": 2.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -0.8,
+      4,
+      5.4
+     ],
+     "r": 3,
+     "n": 40,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "gus",
+   "text": "It was in my own sack all day! I delivered it to myself!",
+   "hl": [
+    "own",
+    "myself"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "gus",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "gus",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Fastest special delivery in town!",
+   "hl": [
+    "Fastest",
+    "special"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "ana",
+     "gus",
+     "sam",
+     "mia"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -4.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "gus",
+     "pos": [
+      4.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 6,
+     "n": 36
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  }
+ ]
+}
