@@ -1,0 +1,901 @@
+{
+ "id": "ep26_mitten",
+ "title": "Every Lamppost Wore a Mitten",
+ "style": "cine",
+ "bpm": 84,
+ "hook": {
+  "text": "EVERY LAMPPOST|WORE A MITTEN",
+  "secs": 2.8,
+  "hl": [
+   "LAMPPOST",
+   "MITTEN"
+  ]
+ },
+ "cast": {
+  "tobi": {
+   "name": "Tobi",
+   "shirt": [
+    1.0,
+    0.6,
+    0.2
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.2,
+    0.12,
+    0.08
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.8,
+    0.58,
+    0.42
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.35,
+    0.3
+   ],
+   "scarf": [
+    0.95,
+    0.9,
+    0.5
+   ],
+   "scale": 0.92
+  },
+  "juno": {
+   "name": "Juno",
+   "shirt": [
+    0.2,
+    0.68,
+    0.62
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.45
+   ],
+   "hair": [
+    0.15,
+    0.1,
+    0.08
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.9,
+    0.7,
+    0.5
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.98,
+    0.8,
+    0.25
+   ],
+   "scarf": [
+    0.9,
+    0.3,
+    0.4
+   ],
+   "scale": 0.95
+  }
+ },
+ "voices": {
+  "juno": {
+   "voice": "af_nova",
+   "speed": 1.0,
+   "pitch": 1.08
+  },
+  "tobi": {
+   "voice": "am_eric",
+   "speed": 1.0,
+   "pitch": 1.2
+  }
+ },
+ "end": {
+  "big": "KINDNESS IS CATCHING",
+  "small": "Small mittens warm a whole street",
+  "tail_line": "Next: Who Built the Tiny Snowman?",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Juno opened her curtains and gasped. Every lamppost wore a mitten!",
+   "hl": [
+    "gasped",
+    "mitten"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "juno",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      0,
+      5.5
+     ],
+     "yaw": 165,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "set": "bedroom",
+   "time": "dusk",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 1.6
+    },
+    {
+     "kind": "shimmer",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Seven lampposts, seven mittens! Who did this before school?",
+   "hl": [
+    "Seven",
+    "Who"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": -18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 170,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "She grabbed her notebook and raced outside to find Sam.",
+   "hl": [
+    "notebook",
+    "raced"
+   ],
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "juno",
+     "sam"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -2.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined",
+     "tag": "purple",
+     "glow": true,
+     "hold": "notebook"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.0,
+      6
+     ],
+     "r": 6,
+     "n": 26
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    },
+    {
+     "kind": "step",
+     "at": 1.0
+    }
+   ],
+   "walk": true
+  },
+  {
+   "who": "sam",
+   "text": "Maybe the wind did it! Or a goose with tiny hands!",
+   "hl": [
+    "wind",
+    "goose"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": 20,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "anim": "point",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Geese cannot knit! We need clues, before the school bell!",
+   "hl": [
+    "clues",
+    "bell"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "juno",
+     "sam"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    },
+    {
+     "c": "sam",
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Clue one: every mitten had a different color and knot.",
+   "hl": [
+    "Clue",
+    "different"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "juno",
+    "side": -25,
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -4,
+      5.0,
+      7
+     ],
+     "r": 2,
+     "n": 14
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Seven colors, seven knots. Not just one person!",
+   "hl": [
+    "Seven",
+    "not"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ]
+  },
+  {
+   "who": "tobi",
+   "text": "Hi! I was just walking by. I know nothing about mittens!",
+   "hl": [
+    "nothing",
+    "mittens"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "juno",
+     "sam",
+     "tobi"
+    ],
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -3.0,
+      5.4
+     ]
+    },
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5.8
+     ]
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      7,
+      9
+     ],
+     "to": [
+      3.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "worry",
+     "tag": "orange",
+     "glow": true
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "gasp",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Clue two: blue yarn was stuck to Tobi's sleeve.",
+   "hl": [
+    "Clue",
+    "blue yarn"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobi",
+    "side": -20,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tobi",
+     "pos": [
+      3.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      3.0,
+      2.6,
+      5.6
+     ],
+     "r": 1.5,
+     "n": 12,
+     "col": [
+      0.4,
+      0.6,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the teacher walked past with red yarn on her glove.",
+   "hl": [
+    "BUT THEN",
+    "red yarn"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "juno",
+     "sam",
+     "tobi",
+     "teacher"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.5,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      9,
+      7
+     ],
+     "to": [
+      4.5,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "smile",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.2
+    },
+    {
+     "kind": "hit",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 2.4,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Blue yarn. Red yarn. Wait... maybe everyone did it!",
+   "hl": [
+    "Wait",
+    "everyone"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.5,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Guilty! A lamppost looked so cold, I knitted it a mitten.",
+   "hl": [
+    "Guilty",
+    "cold"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "teacher",
+    "side": 20,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      4.5,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "tobi",
+   "text": "Me too! The blue one is mine. I was too shy to say!",
+   "hl": [
+    "Me too",
+    "shy"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobi",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tobi",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Okay, the green one was mine. I thought nobody would notice!",
+   "hl": [
+    "green",
+    "mine"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "sam",
+     "juno"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That evening, seven lampposts glowed warm in seven secret mittens.",
+   "hl": [
+    "evening",
+    "glowed",
+    "secret"
+   ],
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "juno",
+     "sam",
+     "tobi",
+     "teacher"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.5,
+      5.4
+     ],
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "tobi",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      4.5,
+      5.4
+     ],
+     "anim": "wave",
+     "emo": "happy"
+    }
+   ],
+   "time": "dusk",
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.0,
+      8
+     ],
+     "r": 8,
+     "n": 36
+    },
+    {
+     "k": "orb",
+     "a": [
+      -6,
+      5,
+      9
+     ],
+     "b": [
+      6,
+      5,
+      9
+     ],
+     "from_u": 0,
+     "to_u": 1,
+     "size": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "One kindness is small. Together, they warm a whole street!",
+   "hl": [
+    "kindness",
+    "together"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": -20,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.5,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "glow": true
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -4.5,
+      3.2,
+      5.4
+     ],
+     "r": 2.5,
+     "n": 20
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Great! Now my hands are freezing. Anyone have a spare mitten?",
+   "hl": [
+    "freezing",
+    "spare"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "sam",
+     "tobi",
+     "teacher"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "sad",
+     "emo": "worry"
+    },
+    {
+     "c": "tobi",
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "teacher",
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then Juno spotted tiny footprints, leading to a tiny snowman.",
+   "hl": [
+    "footprints",
+    "small snowman"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "juno",
+    "side": -30,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.5,
+      5.4
+     ],
+     "yaw": 150,
+     "anim": "point",
+     "emo": "shock"
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -6,
+      0.8,
+      9
+     ],
+     "r": 2,
+     "n": 18
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    },
+    {
+     "kind": "step",
+     "at": 1.5
+    }
+   ]
+  }
+ ]
+}
