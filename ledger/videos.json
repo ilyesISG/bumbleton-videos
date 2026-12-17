@@ -136,5 +136,20 @@
   "hook_type": "question (Where did Gus go?) + opens mid-problem (parcel tower just fell)",
   "hook": "question hook, mid-problem open, wind twist at 60%, hidden thank-you letter reveal, small-joke ending",
   "next": "(open) a new Name Tag Town story"
+ },
+ {
+  "code": "ep26_mitten",
+  "title": "Every Lamppost Wore a Mitten! Who Did It? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep26_mitten/ep26_mitten.mp4",
+  "vidiq_post_id": "8cbfe90b-92ea-49b1-9856-336976cd0c2d",
+  "revision": "01e066a7-3dfa0aaf",
+  "planned_publish": "2026-12-25T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "mystery with clues (cozy) + small-kindnesses moral: everyone secretly did it; kindness is catching",
+  "setting": "bedroom (early morning) > town / Orchard Road (day) > town (dusk, glowing lampposts) > town (night, tiny footprints)",
+  "hook_type": "surprising statement (Every lamppost wore a mitten) + ticking clock (before the school bell)",
+  "hook": "statement hook, clue count (colors, knots, blue/red yarn), twist at ~58% (teacher's red yarn: everyone did it), dusk glow reveal, small joke, tiny-snowman teaser",
+  "next": "Who Built the Tiny Snowman?"
  }
 ]
