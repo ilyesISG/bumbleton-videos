@@ -1,0 +1,1084 @@
+{
+ "id": "ep27_snowman",
+ "title": "Who Built the Tiny Snowman?",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "PLOP!|A TINY SNOWBALL",
+  "secs": 2.6,
+  "hl": [
+   "PLOP",
+   "TINY"
+  ]
+ },
+ "cast": {
+  "snowman": {
+   "name": "Snowman",
+   "shirt": [
+    0.97,
+    0.98,
+    1.0
+   ],
+   "pants": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "hair": [
+    0.9,
+    0.95,
+    1.0
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.96,
+    0.98,
+    1.0
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.3,
+    0.75,
+    0.95
+   ],
+   "scarf": [
+    0.3,
+    0.85,
+    0.95
+   ],
+   "scale": 0.55
+  },
+  "pebble": {
+   "name": "Pebble",
+   "shirt": [
+    0.35,
+    0.6,
+    0.9
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.85,
+    0.6,
+    0.25
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.85,
+    0.62,
+    0.45
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.5,
+    0.65
+   ],
+   "scarf": [
+    1.0,
+    1.0,
+    0.95
+   ],
+   "scale": 0.62
+  },
+  "juno": {
+   "name": "Juno",
+   "shirt": [
+    0.2,
+    0.68,
+    0.62
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.45
+   ],
+   "hair": [
+    0.15,
+    0.1,
+    0.08
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.9,
+    0.7,
+    0.5
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.98,
+    0.8,
+    0.25
+   ],
+   "scarf": [
+    0.9,
+    0.3,
+    0.4
+   ],
+   "scale": 0.95
+  }
+ },
+ "voices": {
+  "juno": {
+   "voice": "af_nova",
+   "speed": 1.0,
+   "pitch": 1.08
+  },
+  "pebble": {
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pitch": 1.3
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Plop! A tiny snowball landed beside the tiny snowman.",
+   "hl": [
+    "Plop",
+    "tiny"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "snowman",
+     "juno"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      6.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "juno",
+     "pos": [
+      3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      1.6,
+      6.4
+     ],
+     "r": 1.6,
+     "n": 18,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.15
+    },
+    {
+     "kind": "step",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Leo, look! Fresh footprints. Somebody tiny is still here!",
+   "hl": [
+    "footprints",
+    "tiny"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": -18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      1.6,
+      5.2
+     ],
+     "yaw": 195,
+     "anim": "point",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Then let's follow them, nice and quiet, like snow mice!",
+   "hl": [
+    "follow",
+    "quiet"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 22,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.6,
+      5.2
+     ],
+     "yaw": 165,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The footprints led up the Academy steps.",
+   "hl": [
+    "footprints",
+    "Academy"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "juno"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -2.4,
+      9
+     ],
+     "to": [
+      -1.6,
+      5
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "determined"
+    },
+    {
+     "c": "juno",
+     "pos": [
+      0.6,
+      9.2
+     ],
+     "to": [
+      1.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "smile"
+    }
+   ],
+   "walk": true,
+   "time": "day",
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      0.6,
+      7
+     ],
+     "r": 6,
+     "n": 20,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.4
+    },
+    {
+     "kind": "step",
+     "at": 0.9
+    },
+    {
+     "kind": "step",
+     "at": 1.4
+    },
+    {
+     "kind": "step",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Inside the hall, they stopped at the teacher's big desk.",
+   "hl": [
+    "hall",
+    "stopped"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "juno"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "juno",
+     "pos": [
+      0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Hello? Come out, whoever you are! We found you!",
+   "hl": [
+    "Come",
+    "out"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 20,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.6,
+      5.2
+     ],
+     "yaw": 170,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Shh, Leo. Maybe the builder is shy. Let's be gentle.",
+   "hl": [
+    "shy",
+    "gentle"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": -20,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      1.6,
+      5.2
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Leo knelt down softly. Under the desk, two big eyes peeked out!",
+   "hl": [
+    "knelt",
+    "softly",
+    "eyes"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "pebble",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    },
+    {
+     "c": "juno",
+     "pos": [
+      3.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      1.4,
+      5.4
+     ],
+     "r": 1.4,
+     "n": 16
+    }
+   ]
+  },
+  {
+   "who": "pebble",
+   "text": "I'm Pebble. I'm new. I built him to practice saying hello.",
+   "hl": [
+    "Pebble",
+    "practice"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pebble",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      0,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Saying hello is brave, not silly! Hi Pebble, I'm Leo!",
+   "hl": [
+    "brave",
+    "hello"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.6,
+      5.2
+     ],
+     "yaw": 170,
+     "anim": "wave",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -1.6,
+      3.3,
+      5.2
+     ],
+     "r": 1.6,
+     "n": 16
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the sun climbed high. The tiny snowman began to melt!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "melt"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "snowman",
+     "leo",
+     "pebble"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      7.4
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -3.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      3.2,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "tense",
+   "riser": 1.8,
+   "fx": [
+    {
+     "k": "drops",
+     "at": [
+      0,
+      1.8,
+      7.4
+     ],
+     "r": 1.1,
+     "n": 26
+    },
+    {
+     "k": "flash",
+     "at": 0.1,
+     "a": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.2
+    },
+    {
+     "kind": "gasp",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "pebble",
+   "text": "Oh no! He's my first friend! Please, help him!",
+   "hl": [
+    "first",
+    "friend",
+    "help"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pebble",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      1.6,
+      5
+     ],
+     "yaw": 190,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "fx": [
+    {
+     "k": "drops",
+     "at": [
+      0,
+      1.8,
+      7.4
+     ],
+     "r": 1.0,
+     "n": 18
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Quick, everyone! We need shade! Bring scarves!",
+   "hl": [
+    "shade",
+    "scarves"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 20,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.6,
+      5
+     ],
+     "yaw": 170,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Here is my big umbrella. Cool shade keeps snowmen safe.",
+   "hl": [
+    "umbrella",
+    "shade"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "teacher",
+    "side": -15,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      1.4,
+      5.2
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Scarves and one big umbrella made a cozy shade.",
+   "hl": [
+    "cozy",
+    "shade"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "juno",
+     "pebble",
+     "teacher"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      4.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "smile"
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      7.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 6,
+     "n": 30
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Pebble's tag glowed a brand new color. Cyan, the color of hello!",
+   "hl": [
+    "tag",
+    "glowed",
+    "Cyan"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "pebble",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      0,
+      5
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true,
+     "glow_at": 0.8
+    }
+   ],
+   "time": "dusk",
+   "mood": "magic",
+   "riser": 1.4,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2.4,
+     "n": 28,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.85,
+     "a": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "pebble",
+   "text": "Thank you for saying hello first. Now I have friends!",
+   "hl": [
+    "hello",
+    "friends"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pebble",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      0,
+      4.9
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      4.9
+     ],
+     "r": 1.6,
+     "n": 16,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then the tiny snowman's scarf began to glow, too. Cyan!",
+   "hl": [
+    "scarf",
+    "glow",
+    "Cyan"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "snowman",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true,
+     "glow_at": 0.9
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      -2.4,
+      6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      2.4,
+      6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "riser": 1.6,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.6,
+      5.6
+     ],
+     "r": 2,
+     "n": 30,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      0,
+      2.4,
+      5.6
+     ],
+     "b": [
+      0,
+      12,
+      9
+     ],
+     "from_u": 0.4,
+     "to_u": 0.95,
+     "size": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.9
+    },
+    {
+     "kind": "gasp",
+     "at": 2.2
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "Why did the snowman glow?",
+  "tail_line": "Next: The Snowman Who Said Hello",
+  "tail": 2.6
+ }
+}
