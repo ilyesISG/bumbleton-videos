@@ -151,5 +151,20 @@
   "hook_type": "surprising statement (Every lamppost wore a mitten) + ticking clock (before the school bell)",
   "hook": "statement hook, clue count (colors, knots, blue/red yarn), twist at ~58% (teacher's red yarn: everyone did it), dusk glow reveal, small joke, tiny-snowman teaser",
   "next": "Who Built the Tiny Snowman?"
+ },
+ {
+  "code": "ep27_snowman",
+  "title": "Tiny Footprints Led to a Tiny Snowman! Who Built Him? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep27_snowman/ep27_snowman.mp4",
+  "vidiq_post_id": "70a83ac9-d11a-4517-b740-8162784ce0ea",
+  "revision": "12f2a317-ed5cac94",
+  "planned_publish": "2026-12-26T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "lost-and-found journey (follow the footprints) + welcome the new kid; moral: saying hello first is brave, and gentle beats loud",
+  "setting": "town (dawn) > academy hall (day) > town (day, melting-sun ticking clock) > town (dusk/night, cyan glow)",
+  "hook_type": "sound-first (Plop! a tiny snowball)",
+  "hook": "plop cold open + gentle footprints trail + Pebble the shy new kid + BUT THEN melting sun at 56% + cyan tag reveal + glowing snowman cliffhanger",
+  "next": "The Snowman Who Said Hello"
  }
 ]
