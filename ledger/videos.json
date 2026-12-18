@@ -166,5 +166,20 @@
   "hook_type": "sound-first (Plop! a tiny snowball)",
   "hook": "plop cold open + gentle footprints trail + Pebble the shy new kid + BUT THEN melting sun at 56% + cyan tag reveal + glowing snowman cliffhanger",
   "next": "The Snowman Who Said Hello"
+ },
+ {
+  "code": "ep28_hello",
+  "title": "Can a Tiny Snowman Say Hello to a Whole Town? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep28_hello/ep28_hello.mp4",
+  "vidiq_post_id": "aa84323f-77cc-4b92-9797-286bd60b14ce",
+  "revision": "44a89d80-b0779bf3",
+  "planned_publish": "2026-12-26T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "funny mishap + stage-fright courage (sequel payoff to the tiny snowman); moral: saying hello first is brave, one brave hello starts friendships",
+  "setting": "town (day) > bakery (day) > town (dusk lantern parade) > town (night)",
+  "hook_type": "action-first (snowman says hello to lamppost, bench, pigeon) + mid-action open",
+  "hook": "funny hello-to-everything cold open, Pebble leads, freeze twist at ~58%, Pebble says hello first, warm resolution with small joke (hello to Mayor's hat)",
+  "next": "(open) a new Name Tag Town story"
  }
 ]
