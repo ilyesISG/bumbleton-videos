@@ -1,0 +1,1110 @@
+{
+ "id": "ep28_hello",
+ "title": "The Snowman Who Said Hello",
+ "style": "cine",
+ "bpm": 80,
+ "hook": {
+  "text": "HELLO, LAMPPOST!|HELLO, MAILBOX!",
+  "secs": 2.6,
+  "hl": [
+   "HELLO",
+   "LAMPPOST"
+  ]
+ },
+ "cast": {
+  "snowman": {
+   "name": "Snowman",
+   "shirt": [
+    0.97,
+    0.98,
+    1.0
+   ],
+   "pants": [
+    0.95,
+    0.97,
+    1.0
+   ],
+   "hair": [
+    0.9,
+    0.95,
+    1.0
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.96,
+    0.98,
+    1.0
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.3,
+    0.75,
+    0.95
+   ],
+   "scarf": [
+    0.3,
+    0.85,
+    0.95
+   ],
+   "scale": 0.55
+  },
+  "pebble": {
+   "name": "Pebble",
+   "shirt": [
+    0.35,
+    0.6,
+    0.9
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.85,
+    0.6,
+    0.25
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.85,
+    0.62,
+    0.45
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.5,
+    0.65
+   ],
+   "scarf": [
+    1.0,
+    1.0,
+    0.95
+   ],
+   "scale": 0.62
+  }
+ },
+ "voices": {
+  "pebble": {
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pitch": 1.3
+  },
+  "snowman": {
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pitch": 1.45
+  }
+ },
+ "end": {
+  "big": "HELLO, EVERYONE!",
+  "small": "One brave hello can start a parade.",
+  "tail_line": "A new Name Tag Town story tomorrow!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "snowman",
+   "text": "Hello, lamppost! Hello, bench! Hello, little pigeon!",
+   "hl": [
+    "Hello",
+    "lamppost",
+    "pigeon"
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "snowman",
+     "pebble",
+     "sam"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -3.3,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      6.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      1.6,
+      6.6
+     ],
+     "r": 2,
+     "n": 16,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    },
+    {
+     "kind": "step",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The tiny snowman knew only one word. But he said it to everything!",
+   "hl": [
+    "one",
+    "word",
+    "everything"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "snowman",
+     "sam"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "snowman",
+     "pos": [
+      -0.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      2.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Pebble, he just said hello to a mailbox. Twice!",
+   "hl": [
+    "hello",
+    "mailbox",
+    "Twice"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "pebble",
+   "text": "He is brave about small hellos. Big hellos still scare me.",
+   "hl": [
+    "small",
+    "Big",
+    "scare"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pebble",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "narrator",
+   "text": "Then the baker came running from the bakery with big news.",
+   "hl": [
+    "baker",
+    "news"
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "bright",
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "baker",
+     "pebble",
+     "sam"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      0,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.4
+    },
+    {
+     "kind": "ding",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "The Mayor wants your snowman to open the Winter Hello Parade today!",
+   "hl": [
+    "Mayor",
+    "open",
+    "Parade"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "pebble",
+   "text": "In front of everyone? Oh my. My tummy is doing flips.",
+   "hl": [
+    "everyone",
+    "flips"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pebble",
+    "side": 8,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      1.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That evening, lanterns glowed and the whole town gathered in the street.",
+   "hl": [
+    "lanterns",
+    "whole",
+    "town"
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "magic",
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "mayor",
+     "pebble",
+     "sam",
+     "baker"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -5.0,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      1.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      7.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.6,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      6
+     ],
+     "r": 7,
+     "n": 40,
+     "col": [
+      1,
+      0.85,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Welcome, everyone! Our newest friend will now say hello to the town!",
+   "hl": [
+    "Welcome",
+    "newest",
+    "hello"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      2.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the snowman froze. The crowd was so big. Not one word came out.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "froze",
+    "word"
+   ],
+   "mood": "tense",
+   "riser": 1.8,
+   "cam": {
+    "shot": "low",
+    "on": "snowman",
+    "side": 0,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry",
+     "glow": false,
+     "tag": "cyan"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      -2.8,
+      6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.1,
+     "a": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.2
+    },
+    {
+     "kind": "gasp",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "snowman",
+   "text": "H-h-hello? ...",
+   "hl": [
+    "hello"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "snowman",
+    "side": 6,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "glow": false
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Oh no. His glow is getting sleepy!",
+   "hl": [
+    "glow",
+    "sleepy"
+   ],
+   "mood": "calm",
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "sam",
+     "snowman",
+     "pebble"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      3.0,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "pebble",
+   "text": "Someone has to say hello first. Hello, Name Tag Town! I am Pebble!",
+   "hl": [
+    "first",
+    "Hello",
+    "Pebble"
+   ],
+   "mood": "magic",
+   "cam": {
+    "shot": "low",
+    "on": "pebble",
+    "side": 0,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined",
+     "tag": "cyan",
+     "glow": true,
+     "glow_at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.2,
+      5.2
+     ],
+     "r": 2.4,
+     "n": 26,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    }
+   ],
+   "riser": 1.6
+  },
+  {
+   "who": "narrator",
+   "text": "Her voice was small, but the whole street grew quiet and kind.",
+   "hl": [
+    "small",
+    "quiet",
+    "kind"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "sam",
+     "pebble",
+     "snowman",
+     "baker",
+     "mayor"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -5.0,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -2.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      0.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      5.6,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 6,
+     "n": 30,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "snowman",
+   "text": "HELLO, NAME TAG TOWN!",
+   "hl": [
+    "HELLO",
+    "NAME",
+    "TAG",
+    "TOWN"
+   ],
+   "mood": "bright",
+   "cam": {
+    "shot": "close",
+    "on": "snowman",
+    "side": 0,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "snowman",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true,
+     "glow_at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.3,
+     "a": 0.5
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.4,
+      5.2
+     ],
+     "r": 3.5,
+     "n": 40,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Hello right back! Let the Winter Hello Parade begin!",
+   "hl": [
+    "Hello",
+    "Parade",
+    "begin"
+   ],
+   "time": "night",
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "sam",
+     "pebble",
+     "snowman",
+     "mayor",
+     "baker"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -5.0,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -2.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      0.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      5.6,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 7,
+     "n": 40,
+     "col": [
+      1,
+      0.85,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "One brave hello can start a whole parade of new friends.",
+   "hl": [
+    "brave",
+    "hello",
+    "friends"
+   ],
+   "mood": "calm",
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "pebble",
+     "snowman"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      -1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "snowman",
+     "pos": [
+      1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "r": 5,
+     "n": 24,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "snowman",
+   "text": "Hello, Mayor's hat!",
+   "hl": [
+    "Hello",
+    "hat"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": [
+     "snowman",
+     "mayor"
+    ],
+    "side": 0,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "snowman",
+     "pos": [
+      -1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  }
+ ]
+}
