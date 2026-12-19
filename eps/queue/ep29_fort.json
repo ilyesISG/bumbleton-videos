@@ -1,0 +1,1109 @@
+{
+ "id": "ep29_fort",
+ "title": "One Fort, Two Doors",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "SNOW DAY!|3, 2, 1... BUILD!",
+  "secs": 2.6,
+  "hl": [
+   "SNOW",
+   "BUILD"
+  ]
+ },
+ "cast": {
+  "fitz": {
+   "name": "Fitz",
+   "shirt": [
+    0.95,
+    0.5,
+    0.2
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.45,
+    0.28,
+    0.12
+   ],
+   "hairstyle": "spiky",
+   "skin": [
+    0.9,
+    0.7,
+    0.52
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.2,
+    0.6,
+    0.85
+   ],
+   "scarf": [
+    0.95,
+    0.8,
+    0.2
+   ]
+  }
+ },
+ "voices": {
+  "fitz": {
+   "voice": "am_eric",
+   "speed": 1.0,
+   "pitch": 1.12
+  }
+ },
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "Who is knocking on the secret door?",
+  "tail_line": "Next: Who Knocked Inside the Snow Fort?",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "fitz",
+   "text": "Three, two, one... snow day! Let's build a fort!",
+   "hl": [
+    "snow",
+    "fort"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "fitz",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      0,
+      5.5
+     ],
+     "yaw": 170,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true
+    }
+   ],
+   "set": "bedroom",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    },
+    {
+     "kind": "whoosh",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.5
+     ],
+     "r": 3,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Fitz and Ana raced to the park. The cocoa bell rings at sunset!",
+   "hl": [
+    "cocoa",
+    "bell",
+    "sunset"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -2.8,
+      9
+     ],
+     "to": [
+      -1.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      2.2,
+      9.2
+     ],
+     "to": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "smile",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.4
+    },
+    {
+     "kind": "step",
+     "at": 0.9
+    },
+    {
+     "kind": "step",
+     "at": 1.4
+    },
+    {
+     "kind": "ding",
+     "at": 3.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.5,
+      7
+     ],
+     "r": 6,
+     "n": 22,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Our fort needs a tiny secret door, right here on the side!",
+   "hl": [
+    "tiny",
+    "secret",
+    "door"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "fitz",
+   "text": "No way! A big front door, so everyone can come in!",
+   "hl": [
+    "big",
+    "front",
+    "everyone"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "fitz",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Then I will build my half. You can build yours!",
+   "hl": [
+    "my",
+    "half",
+    "yours"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -18,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So they stacked a tall snow wall right down the middle.",
+   "hl": [
+    "tall",
+    "wall",
+    "middle"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "determined"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "determined"
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.5
+    },
+    {
+     "kind": "step",
+     "at": 1.1
+    },
+    {
+     "kind": "hit",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      1.5,
+      5.8
+     ],
+     "r": 2.5,
+     "n": 24,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Two halves. Two doors. Not one word.",
+   "hl": [
+    "Two",
+    "not",
+    "word"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "riser": 2.2
+  },
+  {
+   "who": "wren",
+   "text": "Nice walls! But who will you share them with?",
+   "hl": [
+    "share"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 185,
+     "anim": "wave",
+     "emo": "smile"
+    },
+    {
+     "c": "fitz",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, a big gust came. The wall began to wobble!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "wobble"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fitz",
+     "ana",
+     "wren"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.4,
+     "amp": 0.5
+    }
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      7
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "time": "storm",
+   "mood": "tense",
+   "riser": 2.0,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "r": 7,
+     "n": 40,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 1.4,
+     "a": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 1.4
+    },
+    {
+     "kind": "gasp",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Fitz, look out! The wall is leaning your way!",
+   "hl": [
+    "Fitz",
+    "look",
+    "out"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Ana held it up. Fitz pushed from the other side. Poof!",
+   "hl": [
+    "held",
+    "pushed",
+    "Poof"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined"
+    },
+    {
+     "c": "fitz",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined"
+    }
+   ],
+   "time": "dusk",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.6
+    },
+    {
+     "kind": "whoosh",
+     "at": 2.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2,
+      5.6
+     ],
+     "r": 3,
+     "n": 40,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "fitz",
+   "text": "You saved my big door. I'm sorry I shouted.",
+   "hl": [
+    "saved",
+    "sorry"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "fitz",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "sad"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "ana",
+   "text": "I'm sorry too. Your big door is great! Can we keep my tiny one?",
+   "hl": [
+    "sorry",
+    "great",
+    "tiny"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 185,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "fitz",
+   "text": "Two doors! One for everyone, and one for secrets!",
+   "hl": [
+    "Two",
+    "doors",
+    "everyone",
+    "secrets"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "fitz",
+     "ana",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -2.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      2.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.6
+     ],
+     "r": 5,
+     "n": 30,
+     "col": [
+      1,
+      0.9,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Ding, ding! Cocoa time! What a fine fort, with two doors!",
+   "hl": [
+    "Cocoa",
+    "fort",
+    "two"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "baker",
+     "fitz",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.2,
+      6.4
+     ],
+     "yaw": 170,
+     "anim": "wave",
+     "emo": "happy"
+    },
+    {
+     "c": "fitz",
+     "pos": [
+      -0.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      2.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      5,
+      6.2
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 0.7
+    },
+    {
+     "kind": "chime",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "r": 6,
+     "n": 26,
+     "col": [
+      1,
+      0.85,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That night, the fort glowed gold and orange, like two friends.",
+   "hl": [
+    "glowed",
+    "gold",
+    "orange"
+   ],
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "magic",
+   "clear": true,
+   "riser": 1.8,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      6
+     ],
+     "r": 3,
+     "n": 40,
+     "col": [
+      1,
+      0.8,
+      0.4
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      -1.8,
+      2.6,
+      5.8
+     ],
+     "b": [
+      0,
+      12,
+      9
+     ],
+     "from_u": 0.4,
+     "to_u": 0.9,
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "fitz",
+   "text": "Ana... did you hear that?",
+   "hl": [
+    "hear"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "fitz",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "who": "narrator",
+   "text": "Knock. Knock. Knock. From inside the snow wall!",
+   "hl": [
+    "Knock",
+    "inside"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 0.5,
+     "amp": 0.3
+    }
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "click",
+     "at": 0.4
+    },
+    {
+     "kind": "click",
+     "at": 0.9
+    },
+    {
+     "kind": "click",
+     "at": 1.4
+    },
+    {
+     "kind": "gasp",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Fitz, look! My tiny secret door is glowing!",
+   "hl": [
+    "tiny",
+    "secret",
+    "glowing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "shock",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      5.3
+     ],
+     "r": 2,
+     "n": 30,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 1.6,
+     "a": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    },
+    {
+     "kind": "riser",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}
