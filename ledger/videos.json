@@ -196,5 +196,20 @@
   "hook_type": "countdown (3, 2, 1... build!) + ticking clock (cocoa bell at sunset)",
   "hook": "countdown cold open in the bedroom, Fitz (new lead) and Ana argue over the door, wall twist at ~58%, mutual sorry, cocoa bell, knock-from-inside cliffhanger",
   "next": "Who Knocked Inside the Snow Fort? (Part 2 payoff, MUST be the next episode)"
+ },
+ {
+  "code": "ep30_knock",
+  "title": "Who Knocked Inside the Snow Fort? Fitz Was Wrong! #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep30_knock/ep30_knock.mp4",
+  "vidiq_post_id": "01b75ee9-ff6f-4f0a-9325-000360acd300",
+  "revision": "0b120562-dbf914f4",
+  "planned_publish": "2026-12-27T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "gentle mystery payoff (Part 2 of the snow fort) + helper-saves-the-day patience; moral: listen before you decide, and solve problems gently together instead of rushing",
+  "setting": "night street (night, storm) > town (day, dusk)",
+  "hook_type": "character mistake (Fitz says it's just the wind) + opens mid-problem right after the knock",
+  "hook": "Ana leads (new lead vs Fitz), Pebble returns as the secret knocker, clues = blue glow + cyan thread, Wren's pigeon-in-boots guess, freeze twist at ~58%, both tags open the tiny door, warm resolution + small joke",
+  "next": "(open) a new Name Tag Town story"
  }
 ]
