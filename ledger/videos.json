@@ -181,5 +181,20 @@
   "hook_type": "action-first (snowman says hello to lamppost, bench, pigeon) + mid-action open",
   "hook": "funny hello-to-everything cold open, Pebble leads, freeze twist at ~58%, Pebble says hello first, warm resolution with small joke (hello to Mayor's hat)",
   "next": "(open) a new Name Tag Town story"
+ },
+ {
+  "code": "ep29_fort",
+  "title": "Two Friends, One Snow Fort, and a Knock From Inside! #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep29_fort/ep29_fort.mp4",
+  "vidiq_post_id": "20a193f4-85ba-43b9-af9b-ac80428780bd",
+  "revision": "0f5533cc-91805bc2",
+  "planned_publish": "2026-12-27T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "friendship repair + compromise (two door ideas, a wobbling wall, both say sorry, keep both doors); cozy magical-discovery cliffhanger; moral: compromise beats being right",
+  "setting": "bedroom (day) > town (day/dusk, gust of wind) > night street (glowing fort)",
+  "hook_type": "countdown (3, 2, 1... build!) + ticking clock (cocoa bell at sunset)",
+  "hook": "countdown cold open in the bedroom, Fitz (new lead) and Ana argue over the door, wall twist at ~58%, mutual sorry, cocoa bell, knock-from-inside cliffhanger",
+  "next": "Who Knocked Inside the Snow Fort? (Part 2 payoff, MUST be the next episode)"
  }
 ]
