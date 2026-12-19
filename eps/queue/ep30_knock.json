@@ -1,0 +1,1154 @@
+{
+ "id": "ep30_knock",
+ "title": "Who Knocked Inside the Snow Fort?",
+ "style": "cine",
+ "bpm": 80,
+ "hook": {
+  "text": "\"JUST THE WIND!\"|FITZ WAS WRONG",
+  "secs": 2.6,
+  "hl": [
+   "WRONG"
+  ]
+ },
+ "cast": {
+  "fitz": {
+   "name": "Fitz",
+   "shirt": [
+    0.95,
+    0.5,
+    0.2
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.45,
+    0.28,
+    0.12
+   ],
+   "hairstyle": "spiky",
+   "skin": [
+    0.9,
+    0.7,
+    0.52
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.2,
+    0.6,
+    0.85
+   ],
+   "scarf": [
+    0.95,
+    0.8,
+    0.2
+   ]
+  },
+  "pebble": {
+   "name": "Pebble",
+   "shirt": [
+    0.35,
+    0.6,
+    0.9
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.85,
+    0.6,
+    0.25
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.85,
+    0.62,
+    0.45
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.5,
+    0.65
+   ],
+   "scarf": [
+    1.0,
+    1.0,
+    0.95
+   ],
+   "scale": 0.62
+  }
+ },
+ "voices": {
+  "fitz": {
+   "voice": "am_eric",
+   "speed": 1.0,
+   "pitch": 1.12
+  },
+  "pebble": {
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pitch": 1.3
+  }
+ },
+ "end": {
+  "big": "TWO DOORS, ONE HELLO",
+  "small": "Listen first. Then open the door.",
+  "tail_line": "More Name Tag Town stories soon!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "fitz",
+   "text": "It's just the wind! Snow walls can't knock!",
+   "hl": [
+    "wind",
+    "can't",
+    "knock"
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "tense",
+   "clear": true,
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "wind",
+     "at": 0.1
+    },
+    {
+     "kind": "click",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Wind doesn't knock three times, Fitz. Let's knock back.",
+   "hl": [
+    "three",
+    "knock",
+    "back"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "narrator",
+   "text": "Ana knocked three times. From inside... knock, knock!",
+   "hl": [
+    "three",
+    "knock",
+    "inside"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 2.6,
+     "amp": 0.25
+    }
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "click",
+     "at": 0.8
+    },
+    {
+     "kind": "click",
+     "at": 1.3
+    },
+    {
+     "kind": "click",
+     "at": 1.8
+    },
+    {
+     "kind": "click",
+     "at": 3.2
+    },
+    {
+     "kind": "click",
+     "at": 3.6
+    },
+    {
+     "kind": "gasp",
+     "at": 3.9
+    }
+   ]
+  },
+  {
+   "who": "fitz",
+   "text": "It answered! Maybe it's a giant snow giraffe!",
+   "hl": [
+    "answered",
+    "giraffe"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "fitz",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "shock"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "ana",
+   "text": "Giraffes don't glow. Look, a soft blue light in the crack!",
+   "hl": [
+    "glow",
+    "blue",
+    "light"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -14,
+    "move": "orbit"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 188,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -2.5,
+      2.0,
+      5.6
+     ],
+     "r": 1.6,
+     "n": 26,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Clue one: a blue glow. Clue two: a tiny cyan thread.",
+   "hl": [
+    "Clue",
+    "blue",
+    "thread"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -1.6,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.6,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.2,
+      5.6
+     ],
+     "r": 2.5,
+     "n": 24,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.6
+    },
+    {
+     "kind": "ding",
+     "at": 3.6
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "I know who it is! A pigeon wearing tiny boots!",
+   "hl": [
+    "know",
+    "pigeon",
+    "boots"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "wren",
+     "fitz",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      4.4,
+      6.0
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "fitz",
+     "pos": [
+      -2.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      0.4,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, snow froze the tiny door shut! The knocking got fast!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "froze",
+    "fast"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "fitz",
+     "ana",
+     "wren"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.2,
+     "amp": 0.5
+    }
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      3.4,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "fitz",
+     "pos": [
+      -3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "time": "storm",
+   "mood": "tense",
+   "riser": 2.0,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "r": 7,
+     "n": 36,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 1.2,
+     "a": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 1.2
+    },
+    {
+     "kind": "click",
+     "at": 2.6
+    },
+    {
+     "kind": "click",
+     "at": 2.9
+    },
+    {
+     "kind": "click",
+     "at": 3.2
+    },
+    {
+     "kind": "click",
+     "at": 3.5
+    }
+   ]
+  },
+  {
+   "who": "fitz",
+   "text": "Quick, let's dig through the wall!",
+   "hl": [
+    "Quick",
+    "dig",
+    "wall"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "fitz",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 175,
+     "anim": "run",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "No, the wall would wobble! Hold the door with me.",
+   "hl": [
+    "wobble",
+    "Hold",
+    "door"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "narrator",
+   "text": "Orange tag. Gold tag. Together, they glowed.",
+   "hl": [
+    "Orange",
+    "Gold",
+    "Together"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "orbit"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -1.1,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.1,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "riser": 2.2,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.6,
+      5.6
+     ],
+     "r": 3,
+     "n": 50,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    },
+    {
+     "k": "beam",
+     "at": [
+      0,
+      2.6,
+      5.6
+     ],
+     "r": 4,
+     "a": 0.55,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Click! The tiny door swung open, and there stood...",
+   "hl": [
+    "Click",
+    "open",
+    "stood"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "fitz",
+     "ana"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.6,
+     "a": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "click",
+     "at": 0.5
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.9
+    },
+    {
+     "kind": "gasp",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "who": "pebble",
+   "text": "Surprise! I made tiny snow cups for your cocoa party!",
+   "hl": [
+    "Surprise",
+    "tiny",
+    "cocoa"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pebble",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      1.4,
+      5.3
+     ],
+     "r": 2.2,
+     "n": 34,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "ding",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Pebble! Why did you knock instead of shouting?",
+   "hl": [
+    "Pebble",
+    "knock",
+    "shouting"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "ana",
+     "pebble",
+     "fitz"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -3,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      3,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "pebble",
+   "text": "Big hellos still scare me. A small knock was brave enough.",
+   "hl": [
+    "Big",
+    "small",
+    "knock",
+    "brave"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pebble",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pebble",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 182,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "fitz",
+   "text": "I said it was only wind. Next time, I'll listen first.",
+   "hl": [
+    "wind",
+    "listen",
+    "first"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "fitz",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 178,
+     "anim": "idle",
+     "emo": "sad"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "By morning, the whole town came for cocoa.",
+   "hl": [
+    "morning",
+    "town",
+    "cocoa"
+   ],
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "fitz",
+     "ana",
+     "pebble",
+     "wren"
+    ],
+    "move": "rise"
+   },
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -4.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      1.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.3,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "r": 6,
+     "n": 30,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "I still say it was a pigeon in boots!",
+   "hl": [
+    "still",
+    "pigeon",
+    "boots"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "pebble",
+   "text": "Okay! Next time, I'll bring one.",
+   "hl": [
+    "Next",
+    "bring",
+    "one"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "pebble",
+     "wren",
+     "fitz",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "fitz",
+     "pos": [
+      -4.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "pebble",
+     "pos": [
+      1.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.3,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "time": "dusk",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "r": 6,
+     "n": 34,
+     "col": [
+      1,
+      0.85,
+      0.5
+     ]
+    }
+   ]
+  }
+ ]
+}
