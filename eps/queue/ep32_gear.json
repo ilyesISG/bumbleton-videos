@@ -1,0 +1,1171 @@
+{
+ "id": "ep32_gear",
+ "title": "Cleo and the Last Gear",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "WHY DID THE|TOWN CLOCK STOP?",
+  "secs": 2.8,
+  "hl": [
+   "WHY",
+   "STOP"
+  ]
+ },
+ "cast": {
+  "cleo": {
+   "name": "Cleo",
+   "shirt": [
+    0.95,
+    0.6,
+    0.15
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.45
+   ],
+   "hair": [
+    0.35,
+    0.2,
+    0.1
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.72,
+    0.52,
+    0.38
+   ],
+   "hat": "cap",
+   "hatcol": [
+    0.2,
+    0.5,
+    0.6
+   ],
+   "scarf": [
+    0.95,
+    0.85,
+    0.3
+   ],
+   "scale": 0.93
+  }
+ },
+ "voices": {
+  "cleo": {
+   "voice": "af_nova",
+   "speed": 1.02,
+   "pitch": 1.24
+  }
+ },
+ "end": {
+  "big": "TELL THE TRUTH",
+  "small": "Honest friends help fix anything",
+  "tail_line": "Happy Lantern Night, Name Tag Town!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Last night, the great town clock went clunk. Then it stopped.",
+   "hl": [
+    "clunk",
+    "stopped"
+   ],
+   "cam": {
+    "shot": "establish",
+    "shake": {
+     "at": 2.4,
+     "amp": 0.5
+    }
+   },
+   "actors": [],
+   "set": "town",
+   "time": "night",
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 2.4
+    },
+    {
+     "kind": "tick",
+     "at": 0.5
+    },
+    {
+     "kind": "tick",
+     "at": 1.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      14,
+      22
+     ],
+     "r": 6,
+     "n": 20
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Lantern Night starts at dark! No chime, no lanterns!",
+   "hl": [
+    "Lantern",
+    "chime",
+    "lanterns"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "zed",
+     "mayor",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Cleo, the youngest clock keeper, found a tiny gear missing!",
+   "hl": [
+    "Cleo",
+    "gear",
+    "missing"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "cleo",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "set": "bank",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "cleo",
+   "text": "The last gear! Where did it go?",
+   "hl": [
+    "last",
+    "gear"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "cleo",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "cleo",
+     "anim": "sad",
+     "emo": "worry",
+     "yaw": 185
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Cleo, did you see it last night?",
+   "hl": [
+    "Cleo",
+    "last night"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -16,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.8,
+      5.4
+     ],
+     "toward": "cleo",
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "cleo",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "toward": "zed",
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "cleo",
+   "text": "No! I never touched it. It just vanished!",
+   "hl": [
+    "never",
+    "vanished"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "cleo",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "cleo",
+     "pos": [
+      0.4,
+      5.4
+     ],
+     "yaw": 185,
+     "anim": "hide",
+     "emo": "worry",
+     "tag": "cyan",
+     "tag_to": "grey",
+     "tag_at": 1.3,
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Cleo's tag flickered. A little fib can feel very heavy.",
+   "hl": [
+    "flickered",
+    "fib",
+    "heavy"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "cleo",
+    "side": -8,
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "cleo",
+     "pos": [
+      0.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "grey",
+     "glow": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "who": "wren",
+   "text": "Let's search the whole town together! Every clue helps!",
+   "hl": [
+    "search",
+    "together",
+    "clue"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "zed",
+     "cleo",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    },
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "grey",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They searched benches, lampposts, and snowdrifts. Nothing! The sun sank lower.",
+   "hl": [
+    "benches",
+    "Nothing",
+    "sank"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "cleo",
+     "wren"
+    ],
+    "move": "orbit"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -3,
+      9
+     ],
+     "to": [
+      -3.4,
+      6
+     ],
+     "anim": "walk",
+     "emo": "worry"
+    },
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      9.5
+     ],
+     "to": [
+      0,
+      6.4
+     ],
+     "anim": "walk",
+     "emo": "worry",
+     "tag": "grey",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3,
+      9
+     ],
+     "to": [
+      3.4,
+      6
+     ],
+     "anim": "walk",
+     "emo": "worry"
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "tense",
+   "walk": true,
+   "fx": [
+    {
+     "k": "darken"
+    }
+   ]
+  },
+  {
+   "who": "cleo",
+   "text": "I can't hide it anymore. I took the gear to polish it, and dropped it!",
+   "hl": [
+    "hide",
+    "took",
+    "dropped"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "cleo",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 185,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "grey",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.2
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "who": "zed",
+   "text": "Thank you for telling the truth. Now we know where to look!",
+   "hl": [
+    "truth",
+    "look"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "zed",
+     "cleo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "toward": "cleo",
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "cleo",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "toward": "zed",
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "cyan",
+     "glow": true
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.4,
+      3.4,
+      5.6
+     ],
+     "r": 2,
+     "n": 16,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Follow your footprints, Cleo! They'll lead us right back!",
+   "hl": [
+    "footprints",
+    "lead"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "wren",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.6,
+      5.4
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "narrator",
+   "text": "Step by step, they followed tiny boot prints through the snow.",
+   "hl": [
+    "Step",
+    "footprints",
+    "prints"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "cleo",
+     "wren"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -3,
+      11
+     ],
+     "to": [
+      -3,
+      6
+     ],
+     "anim": "walk",
+     "emo": "determined",
+     "yaw": 180
+    },
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      12
+     ],
+     "to": [
+      0,
+      6.4
+     ],
+     "anim": "walk",
+     "emo": "determined",
+     "yaw": 180,
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3,
+      11
+     ],
+     "to": [
+      3,
+      6
+     ],
+     "anim": "walk",
+     "emo": "determined",
+     "yaw": 180
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.4
+    },
+    {
+     "kind": "step",
+     "at": 1.2
+    },
+    {
+     "kind": "step",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Wait! Something is sparkling under the lamppost!",
+   "hl": [
+    "Wait",
+    "sparkling"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "zed",
+     "cleo",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -3,
+      6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock"
+    },
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3,
+      6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      0.5,
+      9
+     ],
+     "r": 1.2,
+     "n": 14,
+     "col": [
+      1,
+      0.9,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "It was the last gear, shining like a tiny golden sun!",
+   "hl": [
+    "last",
+    "gear",
+    "golden"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "cleo",
+    "side": 8,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true,
+     "glow_at": 0.6
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.6,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.4
+     ],
+     "r": 2.4,
+     "n": 28,
+     "col": [
+      1,
+      0.85,
+      0.3
+     ]
+    },
+    {
+     "k": "flash",
+     "a": 0.5,
+     "at": 2.0
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Cleo slid the gear into place. Tick... tick... TICK!",
+   "hl": [
+    "gear",
+    "Tick"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "zed",
+     "cleo",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "bank",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 1.5
+    },
+    {
+     "kind": "tick",
+     "at": 2.1
+    },
+    {
+     "kind": "ding",
+     "at": 2.7
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 4,
+     "n": 26,
+     "col": [
+      1,
+      0.9,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The clock rang twelve times, and lanterns floated up!",
+   "hl": [
+    "rang",
+    "lanterns",
+    "floated"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "cleo",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -3,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "town",
+   "time": "night",
+   "mood": "magic",
+   "riser": 1.4,
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -4,
+      3,
+      7
+     ],
+     "b": [
+      -6,
+      16,
+      12
+     ],
+     "from_u": 0.1,
+     "to_u": 0.95,
+     "size": 0.9,
+     "col": [
+      1,
+      0.8,
+      0.4
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3,
+      7
+     ],
+     "b": [
+      0,
+      18,
+      12
+     ],
+     "from_u": 0.2,
+     "to_u": 0.95,
+     "size": 1.0,
+     "col": [
+      1,
+      0.9,
+      0.5
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      4,
+      3,
+      7
+     ],
+     "b": [
+      6,
+      15,
+      12
+     ],
+     "from_u": 0.15,
+     "to_u": 0.95,
+     "size": 0.9,
+     "col": [
+      1,
+      0.7,
+      0.4
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      8
+     ],
+     "r": 6,
+     "n": 30
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.1
+    },
+    {
+     "kind": "chime",
+     "at": 1.9
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Twelve chimes already? But I wanted to ring a bell too!",
+   "hl": [
+    "Twelve",
+    "bell"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.4,
+      5.4
+     ],
+     "yaw": 185,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      2.0,
+      5.8
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "cleo",
+   "text": "Telling the truth felt scary. But my friends helped me fix it!",
+   "hl": [
+    "truth",
+    "friends",
+    "fix"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "cleo",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "cleo",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "zed",
+     "pos": [
+      -3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3.2,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.3
+     ],
+     "r": 2.4,
+     "n": 26,
+     "col": [
+      0.4,
+      0.95,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.5
+    }
+   ]
+  }
+ ]
+}
