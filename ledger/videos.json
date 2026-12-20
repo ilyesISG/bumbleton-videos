@@ -226,5 +226,20 @@
   "hook_type": "surprising statement (Finn stopped one step from winning) + opens on the climax, then rewinds",
   "hook": "statement cold open at the finish line, flashback to the hall, new lead Finn and new kid Mabel, twist at ~45-55% (tiny cry at dusk), Finn turns back, gold tag reveal, small joke (Leo won the cup but nobody cheers him), clunk teaser",
   "next": "Cleo and the Last Gear"
+ },
+ {
+  "code": "ep32_gear",
+  "title": "The Town Clock Stopped! Can Cleo Find the Last Gear? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep32_gear/ep32_gear.mp4",
+  "vidiq_post_id": "25079e82-9d9b-4ed8-be4d-c432f9ce756e",
+  "revision": "4246b8f7-e0cae5ec",
+  "planned_publish": "2026-12-28T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "team puzzle / lost-and-found gear hunt following footprints (payoff of ep31 teaser) + honesty; moral: tell the truth, and honest friends help fix anything",
+  "setting": "town (night, stopped clock) > town (day, mayor) > bank set as clock workshop > town (dusk, footprint search) > bank workshop > town (night, lanterns rise)",
+  "hook_type": "question (Why did the town clock stop?) + clunk/tick sound in the first shot",
+  "hook": "question hook, new lead Cleo (new character), Zed and Wren as helpers, Cleo's small fib makes her tag flicker grey, confession twist at ~55%, footprints lead to the gold gear, lanterns rise, small joke (Zed wants to ring a bell too), warm resolution",
+  "next": "(open) a new Name Tag Town story"
  }
 ]
