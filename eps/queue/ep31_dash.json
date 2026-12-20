@@ -1,0 +1,1030 @@
+{
+ "id": "ep31_dash",
+ "title": "The Sunset Snow Dash",
+ "style": "cine",
+ "bpm": 82,
+ "hook": {
+  "text": "FINN STOPPED|ONE STEP FROM WINNING",
+  "secs": 2.8,
+  "hl": [
+   "STOPPED",
+   "WINNING"
+  ]
+ },
+ "cast": {
+  "finn": {
+   "name": "Finn",
+   "shirt": [
+    0.9,
+    0.3,
+    0.25
+   ],
+   "pants": [
+    0.2,
+    0.22,
+    0.4
+   ],
+   "hair": [
+    0.1,
+    0.08,
+    0.08
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.8,
+    0.6,
+    0.45
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "scarf": [
+    0.2,
+    0.5,
+    0.9
+   ]
+  },
+  "mabel": {
+   "name": "Mabel",
+   "shirt": [
+    0.3,
+    0.75,
+    0.6
+   ],
+   "pants": [
+    0.3,
+    0.25,
+    0.4
+   ],
+   "hair": [
+    0.55,
+    0.28,
+    0.15
+   ],
+   "hairstyle": "long",
+   "skin": [
+    0.9,
+    0.7,
+    0.52
+   ],
+   "scarf": [
+    0.7,
+    0.4,
+    0.9
+   ],
+   "scale": 0.94
+  }
+ },
+ "voices": {
+  "finn": {
+   "voice": "am_liam",
+   "speed": 1.0,
+   "pitch": 1.16
+  },
+  "mabel": {
+   "voice": "af_nova",
+   "speed": 0.97,
+   "pitch": 1.1
+  }
+ },
+ "end": {
+  "big": "HELP A FRIEND FIRST",
+  "small": "A gold heart beats a Golden Cup",
+  "tail_line": "Next: Cleo and the Last Gear",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Finn was one step from the finish line. And then, he stopped.",
+   "hl": [
+    "one",
+    "step",
+    "stopped"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "finn",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      0,
+      9.8
+     ],
+     "to": [
+      0,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "determined",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "tense",
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 2.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      8
+     ],
+     "r": 6,
+     "n": 26
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Finn?! Why did you stop?",
+   "hl": [
+    "Finn",
+    "stop"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "finn",
+     "leo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      1.3,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.7,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Earlier, the runners gathered in Academy Hall for the Sunset Dash.",
+   "hl": [
+    "Earlier",
+    "Sunset",
+    "Dash"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "finn",
+     "leo",
+     "mabel",
+     "mayor"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "mabel",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "First across the line before sunset wins the Golden Cup!",
+   "hl": [
+    "First",
+    "sunset",
+    "Golden",
+    "Cup"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      1.0,
+      5.3
+     ],
+     "yaw": 190,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "finn",
+   "text": "Easy! I'm the fastest kid in Name Tag Town!",
+   "hl": [
+    "Easy",
+    "fastest"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "finn",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      -1.4,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "mabel",
+   "text": "I'm new, and I'm slow. But I'll try my best!",
+   "hl": [
+    "slow",
+    "best"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mabel",
+    "side": -14,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "mabel",
+     "pos": [
+      0.4,
+      5.3
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Ready... set... GO!",
+   "hl": [
+    "GO"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "finn",
+     "leo",
+     "mabel",
+     "mayor"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      -3,
+      13.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      13.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    },
+    {
+     "c": "mabel",
+     "pos": [
+      3,
+      13.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      6.5,
+      8
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      11
+     ],
+     "r": 7,
+     "n": 24
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Finn zoomed ahead like a rocket. Mabel came last.",
+   "hl": [
+    "zoomed",
+    "last"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "finn",
+     "leo",
+     "mabel"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      -3,
+      13.5
+     ],
+     "to": [
+      -3,
+      7.6
+     ],
+     "anim": "run",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      13.5
+     ],
+     "to": [
+      0,
+      10.2
+     ],
+     "anim": "run",
+     "emo": "determined"
+    },
+    {
+     "c": "mabel",
+     "pos": [
+      3,
+      13.5
+     ],
+     "to": [
+      3,
+      12.3
+     ],
+     "anim": "run",
+     "emo": "worry"
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But then, the sun slipped low, and a tiny cry rang out.",
+   "hl": [
+    "But",
+    "then",
+    "cry"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "finn",
+     "mabel"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      -1,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      2.4,
+      7
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "happy"
+    },
+    {
+     "c": "mabel",
+     "pos": [
+      2.6,
+      13
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "darken"
+    }
+   ]
+  },
+  {
+   "who": "mabel",
+   "text": "Oof! My boot is stuck in the snow!",
+   "hl": [
+    "Oof",
+    "stuck"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mabel",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mabel",
+     "pos": [
+      -0.2,
+      5.3
+     ],
+     "yaw": 190,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "finn",
+   "text": "If I go back, I lose. But she's all alone!",
+   "hl": [
+    "lose",
+    "alone"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "finn",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      0.2,
+      5.3
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So Finn made his choice. He turned around.",
+   "hl": [
+    "choice",
+    "turned"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "finn",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      0,
+      5.6
+     ],
+     "to": [
+      0,
+      9.5
+     ],
+     "anim": "run",
+     "emo": "determined"
+    }
+   ],
+   "walk": true,
+   "riser": 1.8,
+   "mood": "magic"
+  },
+  {
+   "who": "finn",
+   "text": "Hold on, Mabel! I'm coming!",
+   "hl": [
+    "Hold",
+    "coming"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "finn",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      0,
+      9.5
+     ],
+     "to": [
+      1.9,
+      12.2
+     ],
+     "anim": "run",
+     "emo": "determined"
+    },
+    {
+     "c": "mabel",
+     "pos": [
+      2.6,
+      13.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "walk": true
+  },
+  {
+   "who": "mabel",
+   "text": "You were winning! Why did you come back?",
+   "hl": [
+    "winning",
+    "Why"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mabel",
+    "side": 12,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "mabel",
+     "pos": [
+      -1.2,
+      5.4
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "finn",
+     "pos": [
+      1.5,
+      5.4
+     ],
+     "yaw": 170,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "finn",
+   "text": "Because nobody should be stuck alone in the snow!",
+   "hl": [
+    "nobody",
+    "alone"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "finn",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      1.2,
+      5.3
+     ],
+     "yaw": 170,
+     "anim": "wave",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Leo crossed first. Finn and Mabel followed, side by side.",
+   "hl": [
+    "Leo",
+    "first",
+    "side"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "finn",
+     "mabel"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.2,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "finn",
+     "pos": [
+      -0.8,
+      12
+     ],
+     "to": [
+      -0.8,
+      6.4
+     ],
+     "anim": "run",
+     "emo": "happy"
+    },
+    {
+     "c": "mabel",
+     "pos": [
+      1.9,
+      12
+     ],
+     "to": [
+      1.9,
+      6.4
+     ],
+     "anim": "run",
+     "emo": "happy"
+    }
+   ],
+   "walk": true,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      8
+     ],
+     "r": 6,
+     "n": 24
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then something magical happened. Finn's blue tag began to glow gold!",
+   "hl": [
+    "magical",
+    "gold"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "finn",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "shock",
+     "tag": "blue",
+     "tag_to": "gold",
+     "tag_at": 1.4,
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.4
+     ],
+     "r": 2.4,
+     "n": 24,
+     "col": [
+      1.0,
+      0.85,
+      0.3
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 2.5,
+     "a": 0.6
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "The cup is for fast legs. Gold is for big hearts!",
+   "hl": [
+    "fast",
+    "big",
+    "hearts"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mayor",
+     "finn"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 175,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "finn",
+     "pos": [
+      1.5,
+      5.4
+     ],
+     "yaw": 185,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.5,
+      3.2,
+      5.4
+     ],
+     "r": 1.8,
+     "n": 16,
+     "col": [
+      1.0,
+      0.85,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "I won the cup! ...Wait. Why is everyone cheering for Finn?",
+   "hl": [
+    "won",
+    "Finn"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 20,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.3
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That night, high in the clock tower, something went clunk.",
+   "hl": [
+    "night",
+    "clock",
+    "clunk"
+   ],
+   "cam": {
+    "shot": "establish",
+    "shake": {
+     "at": 3.0,
+     "amp": 0.4
+    }
+   },
+   "actors": [
+    {
+     "c": "finn",
+     "hide": true
+    },
+    {
+     "c": "leo",
+     "hide": true
+    },
+    {
+     "c": "mabel",
+     "hide": true
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    }
+   ],
+   "time": "night",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 3.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      14,
+      22
+     ],
+     "r": 6,
+     "n": 20
+    }
+   ]
+  }
+ ]
+}
