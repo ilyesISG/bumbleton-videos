@@ -211,5 +211,20 @@
   "hook_type": "character mistake (Fitz says it's just the wind) + opens mid-problem right after the knock",
   "hook": "Ana leads (new lead vs Fitz), Pebble returns as the secret knocker, clues = blue glow + cyan thread, Wren's pigeon-in-boots guess, freeze twist at ~58%, both tags open the tiny door, warm resolution + small joke",
   "next": "(open) a new Name Tag Town story"
+ },
+ {
+  "code": "ep31_dash",
+  "title": "Finn Stopped One Step From Winning! Why? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep31_dash/ep31_dash.mp4",
+  "vidiq_post_id": "3a0823da-b95e-453b-9d90-cba4ec03597a",
+  "revision": "29583912-455703bb",
+  "planned_publish": "2026-12-28T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "contest (Sunset Snow Dash foot race) + helper choice; moral: helping a friend beats winning (Finn goes back for Mabel and his tag glows gold)",
+  "setting": "town (dusk cold open) > academy hall (day) > town (day, dusk) > town (night, clock tower teaser)",
+  "hook_type": "surprising statement (Finn stopped one step from winning) + opens on the climax, then rewinds",
+  "hook": "statement cold open at the finish line, flashback to the hall, new lead Finn and new kid Mabel, twist at ~45-55% (tiny cry at dusk), Finn turns back, gold tag reveal, small joke (Leo won the cup but nobody cheers him), clunk teaser",
+  "next": "Cleo and the Last Gear"
  }
 ]
