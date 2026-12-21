@@ -256,5 +256,20 @@
   "hook_type": "sound-first (BONK! pudding rolls away) + opens mid-problem",
   "hook": "sound/action hook, new lead Otis (new character), Sam/Wren/Baker/Mayor secondary, twist at ~70%, standalone warm resolution + small joke (use a cart), no teaser",
   "next": "(open) a new Name Tag Town story, standalone"
+ },
+ {
+  "code": "ep34_table",
+  "title": "Can One Wobbly Table Feed a Whole Town? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep34_table/ep34_table.mp4",
+  "vidiq_post_id": "5f28da85-0af3-4762-b5a2-7df2182bd766",
+  "revision": "5d63d36b-dd73d4b4",
+  "planned_publish": "2026-12-29T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "seasonal supper tale + team fix (mismatched desks become one long table); moral: different pieces make one whole, and nobody is sent home because they don't match",
+  "setting": "Academy hall (day, desks pushed together; dusk sunset reveal); no town/snow/night glow",
+  "hook_type": "surprising problem statement (twelve desks, twelve sizes) + ticking clock (supper at sunset, countdown sign); opens mid-problem",
+  "hook": "Twelve desks. Twelve different sizes. And supper was at sunset!; new lead Amara, Leo/Wren/Teacher/Baker secondary; twist at ~30% (whole town arrives early with more odd tables), reveal ~85% (all name tags glow together); warm resolution, no end-joke, no teaser",
+  "next": "(open) a new Name Tag Town story, standalone"
  }
 ]
