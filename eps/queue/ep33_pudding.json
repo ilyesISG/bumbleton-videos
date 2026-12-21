@@ -1,0 +1,1051 @@
+{
+ "id": "ep33_pudding",
+ "title": "BONK! Otis and the Runaway Pudding",
+ "style": "cine",
+ "bpm": 84,
+ "hook": {
+  "text": "BONK!|PUDDING ON THE RUN!",
+  "secs": 2.6,
+  "hl": [
+   "BONK",
+   "PUDDING"
+  ]
+ },
+ "cast": {
+  "otis": {
+   "name": "Otis",
+   "shirt": [
+    0.95,
+    0.5,
+    0.2
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.2,
+    0.12,
+    0.08
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.62,
+    0.42,
+    0.3
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    1.0,
+    0.97,
+    0.88
+   ],
+   "scarf": [
+    0.35,
+    0.7,
+    0.5
+   ],
+   "scale": 0.97
+  }
+ },
+ "voices": {
+  "otis": {
+   "voice": "am_liam",
+   "speed": 0.98,
+   "pitch": 1.22
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Bonk! Otis bumped the door, and the giant pudding rolled right out!",
+   "hl": [
+    "Bonk",
+    "giant",
+    "rolled"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "otis",
+     "baker"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -3.2,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "otis",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "bright",
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.0,
+      7.0
+     ],
+     "y": 0.0,
+     "frosting": [
+      0.36,
+      0.22,
+      0.12
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.1
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.1,
+     "a": 0.35
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Otis was the baker's newest helper. He wanted it perfect.",
+   "hl": [
+    "newest",
+    "perfect"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "otis",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "otis",
+     "pos": [
+      0.8,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "otis",
+   "text": "Oh no! I can fix it before anyone notices!",
+   "hl": [
+    "fix",
+    "notices"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "otis",
+    "side": -20,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "otis",
+     "pos": [
+      0.8,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So Otis ran after it. But the pudding rolled faster.",
+   "hl": [
+    "ran",
+    "faster"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "otis"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "otis",
+     "pos": [
+      -4.0,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "worry",
+     "to": [
+      1.5,
+      5.5
+     ]
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "walk": true,
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.5,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      0.36,
+      0.22,
+      0.12
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.4
+    },
+    {
+     "kind": "step",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Otis! Why is a pudding rolling down our lane?",
+   "hl": [
+    "pudding",
+    "rolling"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -2.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock"
+    },
+    {
+     "c": "otis",
+     "pos": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "otis",
+   "text": "Shh! Secret pudding practice! Don't tell the baker!",
+   "hl": [
+    "secret",
+    "baker"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "otis",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "otis",
+     "pos": [
+      1.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "It bonked a lamppost, bounced past the mailbox, and kept rolling!",
+   "hl": [
+    "bonked",
+    "bounced",
+    "rolling"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "sam",
+     "otis"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "otis",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "worry",
+     "to": [
+      3.6,
+      5.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      4.8,
+      6.6
+     ],
+     "y": 0.0,
+     "frosting": [
+      0.36,
+      0.22,
+      0.12
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.8
+    },
+    {
+     "kind": "hit",
+     "at": 1.9
+    },
+    {
+     "kind": "whoosh",
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Otis! It's heading for the Feast Day tables!",
+   "hl": [
+    "heading",
+    "tables"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -1.2,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "otis",
+   "text": "Stop, pudding! Please stop!",
+   "hl": [
+    "Stop",
+    "stop"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "otis",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "otis",
+     "pos": [
+      1.2,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "shock",
+     "to": [
+      1.2,
+      4.6
+     ]
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Plop! It stopped at the Mayor's feet, flat as a pancake.",
+   "hl": [
+    "Plop",
+    "flat",
+    "pancake"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mayor",
+     "otis"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -1.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "otis",
+     "pos": [
+      2.2,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      5.0,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense",
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0.4,
+      4.6
+     ],
+     "y": -0.45,
+     "frosting": [
+      0.36,
+      0.22,
+      0.12
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.2
+    },
+    {
+     "kind": "boom",
+     "at": 0.25
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Goodness! What happened to our Feast Day pudding?",
+   "hl": [
+    "Goodness",
+    "happened"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -1.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "He could say it rolled by itself. But his tummy felt heavy.",
+   "hl": [
+    "rolled",
+    "heavy"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "otis",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "otis",
+     "pos": [
+      2.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.8
+  },
+  {
+   "who": "otis",
+   "text": "It was me. I bumped the door. I'm sorry.",
+   "hl": [
+    "me",
+    "sorry"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "otis",
+    "side": -8,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "otis",
+     "pos": [
+      1.8,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, nobody was cross. The baker smiled.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "smiled"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "baker",
+     "otis",
+     "mayor",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -3.8,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      -1.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "otis",
+     "pos": [
+      1.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.4,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.1,
+     "a": 0.3
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Thank you for telling me. A mistake told early stays small.",
+   "hl": [
+    "telling",
+    "early",
+    "small"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -2.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Flat pudding is still pudding! I'll bring cream!",
+   "hl": [
+    "flat",
+    "cream"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -1.8,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "I'll bring berries! Red ones, blue ones, all the berries!",
+   "hl": [
+    "berries",
+    "Red",
+    "blue"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.8,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "At sunset, the flat pudding became the biggest berry tower in town.",
+   "hl": [
+    "biggest",
+    "berry",
+    "tower"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "otis",
+     "baker",
+     "sam",
+     "wren"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -5.4,
+      6.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -2.0,
+      6.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "otis",
+     "pos": [
+      1.8,
+      6.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      5.0,
+      6.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      8.2,
+      6.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "time": "dusk",
+   "mood": "magic",
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0.0,
+      8.0
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.97,
+      0.9
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.0,
+      8.0
+     ],
+     "y": 0.9,
+     "frosting": [
+      0.9,
+      0.2,
+      0.3
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.0,
+      8.0
+     ],
+     "y": 1.8,
+     "frosting": [
+      0.3,
+      0.4,
+      0.95
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      8
+     ],
+     "r": 6,
+     "n": 44,
+     "col": [
+      1,
+      0.85,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "The best Feast Day pudding ever! Who made it?",
+   "hl": [
+    "best",
+    "who"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -1.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "otis",
+   "text": "We all did! Next time, I'll use a cart!",
+   "hl": [
+    "all",
+    "cart"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "otis",
+     "baker",
+     "sam",
+     "wren"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -5.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -2.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "otis",
+     "pos": [
+      1.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 5,
+     "n": 30,
+     "col": [
+      1,
+      0.85,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "SAY IT EARLY",
+  "small": "A small mistake, told early, becomes a big feast.",
+  "tail_line": "Happy Feast Day, Name Tag Town!",
+  "tail": 2.6
+ }
+}
