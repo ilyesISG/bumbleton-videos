@@ -1,0 +1,1225 @@
+{
+ "id": "ep34_table",
+ "title": "The Long Table Where Nothing Matched",
+ "style": "cine",
+ "bpm": 72,
+ "hook": {
+  "text": "NOTHING AT THIS|TABLE MATCHES",
+  "secs": 2.8,
+  "hl": [
+   "NOTHING",
+   "MATCHES"
+  ]
+ },
+ "cast": {
+  "amara": {
+   "name": "Amara",
+   "shirt": [
+    0.92,
+    0.45,
+    0.22
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.08,
+    0.06,
+    0.05
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.45,
+    0.3,
+    0.2
+   ],
+   "scarf": [
+    0.98,
+    0.82,
+    0.25
+   ],
+   "scale": 0.98
+  }
+ },
+ "voices": {
+  "amara": {
+   "voice": "af_jessica",
+   "speed": 1.0,
+   "pitch": 1.12
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Twelve desks. Twelve different sizes. And supper was at sunset!",
+   "hl": [
+    "Twelve",
+    "sunset"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "amara",
+     "leo",
+     "wren",
+     "teacher"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    },
+    {
+     "c": "amara",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "orange",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "green",
+     "glow": false
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Tonight, the whole town eats at one long table!",
+   "hl": [
+    "whole",
+    "long",
+    "grand"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "teacher",
+    "move": "push",
+    "side": 15
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -1.0,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Easy! We hide the odd desks. Everything must match!",
+   "hl": [
+    "hide",
+    "match"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "move": "push",
+    "side": -20
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.8,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Amara looked at the wobbly little desk. It was Wren's.",
+   "hl": [
+    "wobbly",
+    "Wren's"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "amara",
+     "wren"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "amara",
+     "pos": [
+      -1.4,
+      5.4
+     ],
+     "yaw": 170,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "yaw": 195,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "It wobbles when I sit. I will just stand tonight.",
+   "hl": [
+    "wobbles",
+    "stand"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "move": "push",
+    "side": 20
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The sun slid lower. Ten minutes to supper!",
+   "hl": [
+    "lower",
+    "Ten"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "amara",
+     "leo",
+     "wren",
+     "teacher"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "amara",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "props": [
+    {
+     "k": "countdown",
+     "pos": [
+      0,
+      12.0
+     ],
+     "y": 9.0,
+     "text": "10",
+     "w": 4.6,
+     "h": 1.7
+    }
+   ],
+   "riser": 2.0,
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN the doors flew open. The whole town came early, with MORE odd tables!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "MORE"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "baker",
+     "mayor",
+     "sam",
+     "pip"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "carry",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "carry",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "carry",
+     "emo": "happy"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "amara",
+     "hide": true
+    },
+    {
+     "c": "leo",
+     "hide": true
+    },
+    {
+     "c": "wren",
+     "hide": true
+    },
+    {
+     "c": "teacher",
+     "hide": true
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.3
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.3,
+     "a": 0.4
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Too many! Too different! It will never fit!",
+   "hl": [
+    "different",
+    "never",
+    "fit"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "move": "push",
+    "side": 18
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.5,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "baker",
+     "hide": true
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    },
+    {
+     "c": "sam",
+     "hide": true
+    },
+    {
+     "c": "pip",
+     "hide": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "One bench was too short. One table was round!",
+   "hl": [
+    "short",
+    "round"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "amara",
+     "baker",
+     "sam",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "amara",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "leo",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Maybe I should take my desk home.",
+   "hl": [
+    "take",
+    "home"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "move": "push",
+    "side": -18
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "baker",
+     "hide": true
+    },
+    {
+     "c": "sam",
+     "hide": true
+    },
+    {
+     "c": "amara",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "amara",
+   "text": "No! Nobody takes anything home. Let's try it together!",
+   "hl": [
+    "Nobody",
+    "together"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "amara",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "amara",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined"
+    },
+    {
+     "c": "wren",
+     "hide": true
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.0
+     ],
+     "r": 1.6,
+     "n": 14,
+     "col": [
+      1.0,
+      0.7,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Storybooks under the short desks. A cushion under the wobbly leg.",
+   "hl": [
+    "Storybooks",
+    "cushion"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "amara",
+     "leo",
+     "wren",
+     "baker"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 160,
+     "anim": "walk",
+     "emo": "smile"
+    },
+    {
+     "c": "amara",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "hide": true
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    },
+    {
+     "c": "pip",
+     "hide": true
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.5
+    },
+    {
+     "kind": "chime",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.0,
+      6.0
+     ],
+     "r": 4,
+     "n": 18
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Wait... the tall end and the short end make a staircase!",
+   "hl": [
+    "Wait",
+    "staircase"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "move": "push",
+    "side": -15
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "hide": true
+    },
+    {
+     "c": "amara",
+     "hide": true
+    },
+    {
+     "c": "wren",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Sunset poured through the windows. The long table was ready.",
+   "hl": [
+    "Sunset",
+    "ready"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "teacher",
+     "leo",
+     "amara",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "amara",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "pos": [
+      7.2,
+      6.4
+     ]
+    }
+   ],
+   "time": "dusk",
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.0,
+      6
+     ],
+     "r": 6,
+     "n": 30,
+     "col": [
+      1.0,
+      0.85,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "It does not wobble anymore! Mine is the best seat!",
+   "hl": [
+    "not",
+    "best seat"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "move": "push",
+    "side": 15
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "teacher",
+     "hide": true
+    },
+    {
+     "c": "leo",
+     "hide": true
+    },
+    {
+     "c": "amara",
+     "hide": true
+    },
+    {
+     "c": "baker",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "amara",
+   "text": "Different pieces. One table. That is what makes it ours.",
+   "hl": [
+    "Different",
+    "One table"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "amara",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "amara",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true
+    }
+   ],
+   "mood": "magic"
+  },
+  {
+   "who": "narrator",
+   "text": "Then every name tag glowed at once, all shining together.",
+   "hl": [
+    "every",
+    "glowed",
+    "together"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "teacher",
+     "leo",
+     "amara",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "amara",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "baker",
+     "hide": true
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.2,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.6,
+      6
+     ],
+     "r": 7,
+     "n": 44,
+     "col": [
+      1.0,
+      0.8,
+      0.5
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.8,
+     "a": 0.45
+    },
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.2,
+      5.5
+     ],
+     "b": [
+      0,
+      12,
+      9
+     ],
+     "from_u": 0.1,
+     "to_u": 0.9,
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Pass the soup! Best table I ever sat at!",
+   "hl": [
+    "soup",
+    "best table"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "move": "push",
+    "side": -16
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      0.8,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "teacher",
+     "hide": true
+    },
+    {
+     "c": "leo",
+     "hide": true
+    },
+    {
+     "c": "amara",
+     "hide": true
+    },
+    {
+     "c": "wren",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Nothing matched. And that is exactly why it fit.",
+   "hl": [
+    "Nothing",
+    "fit"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "teacher",
+     "leo",
+     "amara",
+     "wren"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "amara",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "hide": true
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.6,
+      6
+     ],
+     "r": 6,
+     "n": 24,
+     "col": [
+      1.0,
+      0.85,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "amara",
+   "text": "Come and sit with us!",
+   "hl": [
+    "sit",
+    "us"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "amara",
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "amara",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "teacher",
+     "hide": true
+    },
+    {
+     "c": "leo",
+     "hide": true
+    },
+    {
+     "c": "wren",
+     "hide": true
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "DIFFERENT FITS TOGETHER",
+  "small": "Different pieces make one whole table.",
+  "tail_line": "Pull up a chair, Name Tag Town!",
+  "tail": 2.6
+ }
+}
