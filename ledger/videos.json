@@ -241,5 +241,20 @@
   "hook_type": "question (Why did the town clock stop?) + clunk/tick sound in the first shot",
   "hook": "question hook, new lead Cleo (new character), Zed and Wren as helpers, Cleo's small fib makes her tag flicker grey, confession twist at ~55%, footprints lead to the gold gear, lanterns rise, small joke (Zed wants to ring a bell too), warm resolution",
   "next": "(open) a new Name Tag Town story"
+ },
+ {
+  "code": "ep33_pudding",
+  "title": "BONK! Otis Let the Giant Pudding Roll Away #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep33_pudding/ep33_pudding.mp4",
+  "vidiq_post_id": "76f2e2de-aa67-4579-852f-240e99176304",
+  "revision": "a04f44e0-ac798124",
+  "planned_publish": "2026-12-29T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "funny mishap + honesty choice (own a mistake early); moral: a mistake told early stays small and neighbours turn it into a feast",
+  "setting": "bakery (day, mid-problem) > town (day, chase) > town (dusk, berry pudding tower, no snow, no night glow)",
+  "hook_type": "sound-first (BONK! pudding rolls away) + opens mid-problem",
+  "hook": "sound/action hook, new lead Otis (new character), Sam/Wren/Baker/Mayor secondary, twist at ~70%, standalone warm resolution + small joke (use a cart), no teaser",
+  "next": "(open) a new Name Tag Town story, standalone"
  }
 ]
