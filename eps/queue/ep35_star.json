@@ -1,0 +1,1214 @@
+{
+ "id": "ep35_star",
+ "title": "A Tiny Star Fell Into Sam's Room! Can He Get It Home?",
+ "style": "cine",
+ "bpm": 74,
+ "hook": {
+  "text": "A STAR FELL|IN SAM'S ROOM",
+  "secs": 2.8,
+  "hl": [
+   "STAR",
+   "FELL"
+  ]
+ },
+ "cast": {
+  "sam": {
+   "scarf": [
+    0.95,
+    0.55,
+    0.3
+   ]
+  },
+  "lumi": {
+   "name": "Lumi",
+   "shirt": [
+    1.0,
+    0.9,
+    0.35
+   ],
+   "pants": [
+    1.0,
+    0.82,
+    0.3
+   ],
+   "hair": [
+    1.0,
+    0.95,
+    0.6
+   ],
+   "hairstyle": "spiky",
+   "skin": [
+    1.0,
+    0.96,
+    0.75
+   ],
+   "hat": "crown",
+   "hatcol": [
+    1.0,
+    0.85,
+    0.2
+   ],
+   "scale": 0.45
+  },
+  "mabel": {
+   "name": "Mabel",
+   "shirt": [
+    0.3,
+    0.75,
+    0.6
+   ],
+   "pants": [
+    0.3,
+    0.25,
+    0.4
+   ],
+   "hair": [
+    0.55,
+    0.28,
+    0.15
+   ],
+   "hairstyle": "long",
+   "skin": [
+    0.9,
+    0.7,
+    0.52
+   ],
+   "scarf": [
+    0.7,
+    0.4,
+    0.9
+   ],
+   "scale": 0.94
+  }
+ },
+ "voices": {
+  "lumi": {
+   "voice": "af_nicole",
+   "speed": 1.0,
+   "pitch": 1.3
+  },
+  "mabel": {
+   "voice": "af_nova",
+   "speed": 0.97,
+   "pitch": 1.1
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Plink! Something tiny fell through Sam's window.",
+   "hl": [
+    "Plink",
+    "tiny"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "sam",
+     "lumi"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "lumi",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "gold",
+     "glow": true,
+     "glow_at": 0.2
+    }
+   ],
+   "set": "bedroom",
+   "time": "night",
+   "mood": "magic",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    },
+    {
+     "kind": "shimmer",
+     "at": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.6,
+      2.2,
+      5.6
+     ],
+     "r": 1.6,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "A star?! A real, tiny star!",
+   "hl": [
+    "star",
+    "tiny"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -1.2,
+      5.2
+     ],
+     "yaw": 190,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.0,
+      2.4,
+      5.4
+     ],
+     "r": 1.2,
+     "n": 14
+    }
+   ]
+  },
+  {
+   "who": "lumi",
+   "text": "Hello. I'm Lumi. I fell, and I can't fly home.",
+   "hl": [
+    "Lumi",
+    "fell",
+    "home"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "lumi",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lumi",
+     "pos": [
+      1.0,
+      5.0
+     ],
+     "yaw": 170,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "gold",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Don't worry, Lumi. I'll take you home. I promise!",
+   "hl": [
+    "promise"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "sam",
+     "lumi"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -1.4,
+      5.4
+     ],
+     "yaw": 170,
+     "anim": "point",
+     "emo": "determined"
+    },
+    {
+     "c": "lumi",
+     "pos": [
+      1.2,
+      5.4
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But a sneaky little thought whispered, Keep Lumi forever.",
+   "hl": [
+    "sneaky",
+    "forever"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "sam",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    },
+    {
+     "c": "lumi",
+     "pos": [
+      2.2,
+      5.6
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.2
+    }
+   ],
+   "fx": []
+  },
+  {
+   "who": "narrator",
+   "text": "Next morning, Sam hid Lumi in his scarf and set off.",
+   "hl": [
+    "hid",
+    "scarf"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "sam",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      9.0
+     ],
+     "to": [
+      0,
+      5.4
+     ],
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "lumi",
+     "pos": [
+      0,
+      9
+     ],
+     "hide": true
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.0,
+      6.0
+     ],
+     "r": 1.0,
+     "n": 10
+    }
+   ]
+  },
+  {
+   "who": "mabel",
+   "text": "Sam! Why is your scarf glowing?",
+   "hl": [
+    "scarf",
+    "glowing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mabel",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mabel",
+     "pos": [
+      -2.4,
+      4.8
+     ],
+     "yaw": 190,
+     "anim": "point",
+     "emo": "shock",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    },
+    {
+     "c": "lumi",
+     "pos": [
+      1.4,
+      5.2
+     ],
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "It's a secret! Can you keep one?",
+   "hl": [
+    "secret"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": 15,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      1.0,
+      5.0
+     ],
+     "yaw": 170,
+     "anim": "hide",
+     "emo": "worry"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.0,
+      3.0,
+      5.0
+     ],
+     "r": 0.9,
+     "n": 8
+    }
+   ]
+  },
+  {
+   "who": "mabel",
+   "text": "Cross my heart! I'm the best secret keeper ever!",
+   "hl": [
+    "heart",
+    "best"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mabel",
+     "sam"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mabel",
+     "pos": [
+      -1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "yaw": 185,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They climbed Lantern Hill, but Lumi's light grew smaller.",
+   "hl": [
+    "Lantern Hill",
+    "smaller"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "sam",
+     "mabel",
+     "lumi"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mabel",
+     "pos": [
+      -3.0,
+      8.5
+     ],
+     "to": [
+      -3.0,
+      5.8
+     ],
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      8.5
+     ],
+     "to": [
+      0,
+      5.6
+     ],
+     "emo": "worry"
+    },
+    {
+     "c": "lumi",
+     "pos": [
+      2.6,
+      8.5
+     ],
+     "to": [
+      2.6,
+      5.8
+     ],
+     "hide": false,
+     "emo": "sad",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "time": "dusk",
+   "mood": "calm",
+   "walk": true
+  },
+  {
+   "who": "lumi",
+   "text": "Sam, if I go home, will you forget me?",
+   "hl": [
+    "forget"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "lumi",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lumi",
+     "pos": [
+      1.0,
+      5.0
+     ],
+     "yaw": 170,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "sam",
+   "text": "Never! I'll wave to you every single night.",
+   "hl": [
+    "Never",
+    "wave"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      -1.0,
+      5.0
+     ],
+     "yaw": 190,
+     "anim": "wave",
+     "emo": "determined"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, thick clouds covered the whole sky.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "clouds"
+   ],
+   "cam": {
+    "shot": "establish",
+    "shake": {
+     "at": 1.2,
+     "amp": 0.35
+    }
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "mabel",
+     "pos": [
+      -3.0,
+      7.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "lumi",
+     "pos": [
+      2.6,
+      7.4
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "tense",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 1.2
+    },
+    {
+     "kind": "wind",
+     "at": 0.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "darken"
+    }
+   ]
+  },
+  {
+   "who": "lumi",
+   "text": "They can't see me! My glow is too small!",
+   "hl": [
+    "see",
+    "small"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "lumi",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lumi",
+     "pos": [
+      0.8,
+      5.0
+     ],
+     "yaw": 170,
+     "anim": "sad",
+     "emo": "worry",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "wind",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Then we'll make it bigger. Together!",
+   "hl": [
+    "bigger",
+    "Together"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "sam",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "mabel",
+   "text": "I'll bring the whole town!",
+   "hl": [
+    "whole",
+    "town"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mabel",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mabel",
+     "pos": [
+      -1.0,
+      5.0
+     ],
+     "yaw": 190,
+     "anim": "run",
+     "emo": "determined"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -1.0,
+      3.0,
+      5.0
+     ],
+     "r": 1.0,
+     "n": 10
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Soon every neighbor raised a lantern, and the whole hill shimmered.",
+   "hl": [
+    "lantern",
+    "shimmered"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "sam",
+     "mabel",
+     "zed",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true
+    },
+    {
+     "c": "mabel",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.0,
+      6.0
+     ],
+     "r": 6,
+     "n": 44,
+     "col": [
+      1.0,
+      0.85,
+      0.45
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Higher, lanterns! Show her the way home!",
+   "hl": [
+    "Higher",
+    "home"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.0,
+      5.0
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -1.0,
+      3.0,
+      5.0
+     ],
+     "r": 1.2,
+     "n": 12,
+     "col": [
+      1.0,
+      0.85,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The clouds parted, and Lumi floated up to her sparkling family.",
+   "hl": [
+    "parted",
+    "up",
+    "family"
+   ],
+   "cam": {
+    "a": {
+     "eye": [
+      0,
+      1.4,
+      -2
+     ],
+     "tgt": [
+      0,
+      4,
+      5
+     ],
+     "fov": 56
+    },
+    "b": {
+     "eye": [
+      0,
+      1.4,
+      -2
+     ],
+     "tgt": [
+      0,
+      16,
+      9
+     ],
+     "fov": 58
+    }
+   },
+   "actors": [
+    {
+     "c": "lumi",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -2.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "smile"
+    },
+    {
+     "c": "mabel",
+     "pos": [
+      2.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    }
+   ],
+   "time": "dusk",
+   "mood": "magic",
+   "riser": 1.6,
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.2,
+      5
+     ],
+     "b": [
+      0,
+      24,
+      9
+     ],
+     "from_u": 0.2,
+     "to_u": 0.9,
+     "size": 1.1
+    },
+    {
+     "k": "flash",
+     "at": 0.8,
+     "a": 0.6
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.0
+     ],
+     "r": 4,
+     "n": 34,
+     "col": [
+      1.0,
+      0.9,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.6
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Goodbye, Lumi! Shine for me!",
+   "hl": [
+    "Goodbye",
+    "Shine"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "sam",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.0
+     ],
+     "r": 1.6,
+     "n": 16,
+     "col": [
+      1.0,
+      0.9,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Letting go was hard. But Sam's tag glowed green, the color of kindness.",
+   "hl": [
+    "hard",
+    "glowed",
+    "kindness"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true,
+     "glow_at": 0.8
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.0,
+      5.0
+     ],
+     "r": 2.2,
+     "n": 26,
+     "col": [
+      0.4,
+      1.0,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Wait... something landed in my hand. It's humming!",
+   "hl": [
+    "landed",
+    "humming"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 175,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "hum",
+     "at": 0.6
+    },
+    {
+     "kind": "ding",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.6,
+      5.0
+     ],
+     "r": 0.9,
+     "n": 12,
+     "col": [
+      1.0,
+      0.9,
+      0.5
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "What landed in Sam's hand?",
+  "tail_line": "Next: The Seed That Hummed",
+  "tail": 2.6
+ }
+}
