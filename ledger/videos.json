@@ -271,5 +271,18 @@
   "hook_type": "surprising problem statement (twelve desks, twelve sizes) + ticking clock (supper at sunset, countdown sign); opens mid-problem",
   "hook": "Twelve desks. Twelve different sizes. And supper was at sunset!; new lead Amara, Leo/Wren/Teacher/Baker secondary; twist at ~30% (whole town arrives early with more odd tables), reveal ~85% (all name tags glow together); warm resolution, no end-joke, no teaser",
   "next": "(open) a new Name Tag Town story, standalone"
+ },
+ {
+  "code": "ep35_star",
+  "title": "Sam Hid a Glowing Star in His Scarf! Why? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep35_star/ep35_star.mp4",
+  "vidiq_post_id": "8c803717-fdb3-4ddc-9ef3-43df1e9da044",
+  "revision": "13e5bf57-2b0ed70b",
+  "planned_publish": "2026-12-30T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "lost-and-found journey (return a fallen star) + letting go with kindness; moral: loving a friend sometimes means helping them go home, and a whole town can make a small light big",
+  "setting": "bedroom (night) > town (day, dusk) > night street (night, lantern hill finale); no hall/bakery/bank",
+  "hook_type": "surprising image statement (a star fell in Sam's room) opening on the quiet plink; cliffhanger ending (Next: The Seed That Hummed)"
  }
 ]
