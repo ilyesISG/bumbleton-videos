@@ -286,5 +286,20 @@
   "hook_type": "surprising image statement (a star fell in Sam's room) opening on the quiet plink; cliffhanger ending (Next: The Seed That Hummed)",
   "hook": "A STAR FELL IN SAM'S ROOM; new lead Sam, Mabel back, Lumi new, Zed/Wren cameo; twist at ~60% (clouds hide the sky), reveal ~95% (tag glows green, a humming seed lands in Sam's hand); cliffhanger",
   "next": "Next: The Seed That Hummed (payoff of ep35; MUST be the next episode)"
+ },
+ {
+  "code": "ep36_seed",
+  "title": "The Humming Seed Went Silent! Mia Tried 3 Tricks #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep36_seed/ep36_seed.mp4",
+  "vidiq_post_id": "5974d83b-3ef4-42f7-99b8-da7dd5ebc325",
+  "revision": "6113e5be-fbd0ed86",
+  "planned_publish": "2026-12-30T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "patience + gratitude garden tale (payoff of ep35 teaser, rule of three failed tricks); moral: you can't rush a seed, say sorry, say thank you and wait",
+  "setting": "town (day) > bakery (day) > town (day, dusk, night); no hall/bedroom/night street",
+  "hook_type": "sound/action first (Sam hums, the seed hums back) + rule-of-three structure",
+  "hook": "THE SEED HUMMED BACK; new lead Mia, Sam/Zed/Wren/Baker secondary, Gardener Fern new; twist at ~55% (hum goes silent), reveal ~85% (glowing sprout), tag glows purple; warm resolution + small joke (Zed: Can I cheer now? Only in a whisper)",
+  "next": "(open) a new Name Tag Town story, standalone"
  }
 ]
