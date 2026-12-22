@@ -1,0 +1,1180 @@
+{
+ "id": "ep36_seed",
+ "title": "The Seed That Hummed Went Silent! What Did Mia Do?",
+ "style": "cine",
+ "bpm": 72,
+ "hook": {
+  "text": "THE SEED|HUMMED BACK",
+  "secs": 2.6,
+  "hl": [
+   "HUMMED",
+   "BACK"
+  ]
+ },
+ "cast": {
+  "fern": {
+   "name": "Gardener Fern",
+   "shirt": [
+    0.35,
+    0.6,
+    0.3
+   ],
+   "pants": [
+    0.35,
+    0.28,
+    0.2
+   ],
+   "hair": [
+    0.85,
+    0.85,
+    0.88
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.85,
+    0.66,
+    0.5
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.85,
+    0.65,
+    0.3
+   ],
+   "scale": 1.05
+  }
+ },
+ "voices": {
+  "fern": {
+   "voice": "bm_fable",
+   "speed": 0.92,
+   "pitch": 1.0
+  }
+ },
+ "end": {
+  "big": "GOOD THINGS TAKE TIME",
+  "small": "Be patient, say thank you, and let it grow.",
+  "tail_line": "Sweet dreams, little seeds!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Sam hummed to his seed. The seed hummed back!",
+   "hl": [
+    "hummed",
+    "back"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mia",
+     "sam"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "hum",
+     "at": 0.3
+    },
+    {
+     "kind": "ding",
+     "at": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.8,
+      2.4,
+      5.6
+     ],
+     "r": 0.8,
+     "n": 14,
+     "col": [
+      1.0,
+      0.85,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "It hums every day, but it never sprouts!",
+   "hl": [
+    "hums",
+    "never"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": 16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hum",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "I'll make it grow super fast!",
+   "hl": [
+    "grow",
+    "super",
+    "fast"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Trick one: the baker's cozy oven.",
+   "hl": [
+    "Trick",
+    "oven"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mia",
+     "sam",
+     "baker"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -3.4,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      3.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Easy, Mia! Seeds like warm, not hot.",
+   "hl": [
+    "warm",
+    "hot"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -0.8,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Nothing yet! On to trick two!",
+   "hl": [
+    "Nothing",
+    "two"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mia",
+     "sam"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "determined"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Trick two: a great big cheer!",
+   "hl": [
+    "two",
+    "cheer"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "wren",
+     "mia",
+     "sam"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "mia",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      4.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 24
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Grow, seed, grow! Louder, everybody!",
+   "hl": [
+    "Grow",
+    "Louder"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Come on, little seed, pop up!",
+   "hl": [
+    "little",
+    "pop"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.6,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.6,
+      2.8,
+      5
+     ],
+     "r": 1.2,
+     "n": 10
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Trick three: peeking every minute!",
+   "hl": [
+    "three",
+    "peeking"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mia",
+     "sam"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined",
+     "to": [
+      -0.4,
+      5.2
+     ]
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Is it growing? How about now? Now?",
+   "hl": [
+    "growing",
+    "now"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": -18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Mia... the hum is getting quieter.",
+   "hl": [
+    "Mia",
+    "quieter"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "mood": "calm",
+   "time": "dusk",
+   "sfx": [
+    {
+     "kind": "hum",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the seed went completely silent.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "silent"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mia",
+     "sam"
+    ],
+    "move": "pull",
+    "shake": {
+     "at": 0.6,
+     "amp": 0.2
+    }
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "riser": 1.4,
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "darken"
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Oh no. I think we rushed it.",
+   "hl": [
+    "Oh",
+    "rushed"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "mia",
+   "text": "I'm sorry, seed. I just wanted you to hurry.",
+   "hl": [
+    "sorry",
+    "hurry"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "fern",
+   "text": "Seeds hum when they feel safe. Say thank you.",
+   "hl": [
+    "safe",
+    "thank"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "fern",
+     "mia",
+     "sam"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "fern",
+     "pos": [
+      3.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      0.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      3.4,
+      3.0,
+      5.6
+     ],
+     "r": 1.5,
+     "n": 12,
+     "col": [
+      1.0,
+      0.85,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So Mia sat down, hummed softly, and waited.",
+   "hl": [
+    "sat",
+    "softly",
+    "waited"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mia",
+     "sam",
+     "fern"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      0.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "fern",
+     "pos": [
+      3.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "time": "night",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "hum",
+     "at": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 16,
+     "col": [
+      0.7,
+      0.8,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Thank you, seed. We'll wait for you.",
+   "hl": [
+    "Thank",
+    "wait"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.6,
+      5
+     ],
+     "r": 1.0,
+     "n": 12,
+     "col": [
+      1.0,
+      0.85,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Hmm, hmm, hmm-hmm! A glowing sprout peeked out!",
+   "hl": [
+    "hmm",
+    "glowing",
+    "sprout"
+   ],
+   "cam": {
+    "a": {
+     "eye": [
+      0,
+      1.2,
+      0.5
+     ],
+     "tgt": [
+      0,
+      1.2,
+      5.5
+     ],
+     "fov": 52
+    },
+    "b": {
+     "eye": [
+      0,
+      1.8,
+      2.0
+     ],
+     "tgt": [
+      0,
+      2.4,
+      5.5
+     ],
+     "fov": 44
+    }
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      0.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "fern",
+     "pos": [
+      1.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.5,
+   "sfx": [
+    {
+     "kind": "hum",
+     "at": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    },
+    {
+     "kind": "chime",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      0.4,
+      5.8
+     ],
+     "b": [
+      0,
+      3.0,
+      5.8
+     ],
+     "from_u": 0.1,
+     "to_u": 0.9,
+     "size": 0.7
+    },
+    {
+     "k": "flash",
+     "at": 1.6,
+     "a": 0.5
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.4,
+      5.8
+     ],
+     "r": 2.2,
+     "n": 34,
+     "col": [
+      0.4,
+      1.0,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Mia's tag glowed purple, the color of patience.",
+   "hl": [
+    "tag",
+    "purple",
+    "patience"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true,
+     "glow_at": 0.6
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.7
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.0,
+      5
+     ],
+     "r": 2.0,
+     "n": 26,
+     "col": [
+      0.75,
+      0.5,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Can I cheer now?",
+   "hl": [
+    "cheer",
+    "now"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "zed",
+     "mia",
+     "sam",
+     "fern"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "fern",
+     "pos": [
+      4.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "sam",
+   "text": "Only in a whisper!",
+   "hl": [
+    "whisper"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -12,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  }
+ ]
+}
