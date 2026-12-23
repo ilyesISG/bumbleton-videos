@@ -316,5 +316,20 @@
   "hook_type": "character question first (Ana: Why won't my lantern fly?) opening mid-problem",
   "hook": "WHY WON'T MY LANTERN FLY; new lead Ana, Zed/Wren back, Teacher + Mayor; twist at ~55% (Zed runs back with a changed wish), reveal ~85% (all lanterns glow with Ana's), tag glows gold; warm resolution + small joke (Zed: Do I still get ten thousand cookies? Mayor: One each)",
   "next": "(open) a new Name Tag Town story, standalone"
+ },
+ {
+  "code": "ep38_cake",
+  "title": "Who Added All That Sugar? Three Bakers, One Cake! #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep38_cake/ep38_cake.mp4",
+  "vidiq_post_id": "4d1cd132-47c0-43a4-b49d-45679c9ea12c",
+  "revision": "57633dae-5dfe9761",
+  "planned_publish": "2026-12-31T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "contest (Golden Whisk cake contest) + team mistake (rule of three secret sugar spoons) + helper-saves-the-day (Baker's lemon cream fix); moral: talk before you add - fixing a problem alone, in secret, makes it bigger; tasting and deciding together makes it right",
+  "setting": "bakery (day, dusk) > town (dusk, night glow finale); no hall/bedroom/night street",
+  "hook_type": "character mistake line (Gita: I only added one tiny spoon of sugar!) opening mid-problem on the result, then Rewind",
+  "hook": "TOO MUCH SUGAR?!; new lead Gita (new character), Leo/Pip as co-bakers, Baker as helper, Mayor as judge; rule-of-three secret spoons, twist at ~50% (Mayor's bite), reveal ~95% (Golden Whisk to all three, tags glow gold); warm resolution + next-episode teaser",
+  "next": "Next: Hattie's Hiccups in the Quiet Library (funny mishap in the Academy library; sound-first hook HIC!)"
  }
 ]
