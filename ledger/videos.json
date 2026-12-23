@@ -301,5 +301,20 @@
   "hook_type": "sound/action first (Sam hums, the seed hums back) + rule-of-three structure",
   "hook": "THE SEED HUMMED BACK; new lead Mia, Sam/Zed/Wren/Baker secondary, Gardener Fern new; twist at ~55% (hum goes silent), reveal ~85% (glowing sprout), tag glows purple; warm resolution + small joke (Zed: Can I cheer now? Only in a whisper)",
   "next": "(open) a new Name Tag Town story, standalone"
+ },
+ {
+  "code": "ep37_lantern",
+  "title": "Ana's Wish Lantern Wouldn't Fly. Can You Guess Why? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep37_lantern/ep37_lantern.mp4",
+  "vidiq_post_id": "c8096e63-a146-4a8e-96f1-fe8df22d4d68",
+  "revision": "83754d8f-faf8e260",
+  "planned_publish": "2026-12-31T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "gentle clue puzzle (why won't one lantern fly? two clues, then the rule) + New Year's Eve tale with a ticking clock; moral: kind wishes for others fly highest, wishing only for yourself keeps you grounded",
+  "setting": "academy hall (day, lantern workshop) > town (dusk, lantern launch) > town (night, ten minutes to midnight, big lantern sky); no bakery/bedroom/night street",
+  "hook_type": "character question first (Ana: Why won't my lantern fly?) opening mid-problem",
+  "hook": "WHY WON'T MY LANTERN FLY; new lead Ana, Zed/Wren back, Teacher + Mayor; twist at ~55% (Zed runs back with a changed wish), reveal ~85% (all lanterns glow with Ana's), tag glows gold; warm resolution + small joke (Zed: Do I still get ten thousand cookies? Mayor: One each)",
+  "next": "(open) a new Name Tag Town story, standalone"
  }
 ]
