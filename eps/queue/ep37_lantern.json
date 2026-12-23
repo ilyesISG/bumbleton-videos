@@ -1,0 +1,1355 @@
+{
+ "id": "ep37_lantern",
+ "title": "Ana's Wish Lantern Wouldn't Fly! Can You Guess Why?",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "ONE LANTERN|WOULDN'T FLY",
+  "secs": 2.8,
+  "hl": [
+   "ONE",
+   "FLY"
+  ]
+ },
+ "shots": [
+  {
+   "who": "ana",
+   "text": "Why won't my lantern fly?!",
+   "hl": [
+    "lantern",
+    "fly"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0.2,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry",
+     "tag": "gold",
+     "glow": false
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0.2,
+      1.0,
+      5.2
+     ],
+     "b": [
+      0.2,
+      1.9,
+      5.2
+     ],
+     "from_u": 0.0,
+     "to_u": 0.3,
+     "size": 0.5,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "It was Lantern Night, the last night of the year.",
+   "hl": [
+    "Lantern",
+    "Night",
+    "year"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "zed",
+     "wren",
+     "teacher"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "gold",
+     "glow": false
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "green",
+     "glow": false
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 5,
+     "n": 26,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Write a wish, light your lantern, and let it go.",
+   "hl": [
+    "wish",
+    "lantern",
+    "go"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "teacher",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "My wish is ten thousand cookies! All for me!",
+   "hl": [
+    "ten",
+    "thousand",
+    "cookies",
+    "me"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Outside, the lanterns rose. Zed's wobbled, then sank.",
+   "hl": [
+    "wobbled",
+    "sank"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "zed",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.0,
+      5.6
+     ],
+     "b": [
+      0,
+      5.2,
+      5.6
+     ],
+     "from_u": 0.0,
+     "to_u": 0.45,
+     "size": 0.8,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      0,
+      5.2,
+      5.6
+     ],
+     "b": [
+      0,
+      2.2,
+      5.6
+     ],
+     "from_u": 0.45,
+     "to_u": 0.95,
+     "size": 0.8,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      -6,
+      3,
+      8
+     ],
+     "b": [
+      -7,
+      16,
+      10
+     ],
+     "from_u": 0.1,
+     "to_u": 1.0,
+     "size": 0.7,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      6,
+      3,
+      8
+     ],
+     "b": [
+      7,
+      18,
+      10
+     ],
+     "from_u": 0.2,
+     "to_u": 1.0,
+     "size": 0.7,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Clue one: Zed's wish was only for Zed.",
+   "hl": [
+    "Clue",
+    "one",
+    "Zed"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "I wished for my little brother to have a giggly year.",
+   "hl": [
+    "little",
+    "brother",
+    "giggly"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.5,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.5,
+      3.0,
+      5.2
+     ],
+     "r": 1.4,
+     "n": 14,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Wren's lantern floated up, up, up!",
+   "hl": [
+    "up"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "wren",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.0,
+      5.6
+     ],
+     "b": [
+      1,
+      22,
+      10
+     ],
+     "from_u": 0.0,
+     "to_u": 1.0,
+     "size": 1.0,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.5,
+      5.6
+     ],
+     "r": 2.4,
+     "n": 22,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Ten minutes to midnight. Ana's lantern still sat on the ground.",
+   "hl": [
+    "midnight",
+    "ground"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "zed",
+     "wren"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "time": "night",
+   "mood": "tense",
+   "riser": 2.0,
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.2
+    },
+    {
+     "kind": "tick",
+     "at": 1.2
+    },
+    {
+     "kind": "tick",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -8,
+      3,
+      9
+     ],
+     "b": [
+      -9,
+      20,
+      12
+     ],
+     "from_u": 0.0,
+     "to_u": 1.0,
+     "size": 0.7,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      9,
+      3,
+      9
+     ],
+     "b": [
+      10,
+      22,
+      12
+     ],
+     "from_u": 0.0,
+     "to_u": 1.0,
+     "size": 0.7,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "My wish is good! I wished to win the bell contest!",
+   "hl": [
+    "good",
+    "win",
+    "bell"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0.2,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, Zed came running back.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "running"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ana",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      4.0,
+      8.5
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "happy",
+     "to": [
+      1.5,
+      5.8
+     ]
+    }
+   ],
+   "walk": true,
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.2
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "I changed my wish! One cookie for everybody!",
+   "hl": [
+    "changed",
+    "everybody"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Zed's lantern shot up like a rocket!",
+   "hl": [
+    "shot",
+    "rocket"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "zed",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.0,
+      5.6
+     ],
+     "b": [
+      -1,
+      24,
+      10
+     ],
+     "from_u": 0.0,
+     "to_u": 1.0,
+     "size": 1.1,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.5,
+     "a": 0.5
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.0,
+      5.6
+     ],
+     "r": 2.4,
+     "n": 22,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "boom",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "That's it! Kind wishes fly high!",
+   "hl": [
+    "Kind",
+    "wishes",
+    "high"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "shock",
+     "tag": "gold",
+     "glow": true,
+     "glow_at": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.2
+     ],
+     "r": 1.6,
+     "n": 18,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Ana wrote a brand new wish. Not one for herself.",
+   "hl": [
+    "brand",
+    "new",
+    "wish"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "ana",
+     "wren"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.4,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.4,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "ana",
+   "text": "I wish everyone in Name Tag Town a happy, kind new year.",
+   "hl": [
+    "everyone",
+    "happy",
+    "kind"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.2
+     ],
+     "r": 1.6,
+     "n": 20,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Her lantern rose, and every lantern in town glowed with it.",
+   "hl": [
+    "rose",
+    "glowed"
+   ],
+   "cam": {
+    "a": {
+     "eye": [
+      0,
+      1.4,
+      -2
+     ],
+     "tgt": [
+      0,
+      4,
+      5
+     ],
+     "fov": 56
+    },
+    "b": {
+     "eye": [
+      0,
+      1.4,
+      -2
+     ],
+     "tgt": [
+      0,
+      17,
+      9
+     ],
+     "fov": 58
+    }
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.6,
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.2,
+      5
+     ],
+     "b": [
+      0,
+      25,
+      10
+     ],
+     "from_u": 0.15,
+     "to_u": 0.95,
+     "size": 1.2,
+     "col": [
+      1,
+      0.85,
+      0.4
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      -3,
+      3,
+      6
+     ],
+     "b": [
+      -9,
+      20,
+      12
+     ],
+     "from_u": 0.2,
+     "to_u": 1.0,
+     "size": 0.8,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      3,
+      3,
+      6
+     ],
+     "b": [
+      9,
+      21,
+      12
+     ],
+     "from_u": 0.2,
+     "to_u": 1.0,
+     "size": 0.8,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      -6,
+      3,
+      7
+     ],
+     "b": [
+      -14,
+      18,
+      13
+     ],
+     "from_u": 0.3,
+     "to_u": 1.0,
+     "size": 0.7,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      6,
+      3,
+      7
+     ],
+     "b": [
+      14,
+      19,
+      13
+     ],
+     "from_u": 0.3,
+     "to_u": 1.0,
+     "size": 0.7,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.5,
+     "a": 0.6
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      7
+     ],
+     "r": 6,
+     "n": 40,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.5
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.6
+    },
+    {
+     "kind": "chime",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Ana, your tag is glowing!",
+   "hl": [
+    "tag",
+    "glowing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.2,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "cheer",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.2,
+      3.2,
+      5.2
+     ],
+     "r": 1.4,
+     "n": 14,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Do I still get ten thousand cookies?",
+   "hl": [
+    "ten",
+    "thousand",
+    "cookies"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "mayor",
+   "text": "One each, Zed. One each. Happy New Year!",
+   "hl": [
+    "One",
+    "Happy",
+    "New",
+    "Year"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mayor",
+     "ana",
+     "zed",
+     "wren"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.5,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 6,
+     "n": 34,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "KIND WISHES FLY HIGH",
+  "small": "A wish for someone else always rises.",
+  "tail_line": "Happy New Year, Name Tag Town!",
+  "tail": 2.6
+ }
+}
