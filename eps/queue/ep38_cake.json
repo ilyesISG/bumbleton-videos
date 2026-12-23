@@ -1,0 +1,1469 @@
+{
+ "id": "ep38_cake",
+ "title": "Three Bakers and the Too-Sweet Cake",
+ "style": "cine",
+ "bpm": 82,
+ "hook": {
+  "text": "TOO MUCH|SUGAR?!",
+  "secs": 2.6,
+  "hl": [
+   "MUCH",
+   "SUGAR"
+  ]
+ },
+ "cast": {
+  "gita": {
+   "name": "Gita",
+   "shirt": [
+    0.2,
+    0.62,
+    0.7
+   ],
+   "pants": [
+    0.9,
+    0.72,
+    0.3
+   ],
+   "hair": [
+    0.08,
+    0.06,
+    0.06
+   ],
+   "hairstyle": "long",
+   "skin": [
+    0.55,
+    0.38,
+    0.27
+   ],
+   "scarf": [
+    0.95,
+    0.45,
+    0.55
+   ],
+   "scale": 0.96
+  }
+ },
+ "voices": {
+  "gita": {
+   "voice": "af_nicole",
+   "speed": 1.0,
+   "pitch": 1.14
+  }
+ },
+ "end": {
+  "big": "TALK BEFORE YOU ADD",
+  "small": "Three friends, one cake, and a much better idea.",
+  "tail_line": "Next: Hattie's Hiccups in the Quiet Library",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "gita",
+   "text": "I only added one tiny spoon of sugar!",
+   "hl": [
+    "only",
+    "sugar"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "gita",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "gita",
+     "pos": [
+      -0.5,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "pink",
+     "glow": false
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.6,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.45,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Rewind. It was Golden Whisk Day. Gita's team had one big cake.",
+   "hl": [
+    "Rewind",
+    "Golden",
+    "Whisk",
+    "cake"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gita",
+     "leo",
+     "pip"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": false
+    },
+    {
+     "c": "gita",
+     "pos": [
+      -1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "pink",
+     "glow": false
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "bright",
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.6,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.95,
+      0.85
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    },
+    {
+     "kind": "chime",
+     "at": 1.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 5,
+     "n": 22,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Best cake by sunset wins the Golden Whisk!",
+   "hl": [
+    "Best",
+    "sunset",
+    "Golden",
+    "Whisk"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mayor",
+     "gita",
+     "leo",
+     "pip"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -4.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "gita",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      4.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.6,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.95,
+      0.85
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Three bakers, one bowl, and one rule. Take turns stirring.",
+   "hl": [
+    "Three",
+    "rule",
+    "turns"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gita",
+     "leo",
+     "pip"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "gita",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.6,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.95,
+      0.85
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 4,
+     "n": 14,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "gita",
+   "text": "My turn! Plain. I'll add a secret spoon of sugar.",
+   "hl": [
+    "plain",
+    "secret",
+    "sugar"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "gita",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "gita",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "point",
+     "emo": "determined"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy",
+     "to": [
+      -6.5,
+      6.2
+     ]
+    },
+    {
+     "c": "pip",
+     "pos": [
+      4.6,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy",
+     "to": [
+      6.5,
+      6.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.6,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.95,
+      0.85
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.6,
+      3.0,
+      5.2
+     ],
+     "r": 1.2,
+     "n": 10,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Plain! One sneaky spoon of sugar. Nobody will know!",
+   "hl": [
+    "Plain",
+    "sneak",
+    "sugar"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -0.5,
+      5.2
+     ],
+     "yaw": 178,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.6,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.45,
+      0.7
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.7
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.7,
+      3.0,
+      5.2
+     ],
+     "r": 1.2,
+     "n": 10,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Still plain? One more spoon of sugar! Whoosh!",
+   "hl": [
+    "plain",
+    "spoon",
+    "sugar"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 178,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "time": "dusk",
+   "mood": "calm",
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.6,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.45,
+      0.7
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.5,
+      3.0,
+      5.2
+     ],
+     "r": 1.2,
+     "n": 10,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Three bakers. Three secret spoons. One very sweet cake.",
+   "hl": [
+    "Three",
+    "secret",
+    "sweet"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gita",
+     "leo",
+     "pip"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "blue"
+    },
+    {
+     "c": "gita",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "pink"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      5.6,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.45,
+      0.7
+     ]
+    }
+   ],
+   "riser": 1.8,
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Judging time! The sun is touching the hill!",
+   "hl": [
+    "Judging",
+    "sun",
+    "hill"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mayor",
+     "leo",
+     "gita",
+     "pip"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -4.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "blue"
+    },
+    {
+     "c": "gita",
+     "pos": [
+      1.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "pink"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      4.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "white"
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "bright",
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0.0,
+      7.6
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.45,
+      0.7
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 5,
+     "n": 18,
+     "col": [
+      1.0,
+      0.7,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the Mayor took one big bite.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "bite"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -0.5,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.5
+    },
+    {
+     "kind": "gasp",
+     "at": 1.7
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 1.5,
+     "a": 0.3
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Sweet as a hundred lollipops! My teeth are dancing!",
+   "hl": [
+    "Sweet",
+    "hundred",
+    "dancing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 178,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.2,
+      3.2,
+      5.2
+     ],
+     "r": 1.5,
+     "n": 12,
+     "col": [
+      1.0,
+      0.5,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "who": "gita",
+   "text": "Who added all that sugar? I only added one!",
+   "hl": [
+    "Who",
+    "sugar",
+    "one"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "gita",
+     "pip"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "gita",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0.0,
+      8.4
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.45,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Um. Me too. One spoon. Maybe a big one.",
+   "hl": [
+    "Me",
+    "spoon"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -0.5,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Me three! Nobody said a word!",
+   "hl": [
+    "three",
+    "word"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Each had fixed it alone. And nobody had talked.",
+   "hl": [
+    "alone",
+    "talked"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "gita",
+     "pip"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "gita",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "time": "dusk",
+   "mood": "calm"
+  },
+  {
+   "who": "baker",
+   "text": "Don't toss it! Lemon cream and sour berries fix it.",
+   "hl": [
+    "toss",
+    "Lemon",
+    "sour",
+    "berries"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "baker",
+     "gita"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -3.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -6.4,
+      6.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "gita",
+     "pos": [
+      0.3,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "gita",
+   "text": "New rule! Taste together. Talk before you add!",
+   "hl": [
+    "Taste",
+    "together",
+    "Talk"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "gita",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "gita",
+     "pos": [
+      -0.3,
+      5.2
+     ],
+     "yaw": 178,
+     "anim": "cheer",
+     "emo": "determined"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.5,
+      3.4,
+      6
+     ],
+     "r": 2,
+     "n": 14,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Together they whipped lemon cream and added sour berries.",
+   "hl": [
+    "Together",
+    "lemon",
+    "berries"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "gita",
+     "pip",
+     "baker"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "gita",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      4.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0.0,
+      8.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      0.95,
+      0.9,
+      0.35
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.0,
+      3.4,
+      6
+     ],
+     "r": 6,
+     "n": 28,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Perfect! Sweet, sour and teamwork! The Golden Whisk goes to all three!",
+   "hl": [
+    "Perfect",
+    "teamwork",
+    "Golden",
+    "Whisk",
+    "three"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mayor",
+     "leo",
+     "gita",
+     "pip"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -4.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.8,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "gita",
+     "pos": [
+      1.2,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "pip",
+     "pos": [
+      4.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 6,
+     "n": 34,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      1.0,
+      3.4,
+      6
+     ],
+     "r": 5,
+     "n": 24,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Just then, a loud HIC! came from the library.",
+   "hl": [
+    "HIC",
+    "library"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "gita",
+     "leo",
+     "pip"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "gita",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.4
+    },
+    {
+     "kind": "gasp",
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}
