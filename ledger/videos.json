@@ -346,5 +346,20 @@
   "hook_type": "sound-first (HIC! in the first shot) + opens mid-problem with a ticking clock (Story Hour in ten minutes)",
   "hook": "HIC! HIC! QUIET LIBRARY; new lead Hattie (new character), Mia/Sam/Teacher secondary; twist at ~57% (Teacher's story needs a hiccup-frog sound), reveal ~95% (Hattie asks for help, tag glows orange); warm resolution + small joke (Teacher hiccups) + next-episode teaser",
   "next": "Next: The Book That Giggled Back (gentle, cozy mystery/funny tale in the library; the next episode must be this)"
+ },
+ {
+  "code": "ep40_giggle",
+  "title": "Page 7 Giggled Back... Who Is Hiding in the Book? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep40_giggle/ep40_giggle.mp4",
+  "vidiq_post_id": "77fc9864-ed81-45d8-a2ae-96f60d4c3da7",
+  "revision": "32dc1141-45e48c8f",
+  "planned_publish": "2027-01-01T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "cozy mystery-with-clues (rule of three clues: reads aloud, ink dot hops, smudge shaped like a tiny hand; payoff of ep39 teaser); moral: be gentle with shy friends, kind voices bring them out, and a story needs a friend to finish it",
+  "setting": "bedroom (night) > bank set dressed as the library Return Desk (day > dusk > night); no hall/bakery/town",
+  "hook_type": "surprising statement (Page seven giggled back) + opens mid-mystery in the bedroom at night, clues counted on screen",
+  "hook": "PAGE SEVEN GIGGLED BACK!; new lead Leo, Hattie back, Teacher cameo, Inky the page sprite new; twist at ~57% (closed book giggles by itself), choice: Leo flips pages fast and the giggle goes silent, Hattie says be gentle, Leo speaks kindly, tag glows pink; cliffhanger ending",
+  "next": "Next: The Giggle on Shelf Nine (gentle, cozy library tale; the next episode must be this; Inky helps; Shelf Nine must not be scary)"
  }
 ]
