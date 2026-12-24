@@ -331,5 +331,20 @@
   "hook_type": "character mistake line (Gita: I only added one tiny spoon of sugar!) opening mid-problem on the result, then Rewind",
   "hook": "TOO MUCH SUGAR?!; new lead Gita (new character), Leo/Pip as co-bakers, Baker as helper, Mayor as judge; rule-of-three secret spoons, twist at ~50% (Mayor's bite), reveal ~95% (Golden Whisk to all three, tags glow gold); warm resolution + next-episode teaser",
   "next": "Next: Hattie's Hiccups in the Quiet Library (funny mishap in the Academy library; sound-first hook HIC!)"
+ },
+ {
+  "code": "ep39_hiccup",
+  "title": "Shhh! Can Hattie Hide Her Hiccups in the Library? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep39_hiccup/ep39_hiccup.mp4",
+  "vidiq_post_id": "a84212bf-087e-4605-8877-076d3cf9c205",
+  "revision": "7d85df67-a0a9edf4",
+  "planned_publish": "2027-01-01T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "funny mishap + honesty/courage choice (payoff of ep38 teaser; rule of two failed cures, then hiding vs asking); moral: ask for help instead of hiding, and friends can turn a hiccup into a gift (the Hiccup Frog sound)",
+  "setting": "academy hall dressed as the Quiet Library (day > dusk > night as Story Hour runs); no town/bakery/bedroom",
+  "hook_type": "sound-first (HIC! in the first shot) + opens mid-problem with a ticking clock (Story Hour in ten minutes)",
+  "hook": "HIC! HIC! QUIET LIBRARY; new lead Hattie (new character), Mia/Sam/Teacher secondary; twist at ~57% (Teacher's story needs a hiccup-frog sound), reveal ~95% (Hattie asks for help, tag glows orange); warm resolution + small joke (Teacher hiccups) + next-episode teaser",
+  "next": "Next: The Book That Giggled Back (gentle, cozy mystery/funny tale in the library; the next episode must be this)"
  }
 ]
