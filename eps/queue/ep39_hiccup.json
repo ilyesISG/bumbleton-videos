@@ -1,0 +1,1069 @@
+{
+ "id": "ep39_hiccup",
+ "title": "Hattie's Hiccups in the Quiet Library",
+ "style": "cine",
+ "bpm": 80,
+ "hook": {
+  "text": "HIC! HIC!|QUIET LIBRARY",
+  "secs": 2.6,
+  "hl": [
+   "HIC",
+   "QUIET"
+  ]
+ },
+ "cast": {
+  "hattie": {
+   "name": "Hattie",
+   "shirt": [
+    0.95,
+    0.6,
+    0.25
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.35,
+    0.18,
+    0.08
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.78,
+    0.55,
+    0.4
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.3,
+    0.7,
+    0.55
+   ],
+   "scale": 0.95
+  }
+ },
+ "voices": {
+  "hattie": {
+   "voice": "af_jessica",
+   "speed": 1.0,
+   "pitch": 1.18
+  }
+ },
+ "end": {
+  "big": "ASK, DON'T HIDE",
+  "small": "Friends can turn a hiccup into a story.",
+  "tail_line": "Next: The Book That Giggled Back",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "hattie",
+   "text": "Hic! Oh no, not again!",
+   "hl": [
+    "Hic",
+    "again"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hattie",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.15
+    },
+    {
+     "kind": "gasp",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "This was the Quiet Library, where even whispers tiptoe.",
+   "hl": [
+    "Quiet",
+    "Library",
+    "tiptoe"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "sam",
+     "pos": [
+      4.6,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Story Hour began in ten minutes, and Hattie loved it.",
+   "hl": [
+    "ten",
+    "minutes",
+    "loved"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "hattie",
+     "mia"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      1.3,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.3,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 1.1
+    },
+    {
+     "kind": "tick",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Try a sip of water, Hattie!",
+   "hl": [
+    "sip",
+    "water"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": 16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Glug, glug, glug... HIC! Her cup squeaked like a tiny trumpet.",
+   "hl": [
+    "Glug",
+    "HIC",
+    "trumpet"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "hattie",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "hit",
+     "at": 1.6
+    },
+    {
+     "kind": "ding",
+     "at": 1.75
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Think of something boring, like socks!",
+   "hl": [
+    "boring",
+    "socks"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "She thought about socks. HIC! Two books tumbled off the shelf.",
+   "hl": [
+    "socks",
+    "HIC",
+    "tumbled"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mia",
+     "hattie",
+     "sam"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.6,
+     "amp": 0.5
+    }
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.5
+    },
+    {
+     "kind": "boom",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Footsteps! Hattie panicked and hid behind the tall bookshelf.",
+   "hl": [
+    "Footsteps",
+    "tall",
+    "hide"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "hattie",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "worry",
+     "to": [
+      -5.4,
+      8.2
+     ]
+    }
+   ],
+   "time": "day",
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    },
+    {
+     "kind": "step",
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Gather round, everyone! Story Hour begins!",
+   "hl": [
+    "Gather",
+    "Story",
+    "Hour"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "teacher",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "time": "dusk",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "I think I hear a tiny hic behind the shelf.",
+   "hl": [
+    "tiny",
+    "hic",
+    "shelf"
+   ],
+   "cam": {
+    "shot": "ots",
+    "on": [
+     "mia",
+     "sam"
+    ],
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.4,
+      5.0
+     ],
+     "yaw": 200,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.8,
+      5.6
+     ],
+     "yaw": 170,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "who": "hattie",
+   "text": "If I come out, everyone will say shhh.",
+   "hl": [
+    "everyone",
+    "shhh"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hattie",
+    "side": 22,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      -4.6,
+      7.4
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "sad"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the Teacher opened the big story book and gasped.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "gasped"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "teacher",
+     "mia",
+     "sam"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -2.8,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      3.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "tense",
+   "time": "dusk",
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.5
+    },
+    {
+     "kind": "riser",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Oh dear! The Hiccup Frog story needs a sound I can't make!",
+   "hl": [
+    "Hiccup",
+    "Frog",
+    "sound"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "teacher",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "From behind the shelf came a tiny, perfect frog hic.",
+   "hl": [
+    "tiny",
+    "perfect",
+    "frog",
+    "hic"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "teacher",
+     "mia",
+     "sam",
+     "hattie"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock",
+     "toward": "hattie"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      4.8,
+      7.6
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.5
+    },
+    {
+     "kind": "shimmer",
+     "at": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      4.8,
+      3.0,
+      7.6
+     ],
+     "r": 2.0,
+     "n": 14
+    }
+   ]
+  },
+  {
+   "who": "hattie",
+   "text": "I'm sorry I hid. Can my hiccups be your frog?",
+   "hl": [
+    "sorry",
+    "hiccups",
+    "frog"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hattie",
+    "side": 8,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Hattie, you never needed to hide. Come sit in the middle!",
+   "hl": [
+    "never",
+    "hide",
+    "middle"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "teacher",
+     "hattie"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -2.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      1.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The frog hopped, and Hattie went hic! The story came alive.",
+   "hl": [
+    "frog",
+    "hic",
+    "alive"
+   ],
+   "cam": {
+    "shot": "high",
+    "on": [
+     "teacher",
+     "mia",
+     "hattie",
+     "sam"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 1.0
+    },
+    {
+     "kind": "hit",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 5,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Ribbit... hic! Ribbit... hic! Best frog ever!",
+   "hl": [
+    "Ribbit",
+    "hic",
+    "Best"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Hattie asked for help instead of hiding, and her tag glowed orange.",
+   "hl": [
+    "asked",
+    "help",
+    "orange"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "hattie",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true,
+     "glow_at": 0.8
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.5,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    },
+    {
+     "kind": "chime",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.3,
+      5
+     ],
+     "r": 2.4,
+     "n": 24,
+     "col": [
+      1.0,
+      0.6,
+      0.2
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 1.3,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "What a lovely story. Now, who would like... hic! Oh dear, hic!",
+   "hl": [
+    "lovely",
+    "hic"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "teacher",
+     "mia",
+     "hattie",
+     "sam"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 2.0
+    },
+    {
+     "kind": "gasp",
+     "at": 2.4
+    }
+   ]
+  }
+ ]
+}
