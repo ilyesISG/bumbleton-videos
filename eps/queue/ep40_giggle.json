@@ -1,0 +1,1274 @@
+{
+ "id": "ep40_giggle",
+ "title": "The Book That Giggled Back",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "PAGE SEVEN|GIGGLED BACK!",
+  "secs": 2.6,
+  "hl": [
+   "PAGE",
+   "GIGGLED"
+  ]
+ },
+ "cast": {
+  "hattie": {
+   "name": "Hattie",
+   "shirt": [
+    0.95,
+    0.6,
+    0.25
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.35,
+    0.18,
+    0.08
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.78,
+    0.55,
+    0.4
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.3,
+    0.7,
+    0.55
+   ],
+   "scale": 0.95
+  },
+  "inky": {
+   "name": "Inky",
+   "shirt": [
+    0.2,
+    0.3,
+    0.85
+   ],
+   "pants": [
+    0.12,
+    0.16,
+    0.5
+   ],
+   "hair": [
+    0.15,
+    0.2,
+    0.6
+   ],
+   "hairstyle": "spiky",
+   "skin": [
+    0.75,
+    0.85,
+    1.0
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.25,
+    0.35,
+    0.9
+   ],
+   "scale": 0.5
+  }
+ },
+ "voices": {
+  "hattie": {
+   "voice": "af_jessica",
+   "speed": 1.0,
+   "pitch": 1.18
+  },
+  "inky": {
+   "voice": "af_nicole",
+   "speed": 1.02,
+   "pitch": 1.32
+  }
+ },
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "Who is giggling on Shelf Nine?",
+  "tail_line": "Next: The Giggle on Shelf Nine",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "leo",
+   "text": "Wait. Did this book just giggle at me?",
+   "hl": [
+    "book",
+    "giggle"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "white",
+     "glow": false,
+     "hold": "notebook"
+    }
+   ],
+   "set": "bedroom",
+   "time": "night",
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.15
+    },
+    {
+     "kind": "gasp",
+     "at": 0.9
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Page seven! The silly fox said... bonk!",
+   "hl": [
+    "seven",
+    "fox",
+    "bonk"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "leo",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy",
+     "hold": "notebook"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "hit",
+     "at": 2.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Tee-hee! The book giggled back.",
+   "hl": [
+    "Tee-hee",
+    "giggled",
+    "back"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "leo",
+    "move": "push",
+    "shake": {
+     "at": 0.6,
+     "amp": 0.3
+    }
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "hold": "notebook"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    },
+    {
+     "kind": "chime",
+     "at": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.0,
+      3.0,
+      5.0
+     ],
+     "r": 1.4,
+     "n": 12,
+     "col": [
+      0.35,
+      0.55,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Clue one: it giggles when Leo reads out loud.",
+   "hl": [
+    "Clue",
+    "one",
+    "loud"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "leo",
+    "side": -16,
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "hold": "notebook"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Clue two: a tiny ink dot hopped across the page.",
+   "hl": [
+    "Clue",
+    "two",
+    "ink",
+    "dot",
+    "hopped"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 20,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "hold": "notebook"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 1.2
+    },
+    {
+     "kind": "step",
+     "at": 1.7
+    },
+    {
+     "kind": "step",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -1.2,
+      2.6,
+      4.6
+     ],
+     "b": [
+      1.2,
+      2.9,
+      4.6
+     ],
+     "from_u": 0.35,
+     "to_u": 0.9,
+     "size": 0.3,
+     "col": [
+      0.35,
+      0.55,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Next morning, Leo ran to tell Hattie.",
+   "hl": [
+    "morning",
+    "ran",
+    "Hattie"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.8,
+      6.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      3.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "orange",
+     "glow": false
+    },
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      9.0
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy",
+     "to": [
+      0.0,
+      5.6
+     ]
+    }
+   ],
+   "set": "bank",
+   "time": "day",
+   "mood": "calm",
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    },
+    {
+     "kind": "step",
+     "at": 1.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Hattie, my book giggles back!",
+   "hl": [
+    "Hattie",
+    "giggles",
+    "back"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "hold": "notebook"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "hattie",
+   "text": "Hic! A giggling book? Ask Teacher!",
+   "hl": [
+    "Hic",
+    "giggling",
+    "Teacher"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hattie",
+    "side": 16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Page seven? It has a smudge nobody can read.",
+   "hl": [
+    "seven",
+    "smudge",
+    "nobody"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "teacher",
+     "leo",
+     "hattie"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -3.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      0.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "hold": "notebook"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Clue three: the smudge looked like a tiny hand.",
+   "hl": [
+    "Clue",
+    "three",
+    "smudge",
+    "tiny",
+    "hand"
+   ],
+   "cam": {
+    "shot": "high",
+    "on": [
+     "teacher",
+     "leo",
+     "hattie"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -3.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      0.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "hold": "notebook"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the closed book giggled all by itself!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "giggled",
+    "itself"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "teacher",
+     "leo",
+     "hattie"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.8,
+     "amp": 0.5
+    }
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -0.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      3.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "time": "dusk",
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.4
+    },
+    {
+     "kind": "gasp",
+     "at": 0.9
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.0,
+      3.2,
+      5.0
+     ],
+     "r": 2.2,
+     "n": 18,
+     "col": [
+      0.35,
+      0.55,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Leo flipped pages fast. The giggle went silent.",
+   "hl": [
+    "flipped",
+    "fast",
+    "silent"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry",
+     "hold": "notebook"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.7
+    },
+    {
+     "kind": "hit",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "hattie",
+   "text": "Gently, Leo. Shy friends come out for kind voices.",
+   "hl": [
+    "Gently",
+    "Shy",
+    "kind"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hattie",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Hello, little giggle. We're friends. Please come out.",
+   "hl": [
+    "Hello",
+    "friends",
+    "come"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 10,
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "hold": "notebook"
+    }
+   ],
+   "time": "dusk",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The smudge wiggled... and floated into the air!",
+   "hl": [
+    "smudge",
+    "wiggled",
+    "floated"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "teacher",
+     "leo",
+     "hattie",
+     "inky"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.8,
+      6.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      0.0,
+      4.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true,
+     "glow_at": 0.6
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.4,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    },
+    {
+     "kind": "chime",
+     "at": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.0,
+      2.4,
+      4.6
+     ],
+     "r": 2.0,
+     "n": 24,
+     "col": [
+      0.35,
+      0.55,
+      1.0
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 1.3,
+     "a": 0.45
+    }
+   ]
+  },
+  {
+   "who": "inky",
+   "text": "Hi! I'm Inky! Nobody ever read my page out loud!",
+   "hl": [
+    "Inky",
+    "Nobody",
+    "loud"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "inky",
+    "side": 8,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "inky",
+     "pos": [
+      0.0,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "inky",
+   "text": "I giggled because I needed a friend.",
+   "hl": [
+    "giggled",
+    "needed",
+    "friend"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "inky",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "inky",
+     "pos": [
+      0.0,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "hattie",
+   "text": "Then let's write your last line together!",
+   "hl": [
+    "write",
+    "last",
+    "together"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "hattie",
+     "inky"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -2.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      0.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      3.2,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They wrote: And everyone giggled back.",
+   "hl": [
+    "wrote",
+    "giggled",
+    "back"
+   ],
+   "cam": {
+    "shot": "high",
+    "on": [
+     "teacher",
+     "leo",
+     "hattie",
+     "inky"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.8
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.0,
+      3.4,
+      6.0
+     ],
+     "r": 5,
+     "n": 22,
+     "col": [
+      0.35,
+      0.55,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Leo chose a gentle voice, and his tag glowed pink.",
+   "hl": [
+    "gentle",
+    "tag",
+    "pink"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "leo",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "pink",
+     "glow": true,
+     "glow_at": 0.8
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.5,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    },
+    {
+     "kind": "chime",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.0,
+      3.3,
+      5.0
+     ],
+     "r": 2.4,
+     "n": 24,
+     "col": [
+      1.0,
+      0.55,
+      0.75
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 1.3,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "inky",
+   "text": "Psst! Shelf nine is giggling too!",
+   "hl": [
+    "Psst",
+    "Shelf",
+    "nine"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "hattie",
+     "inky"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -2.8,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      0.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      3.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    },
+    {
+     "kind": "gasp",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      9.0,
+      4.0,
+      9.0
+     ],
+     "r": 1.8,
+     "n": 16,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  }
+ ]
+}
