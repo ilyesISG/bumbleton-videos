@@ -1,0 +1,1315 @@
+{
+ "id": "ep41_shelf",
+ "title": "The Giggle on Shelf Nine",
+ "style": "cine",
+ "bpm": 74,
+ "hook": {
+  "text": "NINE BOOKS|EIGHT GIGGLES",
+  "secs": 2.6,
+  "hl": [
+   "NINE",
+   "EIGHT"
+  ]
+ },
+ "cast": {
+  "hattie": {
+   "name": "Hattie",
+   "shirt": [
+    0.95,
+    0.6,
+    0.25
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.35,
+    0.18,
+    0.08
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.78,
+    0.55,
+    0.4
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.3,
+    0.7,
+    0.55
+   ],
+   "scale": 0.95
+  },
+  "inky": {
+   "name": "Inky",
+   "shirt": [
+    0.2,
+    0.3,
+    0.85
+   ],
+   "pants": [
+    0.12,
+    0.16,
+    0.5
+   ],
+   "hair": [
+    0.15,
+    0.2,
+    0.6
+   ],
+   "hairstyle": "spiky",
+   "skin": [
+    0.75,
+    0.85,
+    1.0
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.25,
+    0.35,
+    0.9
+   ],
+   "scale": 0.5
+  },
+  "pom": {
+   "name": "Pom",
+   "shirt": [
+    0.35,
+    0.8,
+    0.4
+   ],
+   "pants": [
+    0.85,
+    0.7,
+    0.2
+   ],
+   "hair": [
+    0.9,
+    0.75,
+    0.3
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.95,
+    0.9,
+    0.7
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.8,
+    0.25
+   ],
+   "scale": 0.4
+  }
+ },
+ "voices": {
+  "hattie": {
+   "voice": "af_jessica",
+   "speed": 1.0,
+   "pitch": 1.18
+  },
+  "inky": {
+   "voice": "af_nicole",
+   "speed": 1.02,
+   "pitch": 1.32
+  },
+  "pom": {
+   "voice": "am_eric",
+   "speed": 1.02,
+   "pitch": 1.42
+  }
+ },
+ "end": {
+  "big": "SMALL VOICES MATTER",
+  "small": "Every giggle is a note in the song.",
+  "tail_line": "Happy reading, Name Tag Town!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Shelf Nine has nine books. But only eight giggles!",
+   "hl": [
+    "nine",
+    "eight"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "hattie",
+     "inky"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -2.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      0.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      3.2,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 24
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Story Hour starts at sunset. We need all nine!",
+   "hl": [
+    "sunset",
+    "nine"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "move": "push",
+    "side": -18
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "hattie",
+   "text": "Maybe the ninth book is shy, like Inky was.",
+   "hl": [
+    "shy",
+    "Inky"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hattie",
+    "move": "push",
+    "side": 16
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "inky",
+   "text": "I know that feeling. Let's go and find it!",
+   "hl": [
+    "know",
+    "find"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "inky",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "inky",
+     "pos": [
+      0.0,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "In the Reading Nook, eight books giggled a song.",
+   "hl": [
+    "Nook",
+    "song"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "hattie",
+     "inky"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -2.8,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      0.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      3.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.0
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 4.5,
+     "n": 22,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Do, re, mi, fa, sol, la, ti... silence.",
+   "hl": [
+    "silence"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "hattie",
+     "inky"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -2.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      0.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      2.8,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 1.3
+    },
+    {
+     "kind": "ding",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Hello?! Ninth book?! Where are you hiding?!",
+   "hl": [
+    "Hello",
+    "hiding"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "move": "push",
+    "side": 18
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "hit",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "who": "hattie",
+   "text": "A tiny giggle can't beat a big noise.",
+   "hl": [
+    "tiny",
+    "big"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hattie",
+    "move": "push",
+    "side": -16
+   },
+   "actors": [
+    {
+     "c": "hattie",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Everyone held still. Then they heard it. Eee-hee!",
+   "hl": [
+    "still",
+    "Eee-hee"
+   ],
+   "cam": {
+    "shot": "high",
+    "on": [
+     "leo",
+     "hattie",
+     "inky"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -2.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "smile"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      0.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "smile"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      3.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    },
+    {
+     "kind": "chime",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      5.5,
+      2.6,
+      8
+     ],
+     "r": 1.2,
+     "n": 14,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "inky",
+   "text": "Found you! I'm Inky. What's your name?",
+   "hl": [
+    "Found",
+    "name"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "inky",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "inky",
+     "pos": [
+      -0.6,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "pom",
+     "pos": [
+      1.4,
+      4.4
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    }
+   ],
+   "time": "dusk",
+   "mood": "calm"
+  },
+  {
+   "who": "pom",
+   "text": "I'm Pom. My giggle is too tiny.",
+   "hl": [
+    "Pom",
+    "tiny"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pom",
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "pom",
+     "pos": [
+      0.0,
+      4.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the sunset bell rang!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "bell"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "hattie",
+     "inky",
+     "pom"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.4,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      1.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "pom",
+     "pos": [
+      4.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.4
+    },
+    {
+     "kind": "ding",
+     "at": 1.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.45,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "pom",
+   "text": "I can't sing on stage! Everyone will stare!",
+   "hl": [
+    "can't",
+    "stare"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pom",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "pom",
+     "pos": [
+      0.0,
+      4.6
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "who": "inky",
+   "text": "I was tiny too. Giggle with me. Together!",
+   "hl": [
+    "tiny",
+    "together"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "inky",
+    "move": "push",
+    "side": -16
+   },
+   "actors": [
+    {
+     "c": "inky",
+     "pos": [
+      0.0,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.1,
+      4.8
+     ],
+     "r": 1.6,
+     "n": 14,
+     "col": [
+      0.35,
+      0.55,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "On stage, eight books giggled. Then the ninth note.",
+   "hl": [
+    "stage",
+    "ninth"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "hattie",
+     "inky",
+     "pom"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      -1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      1.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "pom",
+     "pos": [
+      3.2,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "set": "town",
+   "time": "night",
+   "mood": "magic",
+   "riser": 1.8,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 0.7
+    },
+    {
+     "kind": "chime",
+     "at": 1.1
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.6,
+      6
+     ],
+     "r": 5,
+     "n": 20,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Pom and Inky giggled together. The whole shelf lit up!",
+   "hl": [
+    "together",
+    "lit"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "inky",
+     "pom"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "inky",
+     "pos": [
+      -0.9,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "pom",
+     "pos": [
+      0.9,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "green",
+     "tag_to": "green",
+     "glow": true,
+     "glow_at": 0.8
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.5,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    },
+    {
+     "kind": "chime",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.0,
+      5
+     ],
+     "r": 2.4,
+     "n": 26,
+     "col": [
+      0.45,
+      0.95,
+      0.55
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 1.2,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Nine notes made one song. Golden light spelled: Nine friends, one song.",
+   "hl": [
+    "nine",
+    "song"
+   ],
+   "cam": {
+    "a": {
+     "eye": [
+      0,
+      1.4,
+      -2
+     ],
+     "tgt": [
+      0,
+      4,
+      5
+     ],
+     "fov": 56
+    },
+    "b": {
+     "eye": [
+      0,
+      1.4,
+      -2
+     ],
+     "tgt": [
+      0,
+      14,
+      9
+     ],
+     "fov": 58
+    }
+   },
+   "actors": [
+    {
+     "c": "inky",
+     "pos": [
+      -0.9,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "pom",
+     "pos": [
+      0.9,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.6
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.2,
+      5
+     ],
+     "b": [
+      0,
+      24,
+      9
+     ],
+     "from_u": 0.2,
+     "to_u": 0.9,
+     "size": 1.1,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.75,
+     "a": 0.6
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 5,
+     "n": 34,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "pom",
+   "text": "They heard me! My giggle isn't too tiny!",
+   "hl": [
+    "heard",
+    "tiny"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pom",
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "pom",
+     "pos": [
+      0.0,
+      4.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2.4,
+      4.6
+     ],
+     "r": 1.4,
+     "n": 16,
+     "col": [
+      0.45,
+      0.95,
+      0.55
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Inky shared the spotlight, and both tags glowed.",
+   "hl": [
+    "shared",
+    "glowed"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "inky",
+     "pom"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "inky",
+     "pos": [
+      -0.9,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "tag_to": "gold",
+     "tag_at": 0.5,
+     "glow": true
+    },
+    {
+     "c": "pom",
+     "pos": [
+      0.9,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.2
+     ],
+     "r": 2.4,
+     "n": 22,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Quiet, please! ...Tee-hee. Oh dear, I giggled too.",
+   "hl": [
+    "Quiet",
+    "giggled"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "teacher",
+     "leo",
+     "hattie",
+     "inky"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hattie",
+     "pos": [
+      1.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "inky",
+     "pos": [
+      3.8,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.9
+    }
+   ]
+  }
+ ]
+}
