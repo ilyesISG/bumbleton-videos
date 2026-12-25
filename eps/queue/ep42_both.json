@@ -1,0 +1,1056 @@
+{
+ "id": "ep42_both",
+ "title": "Kofi Said Yes Twice! Can He Keep Both Promises?",
+ "style": "cine",
+ "bpm": 72,
+ "hook": {
+  "text": "KOFI SAID YES|TO BOTH!",
+  "secs": 2.6,
+  "hl": [
+   "YES",
+   "BOTH"
+  ]
+ },
+ "cast": {
+  "kofi": {
+   "name": "Kofi",
+   "shirt": [
+    0.15,
+    0.65,
+    0.6
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.08,
+    0.06,
+    0.05
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.5,
+    0.34,
+    0.24
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.75,
+    0.2
+   ],
+   "scale": 1.0
+  },
+  "lia": {
+   "name": "Lia",
+   "shirt": [
+    0.85,
+    0.35,
+    0.55
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.45
+   ],
+   "hair": [
+    0.25,
+    0.15,
+    0.1
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.9,
+    0.72,
+    0.55
+   ],
+   "scarf": [
+    0.4,
+    0.7,
+    0.95
+   ],
+   "scale": 0.95
+  }
+ },
+ "voices": {
+  "kofi": {
+   "voice": "am_eric",
+   "speed": 0.98,
+   "pitch": 1.1
+  },
+  "lia": {
+   "voice": "af_nova",
+   "speed": 1.0,
+   "pitch": 1.15
+  }
+ },
+ "shots": [
+  {
+   "who": "kofi",
+   "text": "Uh-oh! I said yes to Lia AND yes to Sam!",
+   "hl": [
+    "Uh-oh",
+    "yes",
+    "AND"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "kofi",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry",
+     "tag": "orange",
+     "glow": true
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Kofi loved saying yes to everyone.",
+   "hl": [
+    "loved",
+    "yes"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "lia",
+     "kofi"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "lia",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true
+    },
+    {
+     "c": "kofi",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "orange",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 4.5,
+     "n": 22,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lia",
+   "text": "Kofi, will you help me paint the banner at sunset?",
+   "hl": [
+    "help",
+    "banner",
+    "sunset"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "lia",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lia",
+     "pos": [
+      -1.6,
+      5.4
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "kofi",
+   "text": "Of course! Yes!",
+   "hl": [
+    "Of",
+    "course",
+    "Yes"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "kofi",
+    "side": 12,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      1.4,
+      5.4
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Kofi, will you carry cocoa to the street at sunset?",
+   "hl": [
+    "carry",
+    "cocoa",
+    "sunset"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "sam",
+     "kofi"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      7.0,
+      6.0
+     ],
+     "to": [
+      3.4,
+      5.6
+     ],
+     "yaw": 190,
+     "anim": "walk",
+     "emo": "smile",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "kofi",
+     "pos": [
+      0.6,
+      5.6
+     ],
+     "yaw": 165,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "walk": true
+  },
+  {
+   "who": "kofi",
+   "text": "Um... yes!",
+   "hl": [
+    "Um",
+    "yes"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "kofi",
+    "side": -18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Same sunset. Two places. He would just run fast!",
+   "hl": [
+    "Same",
+    "Two",
+    "run"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "lia",
+     "kofi",
+     "sam"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lia",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "kofi",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "riser": 1.6,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 4.0,
+     "n": 16
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "First, cocoa. Slosh, slosh, down the street.",
+   "hl": [
+    "cocoa",
+    "Slosh"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kofi",
+     "sam"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      -3.0,
+      9.0
+     ],
+     "to": [
+      -0.4,
+      5.4
+     ],
+     "emo": "worry",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      2.0,
+      5.8
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "calm",
+   "clear": true,
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Kofi, where are you going? We just started!",
+   "hl": [
+    "where",
+    "going",
+    "started"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      1.6,
+      5.2
+     ],
+     "yaw": 190,
+     "anim": "point",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "lia",
+   "text": "You're late! The paint is drying!",
+   "hl": [
+    "late",
+    "drying"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "lia",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lia",
+     "pos": [
+      -0.8,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "set": "hall",
+   "time": "dusk",
+   "mood": "tense",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Back and forth he ran, faster and faster.",
+   "hl": [
+    "Back",
+    "forth",
+    "faster"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "kofi",
+     "lia"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lia",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "kofi",
+     "pos": [
+      4.0,
+      9.0
+     ],
+     "to": [
+      -1.0,
+      5.4
+     ],
+     "anim": "run",
+     "emo": "worry",
+     "tag": "orange",
+     "glow": true
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 1.0
+    },
+    {
+     "kind": "step",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the lamp bell rang. Both friends came to find him!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "bell"
+   ],
+   "cam": {
+    "shot": "establish",
+    "shake": {
+     "at": 1.0,
+     "amp": 0.4
+    }
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      0.0,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "orange",
+     "glow": true
+    },
+    {
+     "c": "lia",
+     "pos": [
+      -3.2,
+      7.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "sad",
+     "tag": "purple",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      3.2,
+      7.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "sad",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "tense",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 1.0
+    },
+    {
+     "kind": "chime",
+     "at": 0.2
+    },
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "lia",
+   "text": "Kofi, you promised me!",
+   "hl": [
+    "promised",
+    "me"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "lia",
+    "side": 16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lia",
+     "pos": [
+      -1.2,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "purple",
+     "glow": false
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "But you promised me, too!",
+   "hl": [
+    "promised",
+    "too"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      1.4,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "green",
+     "glow": false
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Kofi's tag flickered. Then he took a deep breath.",
+   "hl": [
+    "flickered",
+    "deep",
+    "breath"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "kofi",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry",
+     "tag": "orange",
+     "tag_to": "grey",
+     "tag_at": 0.5,
+     "glow": true
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "kofi",
+   "text": "I'm sorry. I can't do both. I should have told you.",
+   "hl": [
+    "sorry",
+    "can't",
+    "both"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "kofi",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined",
+     "tag": "grey",
+     "glow": false
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Thank you for telling us. Now we can help you!",
+   "hl": [
+    "Thank",
+    "telling",
+    "help"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "kofi",
+     "sam"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      -0.8,
+      5.4
+     ],
+     "yaw": 170,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "grey",
+     "glow": false
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.8,
+      5.4
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "who": "lia",
+   "text": "Idea! Hang the banner right above the cocoa cart!",
+   "hl": [
+    "Idea",
+    "banner",
+    "cocoa"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "lia",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lia",
+     "pos": [
+      -1.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true,
+     "glow_at": 0.3
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -1.0,
+      3.3,
+      5.2
+     ],
+     "r": 1.6,
+     "n": 16,
+     "col": [
+      0.8,
+      0.5,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Paint, pour, hang! Three friends, one team.",
+   "hl": [
+    "Paint",
+    "pour",
+    "team"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "lia",
+     "kofi",
+     "sam"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "lia",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "kofi",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.6,
+      6
+     ],
+     "r": 5.0,
+     "n": 30,
+     "col": [
+      1.0,
+      0.82,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The street glowed, and Kofi's honest tag shone bright blue.",
+   "hl": [
+    "street",
+    "glowed",
+    "blue"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "kofi",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true,
+     "glow_at": 0.6
+    }
+   ],
+   "mood": "magic",
+   "time": "night",
+   "riser": 2.0,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.9,
+     "a": 0.5
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.2
+     ],
+     "r": 2.4,
+     "n": 26,
+     "col": [
+      0.45,
+      0.7,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "kofi",
+   "text": "Next time I'll say it early, and say it kindly.",
+   "hl": [
+    "early",
+    "kindly"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "kofi",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "kofi",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.2
+     ],
+     "r": 1.8,
+     "n": 14,
+     "col": [
+      0.45,
+      0.7,
+      1.0
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "SAY IT EARLY. SAY IT KIND.",
+  "small": "It's okay to say: I can't do both.",
+  "tail_line": "Sweet dreams, Name Tag Town!",
+  "tail": 2.6
+ }
+}
