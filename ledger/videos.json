@@ -361,5 +361,20 @@
   "hook_type": "surprising statement (Page seven giggled back) + opens mid-mystery in the bedroom at night, clues counted on screen",
   "hook": "PAGE SEVEN GIGGLED BACK!; new lead Leo, Hattie back, Teacher cameo, Inky the page sprite new; twist at ~57% (closed book giggles by itself), choice: Leo flips pages fast and the giggle goes silent, Hattie says be gentle, Leo speaks kindly, tag glows pink; cliffhanger ending",
   "next": "Next: The Giggle on Shelf Nine (gentle, cozy library tale; the next episode must be this; Inky helps; Shelf Nine must not be scary)"
+ },
+ {
+  "code": "ep41_shelf",
+  "title": "Nine Books, Eight Giggles! Can Tiny Pom Find His Voice? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep41_shelf/ep41_shelf.mp4",
+  "vidiq_post_id": "c1e28b40-fa2d-49f5-95f0-ed159a88fc96",
+  "revision": "71a76135-c8c42a35",
+  "planned_publish": "2027-01-02T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "team puzzle / listen-and-find (payoff of ep40 teaser; nine books, one missing giggle, everyone holds still to hear it) + helper choice; moral: small voices matter, and sharing the spotlight helps a shy friend be brave",
+  "setting": "town (day) > bakery set dressed as the Reading Nook (day, dusk) > town (night, stage finale); no hall/bedroom/bank",
+  "hook_type": "countdown-style count (nine books, eight giggles) + ticking clock (Story Hour at sunset); opens mid-problem",
+  "hook": "NINE BOOKS EIGHT GIGGLES; new lead Inky (was cameo in ep40), Leo/Hattie/Teacher secondary, Pom new (tiny shy ninth-book sprite); twist at ~60% (sunset bell, Pom hides), Inky shares the spotlight, nine notes make one song, golden light reveal; warm resolution + small joke (Teacher giggles), no cliffhanger",
+  "next": "No teaser (standalone warm ending). Next episode is free choice: rotate away from library/books theme (e.g. a race, seasonal tale, helper-saves-the-day); use town/plaza/bakery/nightstreet sets and a lead other than Inky."
  }
 ]
