@@ -376,5 +376,20 @@
   "hook_type": "countdown-style count (nine books, eight giggles) + ticking clock (Story Hour at sunset); opens mid-problem",
   "hook": "NINE BOOKS EIGHT GIGGLES; new lead Inky (was cameo in ep40), Leo/Hattie/Teacher secondary, Pom new (tiny shy ninth-book sprite); twist at ~60% (sunset bell, Pom hides), Inky shares the spotlight, nine notes make one song, golden light reveal; warm resolution + small joke (Teacher giggles), no cliffhanger",
   "next": "No teaser (standalone warm ending). Next episode is free choice: rotate away from library/books theme (e.g. a race, seasonal tale, helper-saves-the-day); use town/plaza/bakery/nightstreet sets and a lead other than Inky."
+ },
+ {
+  "code": "ep42_both",
+  "title": "Kofi Promised Two Friends the Same Hour! What Now? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep42_both/ep42_both.mp4",
+  "vidiq_post_id": "3e6d8b47-112c-42cf-ba42-0fcea6bd192f",
+  "revision": "3a405031-b03599ac",
+  "planned_publish": "2027-01-02T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "friendship repair (Scout idea #2): Kofi promises two friends the same sunset, shuttles between them, then chooses to tell the truth; moral: say 'I can't do both' early and kindly, and friends can help you fix it together",
+  "setting": "academy hall dressed as the banner room (day, dusk) <> night street (night); no town/bakery/bedroom/bank",
+  "hook_type": "character mistake line first (Uh-oh! I said yes to Lia AND yes to Sam!) then back to the start; shuttle structure between two places",
+  "hook": "KOFI SAID YES TO BOTH; new lead Kofi (new character), Lia new, Sam back; twist at ~55% (lamp bell, both friends find him), reveal ~95% (tag glows blue); warm resolution, no joke, no teaser; actual video length 55 s",
+  "next": "(open) a new Name Tag Town story, standalone; rotate away from friendship-repair; avoid a teaser chain"
  }
 ]
