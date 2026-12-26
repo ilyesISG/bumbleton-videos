@@ -391,5 +391,20 @@
   "hook_type": "character mistake line first (Uh-oh! I said yes to Lia AND yes to Sam!) then back to the start; shuttle structure between two places",
   "hook": "KOFI SAID YES TO BOTH; new lead Kofi (new character), Lia new, Sam back; twist at ~55% (lamp bell, both friends find him), reveal ~95% (tag glows blue); warm resolution, no joke, no teaser; actual video length 55 s",
   "next": "(open) a new Name Tag Town story, standalone; rotate away from friendship-repair; avoid a teaser chain"
+ },
+ {
+  "code": "ep43_box",
+  "title": "Robot or Box? Bo's Gift Day Surprise! #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep43_box/ep43_box.mp4",
+  "vidiq_post_id": "ecfebf8c-8ef3-48d3-bf4c-62c0ec20e229",
+  "revision": "4aa923e3-60887ea9",
+  "planned_publish": "2027-01-03T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "seasonal Gift Day tale + funny mishap + helper choice (Scout idea #4): Bo's shiny robot Bleep runs out of battery after a THUMP-THUMP-CRASH, Mina and Wren tuck him into the big empty box; moral: imagination makes any gift better, and admitting 'I was wrong' lets you join the fun",
+  "setting": "bank set dressed as the Gift Day play hall (day, dusk) > bedroom (night); no town/bakery/hall/nightstreet",
+  "hook_type": "question first (Robot or box? Which one is more fun?) opening mid-debate; linear structure, twist at ~57% (Bleep crashes, battery empty), reveal at ~90% (Bo's tag glows, Bleep wakes)",
+  "hook": "ROBOT OR BOX? WHICH IS BETTER?; new lead Mina, new Bo + Bleep the toy robot, Wren back; ending = warm resolution + next-episode teaser; estimated video length 72 s",
+  "next": "Who Cleared Every Step? (Scout idea #1: gentle snowy-morning mystery-with-clues, Juno new + Mayor; must be ep44 per the 'Next:' teaser)"
  }
 ]
