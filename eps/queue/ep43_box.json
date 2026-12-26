@@ -1,0 +1,1277 @@
+{
+ "id": "ep43_box",
+ "title": "The Box Was Better",
+ "style": "cine",
+ "bpm": 82,
+ "hook": {
+  "text": "ROBOT OR BOX?|WHICH IS BETTER?",
+  "secs": 2.6,
+  "hl": [
+   "ROBOT",
+   "BOX"
+  ]
+ },
+ "cast": {
+  "mina": {
+   "name": "Mina",
+   "shirt": [
+    0.95,
+    0.45,
+    0.6
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.55
+   ],
+   "hair": [
+    0.1,
+    0.07,
+    0.06
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.62,
+    0.43,
+    0.3
+   ],
+   "scarf": [
+    1.0,
+    0.85,
+    0.3
+   ],
+   "scale": 0.97
+  },
+  "bo": {
+   "name": "Bo",
+   "shirt": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.35
+   ],
+   "hair": [
+    0.55,
+    0.3,
+    0.12
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.95,
+    0.78,
+    0.6
+   ],
+   "hat": "cap",
+   "hatcol": [
+    0.9,
+    0.35,
+    0.25
+   ],
+   "scale": 0.95
+  },
+  "bleep": {
+   "name": "Bleep",
+   "shirt": [
+    0.72,
+    0.76,
+    0.84
+   ],
+   "pants": [
+    0.45,
+    0.5,
+    0.58
+   ],
+   "hair": [
+    0.7,
+    0.72,
+    0.78
+   ],
+   "hairstyle": "spiky",
+   "skin": [
+    0.68,
+    0.74,
+    0.82
+   ],
+   "accent": [
+    0.4,
+    0.9,
+    1.0
+   ],
+   "scale": 0.85
+  }
+ },
+ "voices": {
+  "mina": {
+   "voice": "af_nicole",
+   "speed": 1.02,
+   "pitch": 1.08
+  },
+  "bo": {
+   "voice": "am_echo",
+   "speed": 1.0,
+   "pitch": 1.22
+  },
+  "bleep": {
+   "voice": "am_onyx",
+   "speed": 0.88,
+   "pitch": 0.8
+  }
+ },
+ "end": {
+  "big": "IMAGINATION IS THE BEST GIFT",
+  "small": "A box, a blanket, and a friend can be a rocket.",
+  "tail_line": "Next: Who Cleared Every Step?",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "mina",
+   "text": "Robot or box? Which one is more fun?",
+   "hl": [
+    "Robot",
+    "box",
+    "fun"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mina",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mina",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile",
+     "tag": "pink",
+     "glow": true
+    }
+   ],
+   "set": "bank",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "On Gift Day, Bo got the shiniest robot in town.",
+   "hl": [
+    "Gift Day",
+    "shiniest",
+    "robot"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mina",
+     "bo",
+     "bleep",
+     "wren"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mina",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "pink",
+     "glow": true
+    },
+    {
+     "c": "bo",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": false
+    },
+    {
+     "c": "bleep",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 26,
+     "col": [
+      0.6,
+      0.9,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "bo",
+   "text": "Meet Bleep! He walks, he dances, he flashes!",
+   "hl": [
+    "Bleep",
+    "walks",
+    "dances"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bo",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -0.8,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": false
+    }
+   ]
+  },
+  {
+   "who": "bleep",
+   "text": "Beep boop! Hello, friends!",
+   "hl": [
+    "Beep",
+    "boop",
+    "friends"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bleep",
+    "side": 12,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "bleep",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Press one button, he marched. Press another, he danced.",
+   "hl": [
+    "marched",
+    "danced"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "bo",
+     "bleep"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -2.2,
+      5.4
+     ],
+     "yaw": 170,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "bleep",
+     "pos": [
+      1.8,
+      5.4
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.6
+    },
+    {
+     "kind": "step",
+     "at": 1.1
+    },
+    {
+     "kind": "ding",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.8,
+      3.2,
+      5.4
+     ],
+     "r": 2.2,
+     "n": 16,
+     "col": [
+      0.5,
+      0.9,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But soon, Bo sighed. Bleep only did what the buttons said.",
+   "hl": [
+    "sighed",
+    "buttons"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "bo",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -0.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "bleep",
+     "pos": [
+      2.6,
+      5.8
+     ],
+     "yaw": 200,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "time": "dusk",
+   "mood": "calm"
+  },
+  {
+   "who": "bo",
+   "text": "Bleep is fun... but I know every trick now.",
+   "hl": [
+    "fun",
+    "every",
+    "trick"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bo",
+    "side": 18,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Meanwhile, Mina and Wren found the big empty box.",
+   "hl": [
+    "Meanwhile",
+    "empty",
+    "box"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mina",
+     "wren",
+     "bo",
+     "bleep"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -5.4,
+      6.4
+     ],
+     "yaw": 170,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "mina",
+     "pos": [
+      -1.8,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "bleep",
+     "pos": [
+      5.0,
+      6.4
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Three, two, one... blast off to the moon!",
+   "hl": [
+    "blast",
+    "moon"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "wren",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "riser": 1.5,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.4,
+      3.4,
+      5.2
+     ],
+     "r": 3,
+     "n": 22,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "mina",
+   "text": "Come on, Bo! Every rocket needs a crew!",
+   "hl": [
+    "Bo",
+    "rocket",
+    "crew"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mina",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mina",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "bo",
+   "text": "No thanks! A robot is special. A box is just a box!",
+   "hl": [
+    "robot",
+    "special",
+    "just"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bo",
+    "side": 14,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "A box can be a rocket, a boat, or a castle!",
+   "hl": [
+    "rocket",
+    "boat",
+    "castle"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But then Bleep marched too fast. THUMP, THUMP, CRASH!",
+   "hl": [
+    "But then",
+    "THUMP",
+    "CRASH"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "bo",
+     "bleep",
+     "mina",
+     "wren"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 2.0,
+     "amp": 0.5
+    }
+   },
+   "actors": [
+    {
+     "c": "mina",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "bo",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "bleep",
+     "pos": [
+      4.8,
+      9.0
+     ],
+     "to": [
+      1.6,
+      5.4
+     ],
+     "yaw": 190,
+     "anim": "run",
+     "emo": "shock"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "walk": true,
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.5
+    },
+    {
+     "kind": "step",
+     "at": 1.0
+    },
+    {
+     "kind": "hit",
+     "at": 1.9
+    },
+    {
+     "kind": "boom",
+     "at": 2.1
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 2.0,
+     "a": 0.4
+    }
+   ]
+  },
+  {
+   "who": "bo",
+   "text": "Bleep? Bleep! Why did you stop?",
+   "hl": [
+    "Bleep",
+    "stop"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bo",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "His battery was empty. The shiny robot could not move.",
+   "hl": [
+    "battery",
+    "empty",
+    "not move"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "bleep",
+     "bo"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -1.8,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    },
+    {
+     "c": "bleep",
+     "pos": [
+      1.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "grey",
+     "glow": false
+    }
+   ]
+  },
+  {
+   "who": "mina",
+   "text": "Don't worry, Bo! Bleep can ride in our rocket!",
+   "hl": [
+    "worry",
+    "ride",
+    "rocket"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mina",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mina",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That night, they tucked Bleep into the box with a blanket.",
+   "hl": [
+    "night",
+    "tucked",
+    "blanket"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mina",
+     "wren",
+     "bo",
+     "bleep"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mina",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "pink",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "bo",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "cyan",
+     "glow": false
+    },
+    {
+     "c": "bleep",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "grey",
+     "glow": false
+    }
+   ],
+   "set": "bedroom",
+   "time": "night",
+   "mood": "magic",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.6,
+      6
+     ],
+     "r": 5,
+     "n": 18,
+     "col": [
+      0.7,
+      0.8,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "bo",
+   "text": "I was wrong. A box can be anything. Can I be captain?",
+   "hl": [
+    "wrong",
+    "anything",
+    "captain"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bo",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Yes! Captain Bo, fly us past the moon!",
+   "hl": [
+    "Yes",
+    "Captain",
+    "moon"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "wren",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "riser": 1.6,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0.4,
+      3.4,
+      5.2
+     ],
+     "r": 3,
+     "n": 22,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "mina",
+   "text": "Look! The stars are following our rocket!",
+   "hl": [
+    "Look",
+    "stars",
+    "rocket"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mina",
+     "bo"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mina",
+     "pos": [
+      -1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "bo",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.5,
+      6
+     ],
+     "r": 6,
+     "n": 34,
+     "col": [
+      1.0,
+      0.95,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Bo's tag began to glow. And Bleep's eyes blinked back on!",
+   "hl": [
+    "tag",
+    "glow",
+    "blinked"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "bo",
+     "bleep"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "bo",
+     "pos": [
+      -1.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "shock",
+     "tag": "cyan",
+     "glow": true,
+     "glow_at": 0.8
+    },
+    {
+     "c": "bleep",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock",
+     "tag": "grey",
+     "tag_to": "gold",
+     "tag_at": 1.8,
+     "glow": true,
+     "glow_at": 1.8
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.8,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.9
+    },
+    {
+     "kind": "ding",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.3
+     ],
+     "r": 3.5,
+     "n": 30,
+     "col": [
+      0.5,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 1.8,
+     "a": 0.35
+    }
+   ]
+  },
+  {
+   "who": "bleep",
+   "text": "Beep boop! Best. Box. Ever!",
+   "hl": [
+    "Beep",
+    "Best",
+    "Box"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bleep",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "bleep",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But by morning, every step in town was cleared. Who did it?",
+   "hl": [
+    "morning",
+    "cleared",
+    "Who"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mina",
+     "wren",
+     "bo",
+     "bleep"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mina",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "bo",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "bleep",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "wind",
+     "at": 0.1
+    },
+    {
+     "kind": "chime",
+     "at": 2.3
+    }
+   ]
+  }
+ ]
+}
