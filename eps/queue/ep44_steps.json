@@ -1,0 +1,1011 @@
+{
+ "id": "ep44_steps",
+ "title": "Who Cleared Every Step?",
+ "style": "cine",
+ "bpm": 74,
+ "hook": {
+  "text": "SCRAPE, SCRAPE,|SCRAPE...",
+  "secs": 2.6,
+  "hl": [
+   "SCRAPE"
+  ]
+ },
+ "cast": {
+  "juno": {
+   "name": "Juno",
+   "shirt": [
+    0.15,
+    0.72,
+    0.68
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.45
+   ],
+   "hair": [
+    0.1,
+    0.08,
+    0.08
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.78,
+    0.55,
+    0.4
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    1.0,
+    0.55,
+    0.2
+   ],
+   "scarf": [
+    1.0,
+    0.85,
+    0.3
+   ],
+   "scale": 0.96
+  }
+ },
+ "voices": {
+  "juno": {
+   "voice": "af_nova",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ },
+ "end": {
+  "big": "KIND DEEDS NEED NO APPLAUSE",
+  "small": "The best thank-you is a helping hand.",
+  "tail_line": "Happy snow day, Name Tag Town!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Scrape, scrape, scrape! Someone was busy in the snow.",
+   "hl": [
+    "Scrape",
+    "busy",
+    "snow"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "pull"
+   },
+   "actors": [],
+   "set": "town",
+   "time": "night",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "scratch",
+     "at": 0.2
+    },
+    {
+     "kind": "scratch",
+     "at": 0.8
+    },
+    {
+     "kind": "scratch",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      8
+     ],
+     "r": 9,
+     "n": 40,
+     "col": [
+      0.9,
+      0.95,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "At sunrise, Name Tag Town woke up under deep snow.",
+   "hl": [
+    "sunrise",
+    "snow"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "juno",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -1.8,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": false
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.8,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "purple",
+     "glow": false
+    }
+   ],
+   "time": "dusk",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 6,
+     "n": 30,
+     "col": [
+      1.0,
+      0.9,
+      0.85
+     ]
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Wow! Look! Every single step is already cleared!",
+   "hl": [
+    "Every",
+    "cleared"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock"
+    }
+   ],
+   "time": "day",
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The school steps. The bakery steps. Even the Mayor's!",
+   "hl": [
+    "school",
+    "bakery",
+    "Mayor's"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mayor",
+     "baker",
+     "juno",
+     "zed"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      -1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "juno",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.1
+    },
+    {
+     "kind": "chime",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "A mystery! The parade is at noon. Who did this?",
+   "hl": [
+    "mystery",
+    "noon"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "I'll find out! A good detective follows the clues.",
+   "hl": [
+    "find",
+    "clues"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Clue one: small boot prints, shaped like stars.",
+   "hl": [
+    "Clue one",
+    "stars"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "juno",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.5
+    },
+    {
+     "kind": "step",
+     "at": 1.0
+    },
+    {
+     "kind": "step",
+     "at": 1.5
+    },
+    {
+     "kind": "ding",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      0.5,
+      5
+     ],
+     "r": 1.6,
+     "n": 18,
+     "col": [
+      1.0,
+      1.0,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Star prints? Hmm. I only built a snow ramp last night.",
+   "hl": [
+    "Star",
+    "ramp"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 200,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "I baked from four. My steps were already clean!",
+   "hl": [
+    "four",
+    "clean"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "warm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Clue two: a tiny heart pressed beside every step.",
+   "hl": [
+    "Clue two",
+    "heart"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "juno",
+     "baker"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -1.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      1.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "ding",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      2,
+      5.4
+     ],
+     "r": 2.5,
+     "n": 18,
+     "col": [
+      1.0,
+      0.7,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But then Juno saw Zed's steps. They were still buried!",
+   "hl": [
+    "But then",
+    "buried"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "juno",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.3
+    },
+    {
+     "kind": "hit",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "All steps are clear but Zed's. And his boots have stars!",
+   "hl": [
+    "clear",
+    "Zed's",
+    "stars"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Okay, it was me! I only wanted everyone to walk safely.",
+   "hl": [
+    "me",
+    "safely"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "smile",
+     "tag": "purple",
+     "glow": false
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Wonderful! A golden medal and a very long speech!",
+   "hl": [
+    "golden",
+    "speech"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "No applause, please! A thank-you is plenty.",
+   "hl": [
+    "applause",
+    "thank-you"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Then let's thank him quietly. Let's clear his steps together!",
+   "hl": [
+    "quiet",
+    "together"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "juno",
+     "baker",
+     "zed",
+     "mayor"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      -1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Scrape, scrape, scrape! Soon Zed's steps were clear, too.",
+   "hl": [
+    "Scrape",
+    "Zed's"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "juno",
+     "baker",
+     "zed",
+     "mayor"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      -1.5,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "scratch",
+     "at": 0.2
+    },
+    {
+     "kind": "scratch",
+     "at": 0.8
+    },
+    {
+     "kind": "scratch",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      5.6
+     ],
+     "r": 5,
+     "n": 30,
+     "col": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Three quiet cheers, then. Hooray... hooray... hooray.",
+   "hl": [
+    "quiet",
+    "Hooray"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    },
+    {
+     "kind": "chime",
+     "at": 1.4
+    },
+    {
+     "kind": "chime",
+     "at": 2.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That night, warm lamps glowed on every step in town.",
+   "hl": [
+    "night",
+    "lamps",
+    "every"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.6,
+      6.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      -1.6,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "purple",
+     "tag_to": "orange",
+     "tag_at": 1.4,
+     "glow": true,
+     "glow_at": 1.4
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.5,
+      3.4,
+      6.2
+     ],
+     "r": 1.8,
+     "n": 16,
+     "col": [
+      1.0,
+      0.8,
+      0.5
+     ]
+    }
+   ]
+  }
+ ]
+}
