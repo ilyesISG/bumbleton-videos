@@ -406,5 +406,20 @@
   "hook_type": "question first (Robot or box? Which one is more fun?) opening mid-debate; linear structure, twist at ~57% (Bleep crashes, battery empty), reveal at ~90% (Bo's tag glows, Bleep wakes)",
   "hook": "ROBOT OR BOX? WHICH IS BETTER?; new lead Mina, new Bo + Bleep the toy robot, Wren back; ending = warm resolution + next-episode teaser; estimated video length 72 s",
   "next": "Who Cleared Every Step? (Scout idea #1: gentle snowy-morning mystery-with-clues, Juno new + Mayor; must be ep44 per the 'Next:' teaser)"
+ },
+ {
+  "code": "ep44_steps",
+  "title": "Every Step Was Cleared Before Sunrise! Juno Follows the Clues #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep44_steps/ep44_steps.mp4",
+  "vidiq_post_id": "ff1e9eb2-a891-4709-bbf6-fd4efc5c0a7c",
+  "revision": "c0f8847e-f7ec7b1a",
+  "planned_publish": "2027-01-03T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "cozy mystery-with-clues payoff of ep43's 'Next: Who Cleared Every Step?' teaser (only two clues, not rule of three; the deduction is that the one buried step belongs to the helper); moral: kind deeds need no applause, and the best thank-you is a helping hand",
+  "setting": "town (night > sunrise > day) with one bakery-interior shot, ending on town at night with lamps lit; no hall/bedroom/bank/nightstreet",
+  "hook_type": "sound-first (scrape, scrape, scrape in the dark, no character on screen) opening on the night-before, then sunrise discovery",
+  "hook": "SCRAPE, SCRAPE, SCRAPE...; new lead Juno, Zed (suspect and secret helper), Baker, Mayor secondary; twist at ~55% (Zed's steps still buried), confession ~70%; ending = warm resolution + small joke (Mayor's three quiet cheers) and a soft orange tag glow on Zed, no next-episode teaser; video length 64.5 s",
+  "next": "free choice for ep45 (no teaser chain); Scout evening ideas: little train station (Rudy), New Year promises on the frozen pond (Rue), jigsaw with a hole (Nell), wrong fence (Bram), postcard (Dara)"
  }
 ]
