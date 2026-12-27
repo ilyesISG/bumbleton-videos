@@ -436,5 +436,20 @@
   "hook": "ONE POSTCARD FLEW AWAY!; new lead Rafa (new character), Pearl the post lady new, Pip back as the helper; twist at ~70% (something white flaps on the tallest lamp), reveal at ~95% (Rafa's tag glows red); warm resolution + closing question to viewers (Who will you write to today?), no teaser; video length 64 s",
   "hook_type": "surprising statement (One postcard flew away!) with a structure that opens on the ending image (glowing window) and loops back to it at the end, plus a sunset ticking clock",
   "next": "(open) a new Name Tag Town story, standalone; rotate away from lost-and-found and from Pip as helper; Scout ideas left: Sled Race (Otto, Snowy Hill), Ten Minutes to Midnight (Maple, clock tower), Bo's Hiccup Story Hour, Sparkle Mittens (Tilly) - avoid a mystery right after ep44"
+ },
+ {
+  "code": "ep46_wind",
+  "title": "Which Way Is the Wind Going? Four Friends, Four Letters #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep46_wind/ep46_wind.mp4",
+  "vidiq_post_id": "6be3d6cf-c786-45f1-b1cd-4ac096680d38",
+  "revision": "efe9ebdc-fcd2a428",
+  "planned_publish": "2027-01-04T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "team puzzle (four friends each find one lost wind-arrow letter N/E/S/W, then use the sunset in the west to place them) + friendship/patience choice (Tavi stops guessing and listens); moral: look, listen and think together before you guess",
+  "setting": "bank set dressed as the Weather Tower (day > dusk) > town (day > dusk) > bank/tower (dusk) > town (night, lantern kites); no hall/bakery/bedroom/nightstreet",
+  "hook": "WHICH WAY IS THE WIND GOING?; Wren is the lead (Rafa was last), Tavi is new (impatient kite kid), Ana and Leo back; linear structure with the twist at ~30% (a gust scatters the four letters), reveal at ~95% (Tavi's tag glows gold); warm resolution + small joke (toward dinner, I smell soup), no teaser; video length 68 s",
+  "hook_type": "question (Which way is the wind going?) opening on the normal world, linear structure, sunset ticking clock from the middle",
+  "next": "(open) a new Name Tag Town story, standalone; rotate away from team puzzle and from a Weather Tower/bank set; Scout ideas left: The Slowest Race in Town (Tavi/Market Square), Drip Drip SPLASH Umbrella Chain (Ines, rainy lane), 3-2-1 Lights Out on the Town Tree (Teo, Town Green, around 6 Jan), Yuki's Scarf Went Over Her Eyes (funny mishap); vary title shape and keep twists away from ~55%"
  }
 ]
