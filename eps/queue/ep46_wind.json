@@ -1,0 +1,1291 @@
+{
+ "id": "ep46_wind",
+ "title": "Which Way Is the Wind Going?",
+ "style": "cine",
+ "bpm": 80,
+ "hook": {
+  "text": "WHICH WAY IS|THE WIND GOING?",
+  "secs": 2.6,
+  "hl": [
+   "WHICH",
+   "WIND"
+  ]
+ },
+ "cast": {
+  "tavi": {
+   "name": "Tavi",
+   "shirt": [
+    0.95,
+    0.55,
+    0.2
+   ],
+   "pants": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.55,
+    0.38,
+    0.27
+   ],
+   "hat": "cap",
+   "hatcol": [
+    0.2,
+    0.7,
+    0.8
+   ],
+   "scale": 0.95
+  }
+ },
+ "voices": {
+  "tavi": {
+   "voice": "am_eric",
+   "speed": 1.04,
+   "pitch": 1.24
+  }
+ },
+ "end": {
+  "big": "TOGETHER WE FIND THE WAY",
+  "small": "Look, listen and think before you guess.",
+  "tail_line": "See you tomorrow in Name Tag Town!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "wren",
+   "text": "Which way is the wind going?",
+   "hl": [
+    "Which",
+    "wind"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry",
+     "tag": "cyan",
+     "glow": true
+    }
+   ],
+   "set": "bank",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    },
+    {
+     "kind": "ding",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "On Kite Day, Wren looks after the wind arrow on top of the Weather Tower.",
+   "hl": [
+    "Kite Day",
+    "wind arrow",
+    "Weather Tower"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "wren",
+     "ana",
+     "leo",
+     "tavi"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "tavi",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 24
+    }
+   ]
+  },
+  {
+   "who": "tavi",
+   "text": "My kite is ready! Let us run and fly it right now!",
+   "hl": [
+    "kite",
+    "ready",
+    "now"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tavi",
+    "side": -16,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tavi",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Wait, Tavi. The wind arrow always shows us the way first.",
+   "hl": [
+    "Wait",
+    "arrow",
+    "way"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": -12,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "It had four shiny brass letters. N, E, S and W.",
+   "hl": [
+    "four",
+    "N",
+    "E",
+    "S",
+    "W"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "wren",
+     "ana",
+     "leo",
+     "tavi"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -4.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "tavi",
+     "pos": [
+      4.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.6
+    },
+    {
+     "kind": "ding",
+     "at": 1.1
+    },
+    {
+     "kind": "ding",
+     "at": 1.6
+    },
+    {
+     "kind": "ding",
+     "at": 2.1
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      9
+     ],
+     "r": 4,
+     "n": 20,
+     "col": [
+      1.0,
+      0.85,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, a giant gust blew through the window!",
+   "hl": [
+    "BUT THEN",
+    "gust"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "wren",
+     "ana",
+     "leo",
+     "tavi"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.6,
+     "amp": 0.6
+    }
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "tavi",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 1.0
+    },
+    {
+     "kind": "boom",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 1.6,
+     "a": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Whoosh! All four letters flew away and scattered over the town.",
+   "hl": [
+    "Whoosh",
+    "scattered",
+    "town"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "wren",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -5,
+      5,
+      6
+     ],
+     "r": 2,
+     "n": 14,
+     "col": [
+      1.0,
+      0.85,
+      0.3
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      5,
+      5,
+      6
+     ],
+     "r": 2,
+     "n": 14,
+     "col": [
+      1.0,
+      0.85,
+      0.3
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      8
+     ],
+     "r": 3,
+     "n": 14,
+     "col": [
+      1.0,
+      0.85,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "who": "tavi",
+   "text": "Oh no! I will just guess which way is north!",
+   "hl": [
+    "Oh no",
+    "guess",
+    "north"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tavi",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tavi",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "No guessing. Let us each find one letter, then think together.",
+   "hl": [
+    "No guessing",
+    "each",
+    "together"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "ana",
+   "text": "I found the N! It was hiding in a flower pot!",
+   "hl": [
+    "N",
+    "flower pot"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0.2,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5
+     ],
+     "r": 1.6,
+     "n": 14,
+     "col": [
+      0.5,
+      0.95,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "And I found the E, sitting on the fountain!",
+   "hl": [
+    "E",
+    "fountain"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.2,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5
+     ],
+     "r": 1.6,
+     "n": 14,
+     "col": [
+      0.5,
+      0.7,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "tavi",
+   "text": "I found the S! It was stuck to my kite string!",
+   "hl": [
+    "S",
+    "kite string"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "tavi",
+     "leo"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "tavi",
+     "pos": [
+      -1.3,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "ding",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Wren spotted the W on a lamp post. Four letters! But the sun was sinking.",
+   "hl": [
+    "W",
+    "lamp post",
+    "sinking"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "wren",
+     "ana",
+     "leo",
+     "tavi"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "tavi",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "riser",
+     "at": 1.5
+    }
+   ],
+   "riser": 1.8
+  },
+  {
+   "who": "tavi",
+   "text": "Easy! Stick them on in a row! N, E, S, W!",
+   "hl": [
+    "Easy",
+    "row"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tavi",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tavi",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Wait. Look at the sun. It sets in the west!",
+   "hl": [
+    "Look",
+    "sun",
+    "west"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "wren",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock",
+     "tag": "cyan",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2,
+     "n": 16,
+     "col": [
+      1.0,
+      0.7,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Facing the sunset, north is on our right!",
+   "hl": [
+    "sunset",
+    "north",
+    "right"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0.2,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Then south is on our left. And east is behind us!",
+   "hl": [
+    "south",
+    "left",
+    "east",
+    "behind"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "ana",
+     "wren"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -0.4,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -3.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      2.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "tavi",
+   "text": "I almost guessed. Looking and listening works better!",
+   "hl": [
+    "guessed",
+    "Looking",
+    "listening"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tavi",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tavi",
+     "pos": [
+      0.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "narrator",
+   "text": "Click, click, click, click! Four letters locked in place.",
+   "hl": [
+    "Click",
+    "locked"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "wren",
+     "ana",
+     "leo",
+     "tavi"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "tavi",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "bank",
+   "time": "dusk",
+   "clear": true,
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.4
+    },
+    {
+     "kind": "ding",
+     "at": 0.9
+    },
+    {
+     "kind": "ding",
+     "at": 1.4
+    },
+    {
+     "kind": "ding",
+     "at": 1.9
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      9
+     ],
+     "r": 4,
+     "n": 26,
+     "col": [
+      1.0,
+      0.85,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Tavi's tag glowed gold. Each friend held one letter, and together they found the way.",
+   "hl": [
+    "tag",
+    "gold",
+    "together",
+    "way"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "tavi",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tavi",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true,
+     "glow_at": 0.5
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 2.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 3,
+     "n": 30,
+     "col": [
+      1.0,
+      0.85,
+      0.3
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.5,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "tavi",
+   "text": "So which way is the wind going now? Toward dinner! I smell soup!",
+   "hl": [
+    "wind",
+    "dinner",
+    "soup"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "tavi",
+     "wren",
+     "ana",
+     "leo"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "tavi",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "town",
+   "time": "night",
+   "clear": true,
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "ding",
+     "at": 2.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      8,
+      10
+     ],
+     "r": 6,
+     "n": 40,
+     "col": [
+      1.0,
+      0.8,
+      0.4
+     ]
+    }
+   ]
+  }
+ ]
+}
