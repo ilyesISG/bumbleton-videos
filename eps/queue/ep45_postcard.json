@@ -1,0 +1,1151 @@
+{
+ "id": "ep45_postcard",
+ "title": "The Postcard That Flew Away",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "ONE POSTCARD|FLEW AWAY!",
+  "secs": 2.6,
+  "hl": [
+   "POSTCARD",
+   "FLEW"
+  ]
+ },
+ "cast": {
+  "rafa": {
+   "name": "Rafa",
+   "shirt": [
+    0.2,
+    0.68,
+    0.4
+   ],
+   "pants": [
+    0.38,
+    0.3,
+    0.22
+   ],
+   "hair": [
+    0.1,
+    0.07,
+    0.05
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.72,
+    0.5,
+    0.35
+   ],
+   "hat": "cap",
+   "hatcol": [
+    0.95,
+    0.3,
+    0.25
+   ],
+   "scarf": [
+    1.0,
+    0.85,
+    0.3
+   ],
+   "scale": 0.98
+  },
+  "pearl": {
+   "name": "Pearl",
+   "shirt": [
+    0.45,
+    0.42,
+    0.88
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.38
+   ],
+   "hair": [
+    0.85,
+    0.85,
+    0.88
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.95,
+    0.76,
+    0.6
+   ],
+   "hat": "cap",
+   "hatcol": [
+    0.2,
+    0.3,
+    0.65
+   ],
+   "scarf": [
+    0.95,
+    0.45,
+    0.55
+   ],
+   "scale": 1.04
+  }
+ },
+ "voices": {
+  "rafa": {
+   "voice": "am_liam",
+   "speed": 0.98,
+   "pitch": 1.18
+  },
+  "pearl": {
+   "voice": "bf_isabella",
+   "speed": 0.93,
+   "pitch": 1.02
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Far away, one little window glows. On its sill sits a postcard.",
+   "hl": [
+    "window",
+    "postcard"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "push"
+   },
+   "actors": [],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "magic",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      11
+     ],
+     "r": 5,
+     "n": 34,
+     "col": [
+      1.0,
+      0.85,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But this morning, that postcard almost got lost!",
+   "hl": [
+    "morning",
+    "lost"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "rafa",
+     "pearl"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      -1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "red",
+     "glow": true,
+     "hold": "notebook"
+    },
+    {
+     "c": "pearl",
+     "pos": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "rafa",
+   "text": "My postcard for Gran is ready! I drew us flying a kite!",
+   "hl": [
+    "postcard",
+    "Gran",
+    "kite"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "rafa",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "hold": "notebook"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "Mail it before sunset, Rafa. The last mail wagon leaves then.",
+   "hl": [
+    "before",
+    "sunset",
+    "last"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pearl",
+    "side": -15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pearl",
+     "pos": [
+      0.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "rafa",
+   "text": "I promise! I won't forget!",
+   "hl": [
+    "promise",
+    "forget"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "rafa",
+    "side": -12,
+    "move": "static"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      -0.4,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "idle",
+     "emo": "determined",
+     "hold": "notebook"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Rafa skipped down the street, holding the postcard high.",
+   "hl": [
+    "skipped",
+    "postcard",
+    "high"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "rafa",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      -6.0,
+      8.0
+     ],
+     "to": [
+      1.0,
+      5.6
+     ],
+     "anim": "walk",
+     "emo": "happy",
+     "hold": "notebook"
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.4
+    },
+    {
+     "kind": "step",
+     "at": 1.0
+    },
+    {
+     "kind": "step",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Whoosh! A big wind snatched it right out of his hand!",
+   "hl": [
+    "Whoosh",
+    "wind",
+    "snatched"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "rafa",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "wind",
+     "at": 0.0
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.5
+    },
+    {
+     "kind": "gasp",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      1.4,
+      3.3,
+      5.4
+     ],
+     "b": [
+      11,
+      11,
+      15
+     ],
+     "from_u": 0.12,
+     "to_u": 0.95,
+     "col": [
+      1.0,
+      0.85,
+      0.9
+     ],
+     "size": 0.5
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      3,
+      5,
+      8
+     ],
+     "r": 5,
+     "n": 26,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "rafa",
+   "text": "My postcard! Come back!",
+   "hl": [
+    "postcard",
+    "back"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "rafa",
+    "side": 15,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Rafa chased it past the fountain and over the bridge.",
+   "hl": [
+    "chased",
+    "fountain",
+    "bridge"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "rafa",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      4.0,
+      10.0
+     ],
+     "to": [
+      -2.0,
+      5.4
+     ],
+     "anim": "run",
+     "emo": "worry"
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.9
+    },
+    {
+     "kind": "step",
+     "at": 1.5
+    },
+    {
+     "kind": "whoosh",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      6,
+      5,
+      18
+     ],
+     "b": [
+      -6,
+      8,
+      24
+     ],
+     "from_u": 0.0,
+     "to_u": 1.0,
+     "col": [
+      1.0,
+      0.85,
+      0.9
+     ],
+     "size": 0.45
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But the wind was faster, and the sun sank lower and lower.",
+   "hl": [
+    "faster",
+    "lower"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "rafa",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "rafa",
+   "text": "I can't catch it. Maybe I should just give up.",
+   "hl": [
+    "can't",
+    "give",
+    "up"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "rafa",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "red",
+     "tag_to": "grey",
+     "tag_at": 0.5,
+     "glow": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "pip",
+   "text": "Rafa? Why are you sitting down?",
+   "hl": [
+    "sitting"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "pip",
+     "rafa"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      -1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "grey",
+     "glow": false
+    },
+    {
+     "c": "pip",
+     "pos": [
+      4.6,
+      6.2
+     ],
+     "to": [
+      1.8,
+      5.6
+     ],
+     "yaw": 190,
+     "anim": "walk",
+     "emo": "worry",
+     "tag": "blue",
+     "glow": true
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "who": "rafa",
+   "text": "I promised Gran. And now her postcard is gone.",
+   "hl": [
+    "promised",
+    "gone"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "rafa",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      -0.8,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "grey",
+     "glow": false
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "A promise isn't broken until you stop trying. I will help you!",
+   "hl": [
+    "stop",
+    "trying",
+    "help"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      1.0,
+      5.2
+     ],
+     "yaw": 175,
+     "anim": "power",
+     "emo": "determined",
+     "tag": "blue",
+     "glow": true,
+     "glow_at": 0.3
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, something white flapped on top of the tallest lamp!",
+   "hl": [
+    "BUT",
+    "THEN",
+    "white",
+    "lamp"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "pip",
+     "rafa"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      -1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock",
+     "tag": "grey",
+     "glow": false
+    },
+    {
+     "c": "pip",
+     "pos": [
+      1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.8,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    },
+    {
+     "kind": "chime",
+     "at": 1.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      12,
+      10
+     ],
+     "r": 2.2,
+     "n": 26,
+     "col": [
+      1,
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Stand on my hands, Rafa! One, two, three, jump!",
+   "hl": [
+    "hands",
+    "three",
+    "jump"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "pip",
+     "rafa"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -1.0,
+      5.6
+     ],
+     "yaw": 175,
+     "anim": "power",
+     "emo": "determined"
+    },
+    {
+     "c": "rafa",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 190,
+     "anim": "cheer",
+     "emo": "determined"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.8
+    },
+    {
+     "kind": "step",
+     "at": 1.3
+    },
+    {
+     "kind": "step",
+     "at": 1.8
+    },
+    {
+     "kind": "whoosh",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "rafa",
+   "text": "Got it! Thank you, Pip!",
+   "hl": [
+    "Got",
+    "Thank"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "rafa",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "hold": "notebook"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 0.7
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5
+     ],
+     "r": 1.6,
+     "n": 18,
+     "col": [
+      1,
+      0.9,
+      0.95
+     ]
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "Hurry! The last mail wagon is ringing its bell!",
+   "hl": [
+    "Hurry",
+    "last",
+    "bell"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pearl",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pearl",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "set": "hall",
+   "time": "dusk",
+   "mood": "tense",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.1
+    },
+    {
+     "kind": "ding",
+     "at": 0.6
+    },
+    {
+     "kind": "ding",
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Rafa ran in, just in time. Stamp! The postcard was on its way.",
+   "hl": [
+    "just",
+    "time",
+    "Stamp"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "pearl",
+     "rafa",
+     "pip"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "pearl",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "rafa",
+     "pos": [
+      4.6,
+      9.0
+     ],
+     "to": [
+      0.2,
+      5.6
+     ],
+     "anim": "run",
+     "emo": "happy",
+     "hold": "notebook"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3.0,
+      6.4
+     ],
+     "yaw": 185,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    },
+    {
+     "kind": "hit",
+     "at": 2.2
+    },
+    {
+     "kind": "chime",
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Rafa's tag glowed bright red. A promise kept, with a friend's help.",
+   "hl": [
+    "tag",
+    "red",
+    "promise",
+    "friend's"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "rafa",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "rafa",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "red",
+     "glow": true,
+     "glow_at": 0.5
+    },
+    {
+     "c": "pip",
+     "pos": [
+      -3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "pearl",
+     "pos": [
+      3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 2.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 3,
+     "n": 30,
+     "col": [
+      1,
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.5,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "And far away, a little window glowed a little brighter.",
+   "hl": [
+    "window",
+    "brighter"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "push"
+   },
+   "actors": [],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      11
+     ],
+     "r": 5,
+     "n": 34,
+     "col": [
+      1.0,
+      0.85,
+      0.9
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "A PROMISE IS A GIFT",
+  "small": "Keep going, and let a friend help.",
+  "tail_line": "Who will you write to today?",
+  "tail": 2.6
+ }
+}
