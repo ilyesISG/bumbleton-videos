@@ -466,5 +466,20 @@
   "hook": "3... 2... 1... FLIP!; Dev is the lead (Wren was last), Dev new, Mia/Zed/Baker back; opens mid-action on the countdown, twist at ~37% (Dev's pancake splats), reveal at ~75% (highest flip), warm resolution + small joke (Zed's waffle) + Next teaser, Dev's tag stays plain (no tag-glow ending); est. length ~65 s",
   "hook_type": "countdown (Three, two, one... FLIP!) in the first shot, opening mid-action",
   "next": "MUST be the footbridge story promised in end.tail: 'The Footbridge Sang Off-Key!' (helper-saves-the-day, riverside footbridge, sound-first hook Squeak... squeak... SQUEEEAK!, new lead Sora tunes the planks by ear, moral: your quirk is your gift); use a different set than bakery/town if possible, vary title shape, keep twist away from ~35-60%, end with a warm resolution (no tag glow)"
+ },
+ {
+  "code": "ep48_bridge",
+  "title": "Squeak, Squeak, SQUEEE! Why Did the Footbridge Sing Off-Key? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep48_bridge/ep48_bridge.mp4",
+  "vidiq_post_id": "3040d2ef-8a24-4bd7-af1a-31fd64869731",
+  "revision": "45041af7-e011aff8",
+  "planned_publish": "2027-01-05T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "helper-saves-the-day + listen-first team puzzle (payoff of ep47 teaser 'The Footbridge Sang Off-Key!'): Sora hears each plank squeak a different note, Leo silences them, one plank still squeaks, Sora speaks up and finds two swapped planks so the bridge plays a scale; moral: your quirk is your gift, listen first then fix, and speak up even softly",
+  "setting": "bedroom (night) > academy hall as the town meeting (day) > night street as the footbridge (night); no town/bakery/bank",
+  "hook": "SQUEAK... SQUEAK... SQUEEEAK!; Sora is the lead (new; Dev was last), Leo/Ana/Mayor back; sound-first with creak sfx in the first shot, opens in the bedroom at night, twist at ~54% (the mayor steps on the 'fixed' bridge: EEEEEK), reveal at ~85% (do-re-mi scale), warm resolution + small joke (Mayor: the bridge tickles my toes), no teaser, tag stays plain white (no glow ending); render ~52 s",
+  "hook_type": "sound-first (Squeak, squeak, SQUEEEAK!) in the first shot, opening mid-problem at night",
+  "next": "Open slot: no promised teaser (ending asks viewers 'What can YOU hear right now?'). Pick a new Scout idea (e.g. Kira frozen pond friendship repair, Hugo's wind-up duck lost-and-found, Nia's time capsule seasonal tale, Tilly's sled team puzzle); avoid bedroom/hall/nightstreet if possible (use town/bank/bakery/plaza), a non-sound hook, a different lead, and a twist outside 45-65% or a quiet no-twist slice-of-life; vary title shape (not sound-first, not 'X? Y! #Shorts')"
  }
 ]
