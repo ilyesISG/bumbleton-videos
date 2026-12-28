@@ -1,0 +1,1286 @@
+{
+ "id": "ep47_flip",
+ "title": "3, 2, 1... FLIP!",
+ "style": "cine",
+ "bpm": 84,
+ "hook": {
+  "text": "3... 2... 1...|FLIP!",
+  "secs": 2.6,
+  "hl": [
+   "FLIP"
+  ]
+ },
+ "cast": {
+  "dev": {
+   "name": "Dev",
+   "shirt": [
+    0.25,
+    0.62,
+    0.85
+   ],
+   "pants": [
+    0.35,
+    0.28,
+    0.22
+   ],
+   "hair": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.66,
+    0.46,
+    0.33
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.75,
+    0.2
+   ],
+   "scale": 0.95
+  }
+ },
+ "voices": {
+  "dev": {
+   "voice": "am_liam",
+   "speed": 1.0,
+   "pitch": 1.2
+  }
+ },
+ "end": {
+  "big": "CHEER EVERY TRY",
+  "small": "A flop shared is still a happy brunch.",
+  "tail_line": "Next: The Footbridge Sang Off-Key!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "dev",
+   "text": "Three, two, one... FLIP!",
+   "hl": [
+    "FLIP"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dev",
+     "mia",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.0
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0.0,
+      3.4,
+      5.3
+     ],
+     "b": [
+      0.4,
+      9.0,
+      6.0
+     ],
+     "from_u": 0.45,
+     "to_u": 1.0,
+     "col": [
+      1.0,
+      0.82,
+      0.3
+     ],
+     "size": 0.8
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.3
+     ],
+     "r": 1.4,
+     "n": 14
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "It was New Year's Day, and Name Tag Town held its big Pancake Flip.",
+   "hl": [
+    "New",
+    "Year's",
+    "Pancake",
+    "Flip"
+   ],
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "dev",
+     "mia",
+     "zed"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      -0.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true
+    },
+    {
+     "c": "baker",
+     "pos": [
+      6.0,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 5,
+     "n": 26
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "The highest flip wins the golden spatula. Everyone gets three tries!",
+   "hl": [
+    "highest",
+    "golden",
+    "three"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Mine will touch the clouds. Watch this!",
+   "hl": [
+    "clouds",
+    "Watch"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "zed",
+     "mia"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined",
+     "tag": "purple",
+     "glow": true
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      1.4,
+      3.3,
+      5.4
+     ],
+     "b": [
+      2.2,
+      8.6,
+      6.2
+     ],
+     "from_u": 0.5,
+     "to_u": 1.0,
+     "col": [
+      1.0,
+      0.82,
+      0.3
+     ],
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Zed's pancake spun twice and landed with a plop. Everybody cheered!",
+   "hl": [
+    "spun",
+    "plop",
+    "cheered"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "mia",
+     "dev",
+     "baker"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -2.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "dev",
+     "pos": [
+      3.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "smile"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      -5.0,
+      6.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 4,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then came Dev, who had just moved to town. His hands were shaking.",
+   "hl": [
+    "Dev",
+    "moved",
+    "shaking"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "dev",
+    "move": "push",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "dev",
+   "text": "What if my pancake goes splat? Everyone is watching me.",
+   "hl": [
+    "splat",
+    "watching"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "dev",
+    "move": "static",
+    "side": -16
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      0.0,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, he flipped, and SPLAT! The pancake flopped right onto his shoe.",
+   "hl": [
+    "BUT",
+    "THEN",
+    "SPLAT",
+    "shoe"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dev",
+     "mia",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    },
+    {
+     "kind": "hit",
+     "at": 1.7
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0.0,
+      3.4,
+      5.3
+     ],
+     "b": [
+      0.2,
+      5.2,
+      5.6
+     ],
+     "from_u": 0.1,
+     "to_u": 0.4,
+     "col": [
+      1.0,
+      0.82,
+      0.3
+     ],
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "who": "dev",
+   "text": "I am done. I will not flip again.",
+   "hl": [
+    "done",
+    "not"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "dev",
+    "move": "pull",
+    "side": 18
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      0.0,
+      4.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "who": "mia",
+   "text": "Wait, Dev! A flop is just a flip that took a day off!",
+   "hl": [
+    "Wait",
+    "flop",
+    "flip"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      0.0,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "My first flip landed on the baker's hat. Ask him!",
+   "hl": [
+    "first",
+    "hat"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0.0,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "baker",
+   "text": "It was warm and lovely. Dev, one more try. We will all cheer!",
+   "hl": [
+    "warm",
+    "cheer"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "baker",
+     "dev",
+     "mia",
+     "zed"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "dev",
+     "pos": [
+      -1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      1.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      4.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So the whole kitchen carried their plates to the Town Green, under a golden sky.",
+   "hl": [
+    "Town",
+    "Green",
+    "golden"
+   ],
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "dev",
+     "mia",
+     "zed",
+     "baker"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      -1.6,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "smile"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -4.6,
+      6.6
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      4.4,
+      6.6
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy"
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      8
+     ],
+     "r": 6,
+     "n": 24,
+     "col": [
+      1.0,
+      0.85,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "dev",
+   "text": "Okay. Last try. Will you count with me?",
+   "hl": [
+    "Last",
+    "count"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "dev",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      0.0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "mia",
+   "text": "Three! Two! One!",
+   "hl": [
+    "Three",
+    "Two",
+    "One"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mia",
+     "zed",
+     "baker"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -2.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      0.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      2.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 0.9
+    },
+    {
+     "kind": "ding",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "FLIP! Dev's pancake soared past the lamp post, past the banner, up, up, up!",
+   "hl": [
+    "FLIP",
+    "soared",
+    "up"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dev",
+     "mia",
+     "zed",
+     "baker"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3.2,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3.2,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      6.2,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0.0,
+      3.4,
+      5.2
+     ],
+     "b": [
+      0.6,
+      13.0,
+      9.0
+     ],
+     "from_u": 0.1,
+     "to_u": 0.95,
+     "col": [
+      1.0,
+      0.82,
+      0.3
+     ],
+     "size": 0.9
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      7,
+      8
+     ],
+     "r": 5,
+     "n": 30
+    },
+    {
+     "k": "flash",
+     "at": 0.55,
+     "a": 0.4
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "The highest flip in town! The golden spatula goes to Dev!",
+   "hl": [
+    "highest",
+    "Dev"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "baker",
+     "dev"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -1.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "dev",
+     "pos": [
+      1.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      5
+     ],
+     "r": 3,
+     "n": 26
+    }
+   ]
+  },
+  {
+   "who": "dev",
+   "text": "My tag is plain, but my friends made me brave. Thank you for cheering every try!",
+   "hl": [
+    "friends",
+    "brave",
+    "every",
+    "try"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "dev",
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      0.0,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      4.8
+     ],
+     "r": 1.6,
+     "n": 16
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Dev, share your pancake? Next year I will flip a waffle!",
+   "hl": [
+    "share",
+    "waffle"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "dev",
+     "zed",
+     "mia",
+     "baker"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      -4.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      -1.2,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      1.4,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      4.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 5,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then, from the river, came a strange sound. Squeak, squeak, SQUEEEAK!",
+   "hl": [
+    "Squeak",
+    "SQUEEEAK"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "dev",
+     "zed",
+     "mia",
+     "baker"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "dev",
+     "pos": [
+      -4.0,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      -1.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      1.4,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      4.2,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "creak",
+     "at": 0.5
+    },
+    {
+     "kind": "creak",
+     "at": 1.3
+    },
+    {
+     "kind": "gasp",
+     "at": 2.0
+    }
+   ]
+  }
+ ]
+}
