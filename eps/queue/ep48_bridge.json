@@ -1,0 +1,1186 @@
+{
+ "id": "ep48_bridge",
+ "title": "The Footbridge Sang Off-Key!",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "SQUEAK... SQUEAK...|SQUEEEAK!",
+  "secs": 2.6,
+  "hl": [
+   "SQUEEEAK"
+  ]
+ },
+ "cast": {
+  "sora": {
+   "name": "Sora",
+   "shirt": [
+    0.2,
+    0.68,
+    0.62
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.48
+   ],
+   "hair": [
+    0.07,
+    0.05,
+    0.09
+   ],
+   "hairstyle": "long",
+   "skin": [
+    0.86,
+    0.66,
+    0.5
+   ],
+   "scarf": [
+    0.95,
+    0.78,
+    0.3
+   ],
+   "scale": 0.95
+  }
+ },
+ "voices": {
+  "sora": {
+   "voice": "af_kore",
+   "speed": 0.98,
+   "pitch": 1.12
+  }
+ },
+ "end": {
+  "big": "YOUR QUIRK IS YOUR GIFT",
+  "small": "Listen first, then fix. Speak up, even softly.",
+  "tail_line": "What can YOU hear right now?",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "sora",
+   "text": "Squeak, squeak... SQUEEEAK! Something is out of tune!",
+   "hl": [
+    "SQUEEEAK",
+    "tune"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sora",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sora",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "set": "bedroom",
+   "time": "night",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "creak",
+     "at": 0.1
+    },
+    {
+     "kind": "creak",
+     "at": 0.7
+    },
+    {
+     "kind": "creak",
+     "at": 1.3
+    },
+    {
+     "kind": "gasp",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Sora has the best ears in Name Tag Town.",
+   "hl": [
+    "best",
+    "ears"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "sora",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "sora",
+     "pos": [
+      0.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 3.5,
+     "n": 20,
+     "col": [
+      1.0,
+      0.9,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Leo and Ana crossed the old footbridge. Squeak, squeak!",
+   "hl": [
+    "footbridge",
+    "Squeak"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "ana"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -3.0,
+      9.0
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "smile",
+     "to": [
+      -1.6,
+      5.6
+     ]
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -0.4,
+      9.6
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "smile",
+     "to": [
+      1.6,
+      5.8
+     ]
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "calm",
+   "clear": true,
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.9
+    },
+    {
+     "kind": "creak",
+     "at": 1.8
+    },
+    {
+     "kind": "creak",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Ouch, my ears! That bridge is so off-key!",
+   "hl": [
+    "ears",
+    "off-key"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "creak",
+     "at": 0.1
+    },
+    {
+     "kind": "hit",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Don't worry! I'll tighten every plank.",
+   "hl": [
+    "tighten",
+    "plank"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "ana"
+    ],
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "sora",
+   "text": "But... each plank squeaks a different note.",
+   "hl": [
+    "different",
+    "note"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "ana",
+     "sora",
+     "mayor"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "sora",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "The Lantern Walk is tonight. Make it quiet, Leo!",
+   "hl": [
+    "Lantern",
+    "quiet"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mayor",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "sora",
+   "text": "Maybe my ears just hear too much...",
+   "hl": [
+    "hear",
+    "much"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sora",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sora",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Tap, tap, tap! Leo tightened every plank.",
+   "hl": [
+    "Tap",
+    "tightened"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "ana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.2,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.4
+    },
+    {
+     "kind": "hit",
+     "at": 1.0
+    },
+    {
+     "kind": "hit",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Not one squeak! Let the Lantern Walk begin!",
+   "hl": [
+    "squeak",
+    "Lantern"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "ana",
+     "sora",
+     "mayor"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sora",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "ding",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 5,
+     "n": 22,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the mayor stepped on the bridge. EEEEEK!",
+   "hl": [
+    "BUT THEN",
+    "EEEEEK"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "ana",
+     "sora",
+     "mayor"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.9,
+     "amp": 0.6
+    }
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "sora",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.1
+    },
+    {
+     "kind": "creak",
+     "at": 1.7
+    },
+    {
+     "kind": "hit",
+     "at": 1.9
+    },
+    {
+     "kind": "gasp",
+     "at": 2.1
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 1.9,
+     "a": 0.5
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "But I tightened every plank! Why does it squeak?",
+   "hl": [
+    "tightened",
+    "squeak"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "who": "sora",
+   "text": "Shh! Everyone, listen. Don't fix it. Listen!",
+   "hl": [
+    "Shh",
+    "listen"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "sora",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sora",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.2
+     ],
+     "r": 1.8,
+     "n": 14,
+     "col": [
+      0.7,
+      0.9,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "sora",
+   "text": "Do, re, fa, mi... Two planks are swapped!",
+   "hl": [
+    "fa",
+    "swapped"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "sora",
+     "leo"
+    ],
+    "move": "push",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "sora",
+     "pos": [
+      -1.2,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.8,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 0.8
+    },
+    {
+     "kind": "hit",
+     "at": 1.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Click, clack! Do, re, mi, fa, sol, la, ti, do!",
+   "hl": [
+    "Click",
+    "sol",
+    "do"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "ana",
+     "sora",
+     "mayor"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sora",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "riser": 0.8,
+   "sfx": [
+    {
+     "kind": "click",
+     "at": 0.1
+    },
+    {
+     "kind": "click",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 1.1
+    },
+    {
+     "kind": "chime",
+     "at": 1.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.7
+    },
+    {
+     "kind": "chime",
+     "at": 2.0
+    },
+    {
+     "kind": "chime",
+     "at": 2.3
+    },
+    {
+     "kind": "chime",
+     "at": 2.5999999999999996
+    },
+    {
+     "kind": "chime",
+     "at": 2.9000000000000004
+    },
+    {
+     "kind": "shimmer",
+     "at": 3.1
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.5,
+      6
+     ],
+     "r": 5,
+     "n": 26,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    },
+    {
+     "k": "orb",
+     "a": [
+      -3,
+      1.5,
+      6
+     ],
+     "b": [
+      3,
+      5.5,
+      6
+     ],
+     "from_u": 0.2,
+     "to_u": 1.0,
+     "col": [
+      1.0,
+      0.82,
+      0.3
+     ],
+     "size": 0.6
+    },
+    {
+     "k": "flash",
+     "at": 3.0,
+     "a": 0.35
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Thank you for speaking up, Sora!",
+   "hl": [
+    "Thank",
+    "speaking"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "sora"
+    ],
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "sora",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "sora",
+   "text": "My ears are not too much. They are just right!",
+   "hl": [
+    "not",
+    "right"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sora",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "sora",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.2
+     ],
+     "r": 2.2,
+     "n": 16,
+     "col": [
+      1.0,
+      0.9,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Squeak-a-doodle-doo! The bridge tickles my toes!",
+   "hl": [
+    "Squeak-a-doodle-doo",
+    "tickles"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "ana",
+     "sora",
+     "mayor"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "sora",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 0.2
+    },
+    {
+     "kind": "creak",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 5,
+     "n": 20
+    }
+   ]
+  }
+ ]
+}
