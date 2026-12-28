@@ -451,5 +451,20 @@
   "hook": "WHICH WAY IS THE WIND GOING?; Wren is the lead (Rafa was last), Tavi is new (impatient kite kid), Ana and Leo back; linear structure with the twist at ~30% (a gust scatters the four letters), reveal at ~95% (Tavi's tag glows gold); warm resolution + small joke (toward dinner, I smell soup), no teaser; video length 68 s",
   "hook_type": "question (Which way is the wind going?) opening on the normal world, linear structure, sunset ticking clock from the middle",
   "next": "(open) a new Name Tag Town story, standalone; rotate away from team puzzle and from a Weather Tower/bank set; Scout ideas left: The Slowest Race in Town (Tavi/Market Square), Drip Drip SPLASH Umbrella Chain (Ines, rainy lane), 3-2-1 Lights Out on the Town Tree (Teo, Town Green, around 6 Jan), Yuki's Scarf Went Over Her Eyes (funny mishap); vary title shape and keep twists away from ~55%"
+ },
+ {
+  "code": "ep47_flip",
+  "title": "3, 2, 1... FLIP! Whose Pancake Flies Highest? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep47_flip/ep47_flip.mp4",
+  "vidiq_post_id": "dff36861-9a49-4ab5-8c8c-94443cd4d361",
+  "revision": "4879a84e-95d8cde4",
+  "planned_publish": "2027-01-05T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "contest (Scout idea #1, New Year's Day Pancake Flip): Dev flops, wants to quit, friends share their own flops and cheer, he tries again and flips highest; moral: cheer every try, and a flop shared is still brunch",
+  "setting": "bakery set as the Pancake Kitchen (day) > town green (dusk > night); no bank/hall/nightstreet/bedroom",
+  "hook": "3... 2... 1... FLIP!; Dev is the lead (Wren was last), Dev new, Mia/Zed/Baker back; opens mid-action on the countdown, twist at ~37% (Dev's pancake splats), reveal at ~75% (highest flip), warm resolution + small joke (Zed's waffle) + Next teaser, Dev's tag stays plain (no tag-glow ending); est. length ~65 s",
+  "hook_type": "countdown (Three, two, one... FLIP!) in the first shot, opening mid-action",
+  "next": "MUST be the footbridge story promised in end.tail: 'The Footbridge Sang Off-Key!' (helper-saves-the-day, riverside footbridge, sound-first hook Squeak... squeak... SQUEEEAK!, new lead Sora tunes the planks by ear, moral: your quirk is your gift); use a different set than bakery/town if possible, vary title shape, keep twist away from ~35-60%, end with a warm resolution (no tag glow)"
  }
 ]
