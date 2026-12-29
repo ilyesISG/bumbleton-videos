@@ -1,0 +1,1707 @@
+{
+ "id": "ep50_lantern",
+ "title": "Three Blinks on the Hill! The Lantern at the Top",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "THREE BLINKS|ON THE HILL",
+  "secs": 2.6,
+  "hl": [
+   "THREE",
+   "BLINKS"
+  ]
+ },
+ "cast": {
+  "moss": {
+   "name": "Moss",
+   "shirt": [
+    0.92,
+    0.32,
+    0.25
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.3,
+    0.18,
+    0.1
+   ],
+   "hairstyle": "spiky",
+   "skin": [
+    0.8,
+    0.6,
+    0.45
+   ],
+   "hat": "cap",
+   "hatcol": [
+    0.95,
+    0.8,
+    0.25
+   ],
+   "scale": 0.96
+  },
+  "juno": {
+   "name": "Juno",
+   "shirt": [
+    0.15,
+    0.72,
+    0.68
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.45
+   ],
+   "hair": [
+    0.1,
+    0.08,
+    0.08
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.78,
+    0.55,
+    0.4
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    1.0,
+    0.55,
+    0.2
+   ],
+   "scarf": [
+    1.0,
+    0.85,
+    0.3
+   ],
+   "scale": 0.96
+  },
+  "nuri": {
+   "name": "Nuri",
+   "shirt": [
+    0.95,
+    0.6,
+    0.25
+   ],
+   "pants": [
+    0.42,
+    0.3,
+    0.25
+   ],
+   "hair": [
+    0.15,
+    0.1,
+    0.1
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.88,
+    0.68,
+    0.5
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.9,
+    0.25,
+    0.25
+   ],
+   "scarf": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "scale": 0.88
+  }
+ },
+ "voices": {
+  "moss": {
+   "voice": "am_eric",
+   "speed": 1.06,
+   "pitch": 1.14
+  },
+  "juno": {
+   "voice": "af_nova",
+   "speed": 0.98,
+   "pitch": 1.0
+  },
+  "nuri": {
+   "voice": "af_kore",
+   "speed": 0.97,
+   "pitch": 1.2
+  }
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Last night, a tiny light blinked three times on Sled Hill.",
+   "hl": [
+    "tiny light",
+    "three"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 0,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 0,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 0
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 0
+    }
+   ],
+   "set": "town",
+   "time": "night",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    },
+    {
+     "kind": "chime",
+     "at": 1.1
+    },
+    {
+     "kind": "chime",
+     "at": 1.7
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      16,
+      18
+     ],
+     "r": 1.0,
+     "n": 10,
+     "col": [
+      1.0,
+      0.9,
+      0.5
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.5,
+     "a": 0.15
+    },
+    {
+     "k": "flash",
+     "at": 1.1,
+     "a": 0.15
+    },
+    {
+     "k": "flash",
+     "at": 1.7,
+     "a": 0.15
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "In the morning, four friends climbed the hill to find out why.",
+   "hl": [
+    "morning",
+    "find out"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      9.5
+     ],
+     "anim": "walk",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true,
+     "to": [
+      -4.5,
+      6.0
+     ]
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      9.7
+     ],
+     "anim": "walk",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true,
+     "to": [
+      -1.5,
+      5.8
+     ]
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      9.7
+     ],
+     "anim": "walk",
+     "emo": "determined",
+     "yaw": 180,
+     "to": [
+      1.5,
+      5.8
+     ]
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      9.5
+     ],
+     "anim": "walk",
+     "emo": "smile",
+     "yaw": 180,
+     "to": [
+      4.5,
+      6.0
+     ]
+    }
+   ],
+   "time": "day",
+   "mood": "bright",
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.9
+    },
+    {
+     "kind": "step",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Detective Ana is on the case! First, we need clues.",
+   "hl": [
+    "Detective",
+    "clues"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "point",
+     "emo": "determined",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Clue one! It blinked three times. Blink, blink, blink!",
+   "hl": [
+    "Clue one",
+    "three",
+    "Blink"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "point",
+     "emo": "happy",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 1.9
+    },
+    {
+     "kind": "chime",
+     "at": 2.4
+    },
+    {
+     "kind": "chime",
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Three blinks. Maybe it is a secret message?",
+   "hl": [
+    "Three",
+    "secret message"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "juno",
+     "ana"
+    ],
+    "move": "static",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "moss",
+   "text": "Clue two! Look down here. Tiny boot prints in the snow!",
+   "hl": [
+    "Clue two",
+    "Tiny",
+    "prints"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "moss",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "point",
+     "emo": "shock",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They were smaller than any boot in Name Tag Town.",
+   "hl": [
+    "smaller"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Clue three! A tiny red mitten, hiding under the lantern!",
+   "hl": [
+    "Clue three",
+    "red mitten"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "cheer",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.5,
+      3.2,
+      5.8
+     ],
+     "r": 1.4,
+     "n": 14,
+     "col": [
+      1.0,
+      0.4,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Sniff, sniff. It smells like warm cinnamon buns!",
+   "hl": [
+    "Sniff",
+    "cinnamon buns"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "happy",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "A tiny mitten, tiny prints, and cinnamon. Let's follow them!",
+   "hl": [
+    "follow"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "determined",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "idle",
+     "emo": "determined",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "point",
+     "emo": "determined",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "idle",
+     "emo": "determined",
+     "yaw": 180
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So they followed the tiny prints, step by step, down the hill.",
+   "hl": [
+    "followed",
+    "step by step"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "anim": "walk",
+     "emo": "smile",
+     "tag": "gold",
+     "glow": true,
+     "to": [
+      -4.5,
+      9.0
+     ]
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "anim": "walk",
+     "emo": "smile",
+     "tag": "green",
+     "glow": true,
+     "to": [
+      -1.5,
+      8.8
+     ]
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "anim": "walk",
+     "emo": "determined",
+     "to": [
+      1.5,
+      8.8
+     ]
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "anim": "walk",
+     "emo": "smile",
+     "to": [
+      4.5,
+      9.0
+     ]
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.2
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    },
+    {
+     "kind": "step",
+     "at": 1.4
+    },
+    {
+     "kind": "step",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the tiny prints stopped. Right at the bakery door!",
+   "hl": [
+    "BUT THEN",
+    "bakery door"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      8.5
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      8.3
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      8.3
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      8.5
+     ],
+     "anim": "idle",
+     "emo": "shock",
+     "yaw": 180
+    }
+   ],
+   "time": "dusk",
+   "mood": "tense",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 2.4
+    },
+    {
+     "kind": "hit",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "nuri",
+   "text": "Ah... ah... CHOO!",
+   "hl": [
+    "CHOO"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "nuri",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "nuri",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "anim": "hide",
+     "emo": "worry",
+     "yaw": 180,
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "warm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 1.0
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.4
+     ],
+     "r": 1.2,
+     "n": 26,
+     "col": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "Hello? Don't be scared. Did you light the lantern?",
+   "hl": [
+    "Hello",
+    "lantern"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "ana",
+     "nuri"
+    ],
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -3.0,
+      5.4
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.4,
+      5.2
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    },
+    {
+     "c": "nuri",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "anim": "hide",
+     "emo": "worry",
+     "yaw": 180,
+     "tag": "white",
+     "glow": false,
+     "scale": 0.9
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.8,
+      6.2
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "nuri",
+   "text": "Yes. I am Nuri. I am new in town.",
+   "hl": [
+    "Nuri",
+    "new"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "nuri",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "nuri",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180,
+     "tag": "white",
+     "glow": false,
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "who": "nuri",
+   "text": "I watched you sledding. I wanted to say hello, but I was too shy.",
+   "hl": [
+    "hello",
+    "shy"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "nuri",
+    "side": 8,
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "nuri",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "anim": "sad",
+     "emo": "sad",
+     "yaw": 180,
+     "tag": "white",
+     "glow": false,
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So he made a tiny lantern, and blinked it three times. That was his hello.",
+   "hl": [
+    "tiny lantern",
+    "hello"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "nuri",
+     "leo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -3.0,
+      5.4
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -1.4,
+      5.2
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    },
+    {
+     "c": "nuri",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "anim": "hide",
+     "emo": "worry",
+     "yaw": 180,
+     "tag": "white",
+     "glow": false,
+     "scale": 0.9
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.8,
+      6.2
+     ],
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 180
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 1.0
+    },
+    {
+     "kind": "chime",
+     "at": 1.5
+    },
+    {
+     "kind": "chime",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.6,
+      3.0,
+      5.4
+     ],
+     "r": 1.6,
+     "n": 16,
+     "col": [
+      1.0,
+      0.9,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "That is the bravest hello ever!",
+   "hl": [
+    "bravest",
+    "hello"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -3.0,
+      5.4
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "moss",
+   "text": "Come sledding with us, Nuri! The big blue sled has room for everyone!",
+   "hl": [
+    "sledding",
+    "room for everyone"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "moss",
+     "nuri"
+    ],
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "nuri",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180,
+     "tag": "orange",
+     "glow": true,
+     "glow_at": 1.6,
+     "scale": 0.9
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.0,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 2.4,
+     "a": 0.4
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      1.6,
+      3.0,
+      5.4
+     ],
+     "r": 2.4,
+     "n": 26,
+     "col": [
+      1.0,
+      0.7,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Welcome to town, Nuri! Just keep that sneeze away from my flour!",
+   "hl": [
+    "Welcome",
+    "sneeze",
+    "flour"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "baker",
+     "nuri"
+    ],
+    "move": "pull",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      4.8,
+      6.0
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180
+    },
+    {
+     "c": "nuri",
+     "pos": [
+      1.6,
+      5.4
+     ],
+     "anim": "idle",
+     "emo": "happy",
+     "yaw": 180,
+     "tag": "orange",
+     "glow": true,
+     "scale": 0.9
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "pop",
+     "at": 3.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      2.4,
+      3.4,
+      5.6
+     ],
+     "r": 1.2,
+     "n": 20,
+     "col": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That evening, Nuri rode the big blue sled. High on the hill, the tiny lantern blinked three times.",
+   "hl": [
+    "Nuri",
+    "three times"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "nuri",
+     "leo"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.6,
+      6.2
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180,
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -3.0,
+      5.4
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180,
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "nuri",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180,
+     "tag": "orange",
+     "glow": true,
+     "scale": 0.9
+    },
+    {
+     "c": "ana",
+     "pos": [
+      2.8,
+      5.4
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.8,
+      6.2
+     ],
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 180
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "magic",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 2.8
+    },
+    {
+     "kind": "chime",
+     "at": 3.4
+    },
+    {
+     "kind": "chime",
+     "at": 4.0
+    },
+    {
+     "kind": "shimmer",
+     "at": 4.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 2.8,
+     "a": 0.2
+    },
+    {
+     "k": "flash",
+     "at": 3.4,
+     "a": 0.2
+    },
+    {
+     "k": "flash",
+     "at": 4.0,
+     "a": 0.2
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.5,
+      6
+     ],
+     "r": 5,
+     "n": 30,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      16,
+      18
+     ],
+     "r": 1.2,
+     "n": 12,
+     "col": [
+      1.0,
+      0.9,
+      0.5
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "SAY HELLO, EVEN IF IT'S TINY",
+  "small": "A small, brave hello can start a big friendship.",
+  "tail_line": "Say hello to someone new today!",
+  "tail": 2.6
+ }
+}
