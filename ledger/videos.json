@@ -481,5 +481,20 @@
   "hook": "SQUEAK... SQUEAK... SQUEEEAK!; Sora is the lead (new; Dev was last), Leo/Ana/Mayor back; sound-first with creak sfx in the first shot, opens in the bedroom at night, twist at ~54% (the mayor steps on the 'fixed' bridge: EEEEEK), reveal at ~85% (do-re-mi scale), warm resolution + small joke (Mayor: the bridge tickles my toes), no teaser, tag stays plain white (no glow ending); render ~52 s",
   "hook_type": "sound-first (Squeak, squeak, SQUEEEAK!) in the first shot, opening mid-problem at night",
   "next": "Open slot: no promised teaser (ending asks viewers 'What can YOU hear right now?'). Pick a new Scout idea (e.g. Kira frozen pond friendship repair, Hugo's wind-up duck lost-and-found, Nia's time capsule seasonal tale, Tilly's sled team puzzle); avoid bedroom/hall/nightstreet if possible (use town/bank/bakery/plaza), a non-sound hook, a different lead, and a twist outside 45-65% or a quiet no-twist slice-of-life; vary title shape (not sound-first, not 'X? Y! #Shorts')"
+ },
+ {
+  "code": "ep49_sleds",
+  "title": "Oops! Moss Called Juno's Sled Boring. Can He Say Sorry? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep49_sleds/ep49_sleds.mp4",
+  "vidiq_post_id": "43d396bd-61d7-4c33-80b3-5fe2bcd9b6a3",
+  "revision": "3f256083-9e7a5493",
+  "planned_publish": "2027-01-06T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "friendship repair (Scout idea #2 'Same Hill, Different Sleds', reworked): Moss calls Juno's big slow sled boring, the Sunset Lantern then needs exactly her big sled, Moss apologises and tows it up the hill with his fast sled; moral: say sorry, and different strengths (fast and slow) make a perfect team",
+  "setting": "plaza (day > dusk > night) + bank set dressed as the Sled Shed (one shot); no town/bakery/hall/bedroom/nightstreet",
+  "hook": "I CALLED HER SLED BORING... OOPS!; new lead Moss (new character), Juno back (ep44 lead), Ana/Leo back; twist at ~50% (BUT THEN, only the big blue sled is big enough), apology ~65%, tag-glow reveal ~85% (Moss gold, Juno green); ending = gentle cliffhanger (a tiny lantern blinks on at the hilltop, nobody lit it) + TO BE CONTINUED + Next teaser; render 64 s",
+  "hook_type": "character mistake (Oops! I just called Juno's sled boring!) in the first shot, opens mid-problem then flashes back to Sled Day, sunset ticking clock",
+  "next": "MUST be the payoff of end.tail: 'The Lantern at the Top' (gentle cozy mystery-with-clues: whose tiny lantern blinked on at the hilltop; kind secret helper, nothing scary; Moss/Juno/Ana/Leo back, add a new character; use town set or bank/bakery, avoid plaza; non-question-title shape; end with a warm resolution, no cliffhanger)"
  }
 ]
