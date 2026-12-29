@@ -496,5 +496,20 @@
   "hook": "I CALLED HER SLED BORING... OOPS!; new lead Moss (new character), Juno back (ep44 lead), Ana/Leo back; twist at ~50% (BUT THEN, only the big blue sled is big enough), apology ~65%, tag-glow reveal ~85% (Moss gold, Juno green); ending = gentle cliffhanger (a tiny lantern blinks on at the hilltop, nobody lit it) + TO BE CONTINUED + Next teaser; render 64 s",
   "hook_type": "character mistake (Oops! I just called Juno's sled boring!) in the first shot, opens mid-problem then flashes back to Sled Day, sunset ticking clock",
   "next": "MUST be the payoff of end.tail: 'The Lantern at the Top' (gentle cozy mystery-with-clues: whose tiny lantern blinked on at the hilltop; kind secret helper, nothing scary; Moss/Juno/Ana/Leo back, add a new character; use town set or bank/bakery, avoid plaza; non-question-title shape; end with a warm resolution, no cliffhanger)"
+ },
+ {
+  "code": "ep50_lantern",
+  "title": "Three Blinks on Sled Hill! Follow the Clues to the Lantern #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep50_lantern/ep50_lantern.mp4",
+  "vidiq_post_id": "a7589618-4689-44f7-9694-d220fa9dc0bc",
+  "revision": "5c4760f3-ea6fa4d4",
+  "planned_publish": "2027-01-06T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "cozy mystery-with-clues (payoff of ep49 teaser 'The Lantern at the Top'): three clues (three blinks, tiny boot prints, a tiny red mitten smelling of cinnamon) lead the friends to shy new kid Nuri, who blinked a lantern as his hello; moral: a small brave hello starts a friendship, and welcome newcomers kindly",
+  "setting": "town (night > day > dusk) > bakery interior (day) > town (dusk) ending image; no plaza/bank/hall/bedroom/nightstreet",
+  "hook": "THREE BLINKS ON THE HILL; Ana is the lead (Moss was last), Moss/Juno/Leo back, Nuri new (shy newcomer, tiny), Baker back; twist at ~55% (BUT THEN the prints stop at the bakery door), tag-glow reveal ~85% (Nuri orange); warm resolution + small joke (Baker: keep that sneeze away from my flour) + tail 'Say hello to someone new today!', no cliffhanger; validator est ~91 s (ep49 est 90 s rendered 64 s)",
+  "hook_type": "visual clue-first (three blinks of a tiny light on the dark hill in the first shot), linear clue-list structure",
+  "next": "Open slot: no promised teaser. Rotate away from mystery and from town/bakery; use bank/hall/plaza/bedroom/nightstreet, a lead other than Ana, a different title shape (a countdown or funny mishap works), and a seasonal tale such as New Year/Three Kings or a contest"
  }
 ]
