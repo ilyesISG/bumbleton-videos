@@ -1,0 +1,1347 @@
+{
+ "id": "ep49_sleds",
+ "title": "Moss Called Juno's Sled Boring... Oops!",
+ "style": "cine",
+ "bpm": 80,
+ "hook": {
+  "text": "I CALLED HER SLED|BORING... OOPS!",
+  "secs": 2.6,
+  "hl": [
+   "BORING",
+   "OOPS"
+  ]
+ },
+ "cast": {
+  "moss": {
+   "name": "Moss",
+   "shirt": [
+    0.92,
+    0.32,
+    0.25
+   ],
+   "pants": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.3,
+    0.18,
+    0.1
+   ],
+   "hairstyle": "spiky",
+   "skin": [
+    0.8,
+    0.6,
+    0.45
+   ],
+   "hat": "cap",
+   "hatcol": [
+    0.95,
+    0.8,
+    0.25
+   ],
+   "scale": 0.96
+  },
+  "juno": {
+   "name": "Juno",
+   "shirt": [
+    0.15,
+    0.72,
+    0.68
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.45
+   ],
+   "hair": [
+    0.1,
+    0.08,
+    0.08
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.78,
+    0.55,
+    0.4
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    1.0,
+    0.55,
+    0.2
+   ],
+   "scarf": [
+    1.0,
+    0.85,
+    0.3
+   ],
+   "scale": 0.96
+  }
+ },
+ "voices": {
+  "moss": {
+   "voice": "am_eric",
+   "speed": 1.06,
+   "pitch": 1.14
+  },
+  "juno": {
+   "voice": "af_nova",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ },
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "Whose tiny lantern is on the hill?",
+  "tail_line": "Next: The Lantern at the Top",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "moss",
+   "text": "Oops! I just called Juno's sled boring!",
+   "hl": [
+    "Oops",
+    "boring"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "moss",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "set": "plaza",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "On Sled Day, Moss and Juno were best friends.",
+   "hl": [
+    "Sled Day",
+    "best friends"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "who": "moss",
+   "text": "Zoom, zoom! My little red sled is the fastest in town!",
+   "hl": [
+    "Zoom",
+    "fastest"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "moss",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "And my big blue sled is the biggest! There is room for everyone!",
+   "hl": [
+    "biggest",
+    "room"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.3,
+      5.2
+     ],
+     "r": 2.0,
+     "n": 14,
+     "col": [
+      0.5,
+      0.95,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "who": "moss",
+   "text": "Your sled is so slow, Juno. It is boring!",
+   "hl": [
+    "slow",
+    "boring"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "moss",
+     "juno"
+    ],
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "juno",
+     "pos": [
+      1.5,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Oh... okay. Then I will ride all by myself.",
+   "hl": [
+    "Oh",
+    "myself"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "green",
+     "glow": false
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Juno walked away. And Moss felt a funny bump in his tummy.",
+   "hl": [
+    "walked away",
+    "bump"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -2.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "juno",
+     "pos": [
+      2.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "sad",
+     "to": [
+      8.5,
+      9.5
+     ],
+     "tag": "green",
+     "glow": false
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.9
+    },
+    {
+     "kind": "step",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "At sunset, the big Sunset Lantern must reach the hilltop!",
+   "hl": [
+    "Sunset Lantern",
+    "hilltop"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "push"
+   },
+   "time": "dusk",
+   "mood": "tense",
+   "clear": true,
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -5.5,
+      8.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "ana",
+     "pos": [
+      -0.8,
+      7.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.8,
+      7.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "juno",
+     "pos": [
+      6.5,
+      8.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "sad",
+     "tag": "green",
+     "glow": false
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.2
+    },
+    {
+     "kind": "chime",
+     "at": 2.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      12
+     ],
+     "r": 6,
+     "n": 26,
+     "col": [
+      1.0,
+      0.7,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "ana",
+   "text": "My little sled is too small. The lantern will tip!",
+   "hl": [
+    "small",
+    "tip"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ana",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "And my wagon is too wobbly! What do we do?",
+   "hl": [
+    "wobbly",
+    "What"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "ana",
+     "leo"
+    ],
+    "move": "pull",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, they all saw it. One big blue sled, the only one big enough!",
+   "hl": [
+    "BUT THEN",
+    "big blue sled"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "ana",
+     "leo"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.0,
+     "amp": 0.4
+    }
+   },
+   "actors": [
+    {
+     "c": "ana",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 165,
+     "anim": "point",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      1.6,
+      5.5
+     ],
+     "yaw": 195,
+     "anim": "point",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.4,
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.1
+    },
+    {
+     "kind": "hit",
+     "at": 1.0
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 1.0,
+     "a": 0.4
+    }
+   ]
+  },
+  {
+   "who": "moss",
+   "text": "Juno's sled. The one I called boring.",
+   "hl": [
+    "Juno's",
+    "boring"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "moss",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "set": "bank",
+   "time": "day",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Moss took a deep breath. Then he ran to find Juno.",
+   "hl": [
+    "deep breath",
+    "ran"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "moss",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -3.5,
+      9.0
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "determined",
+     "to": [
+      0.5,
+      5.2
+     ],
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "walk": true,
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.2
+    },
+    {
+     "kind": "step",
+     "at": 0.6
+    },
+    {
+     "kind": "step",
+     "at": 1.0
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "moss",
+   "text": "Juno, I am sorry. Your big sled is not boring. It is brave!",
+   "hl": [
+    "sorry",
+    "brave"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "moss",
+     "juno"
+    ],
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "sad",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "juno",
+     "pos": [
+      1.5,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "green",
+     "glow": false
+    }
+   ],
+   "set": "plaza",
+   "time": "dusk",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Thank you, Moss. But my sled is slow, and the sun is going!",
+   "hl": [
+    "slow",
+    "sun"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "side": 14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "green",
+     "glow": false
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "moss",
+   "text": "Then I will tow you! Fast and slow, together we go!",
+   "hl": [
+    "tow",
+    "together"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "moss",
+    "side": -10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "determined",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.2,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.3
+    },
+    {
+     "kind": "hit",
+     "at": 1.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.3,
+      5.2
+     ],
+     "r": 2.0,
+     "n": 16,
+     "col": [
+      1.0,
+      0.8,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Zoom, zoom! Steady, steady! Up the hill they went!",
+   "hl": [
+    "Zoom",
+    "Steady",
+    "hill"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.0,
+      10.0
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "determined",
+     "to": [
+      -1.5,
+      5.8
+     ]
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.0,
+      10.6
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "happy",
+     "to": [
+      1.5,
+      6.0
+     ],
+     "tag": "green",
+     "glow": false
+    },
+    {
+     "c": "ana",
+     "pos": [
+      2.0,
+      10.5
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "happy",
+     "to": [
+      4.5,
+      6.0
+     ]
+    },
+    {
+     "c": "leo",
+     "pos": [
+      5.0,
+      10.8
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "happy",
+     "to": [
+      7.0,
+      6.2
+     ]
+    }
+   ],
+   "walk": true,
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    },
+    {
+     "kind": "step",
+     "at": 0.5
+    },
+    {
+     "kind": "step",
+     "at": 0.9
+    },
+    {
+     "kind": "step",
+     "at": 1.3
+    },
+    {
+     "kind": "whoosh",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They reached the top just as the sun touched the hills!",
+   "hl": [
+    "top",
+    "sun"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true,
+     "glow_at": 0.5
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "time": "dusk",
+   "mood": "magic",
+   "riser": 0.9,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 0.7
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.5,
+     "a": 0.5
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.5,
+      6
+     ],
+     "r": 5,
+     "n": 34,
+     "col": [
+      1.0,
+      0.85,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Your fast and my slow made a perfect team!",
+   "hl": [
+    "fast",
+    "slow",
+    "team"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "moss",
+     "juno"
+    ],
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then, far above them, a tiny light blinked on. Nobody had lit it!",
+   "hl": [
+    "tiny light",
+    "Nobody"
+   ],
+   "cam": {
+    "shot": "high",
+    "on": [
+     "moss",
+     "juno",
+     "ana",
+     "leo"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "moss",
+     "pos": [
+      -4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "juno",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "ana",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      4.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    }
+   ],
+   "time": "night",
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.8
+    },
+    {
+     "kind": "gasp",
+     "at": 2.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      8,
+      14
+     ],
+     "b": [
+      0,
+      22,
+      22
+     ],
+     "from_u": 0.2,
+     "to_u": 0.9,
+     "size": 0.8
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      16,
+      18
+     ],
+     "r": 3,
+     "n": 18,
+     "col": [
+      1.0,
+      0.95,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Wait... whose tiny lantern is that?",
+   "hl": [
+    "whose",
+    "lantern"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "leo",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.1
+    },
+    {
+     "kind": "ding",
+     "at": 1.6
+    }
+   ]
+  }
+ ]
+}
