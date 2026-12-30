@@ -526,5 +526,20 @@
   "hook": "WHY IS ZED WEARING A POT?; Zed is the lead (Ana was last), Mia/Leo/Teacher back, Dot new (tiny, gold paper crown); twist at ~62% (BUT THEN the pot wiggled), sunflower reveal ~88%, warm resolution + viewer question tail 'What would YOU wear on Silly Hat Day?', no cliffhanger; rendered 69.5 s",
   "hook_type": "question (why is Zed wearing a pot?) after a worried cold open in the bedroom, linear morning structure",
   "next": "Open slot: no promised teaser. Rotate away from funny mishap and from hall/bedroom; use plaza/bank/bakery/nightstreet, a lead other than Zed, a contest or lost-and-found or helper-saves-the-day archetype, and a different title shape (not a 'Why Is ...?' question); ending can be a cliffhanger or a Next teaser"
+ },
+ {
+  "code": "ep52_globe",
+  "title": "Hand to Hand, the Snow Globe Rolled Home! Who Made It? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep52_globe/ep52_globe.mp4",
+  "vidiq_post_id": "2e8185e5-6778-42eb-9dba-5a0ff32dd4eb",
+  "revision": "748a47a0-d608c5e2",
+  "planned_publish": "2027-01-07T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "lost-and-found journey (Scout idea #4 'The Snow Globe's Long Trip', reworked): Tobias wants to swap his snow globe for a toy train, leans on the swap table, the globe rolls across the square and friends pass it hand to hand to the Toy Shop; it glows, writing underneath shows Gran made it for him, he keeps it instead of swapping; moral: gratitude - a gift carries the love of the person who made it, and kindness is passed hand to hand",
+  "setting": "plaza (day) > bank set as the Toy Shop (dusk) > nightstreet (night, Gran's window); no town/bakery/bedroom/hall",
+  "hook": "A SNOW GLOBE IS ROLLING AWAY!; Tobias is the lead (new, Zed was last), Wren and Baker back, Gran Pearl new; twist at ~55% (BUT THEN the globe began to glow), Gran's-name reveal ~75%, Next teaser cliffhanger; rendered 69.8 s",
+  "hook_type": "action-first (a rolling object and a gasp in the very first shot), opens mid-action then a quick backstory",
+  "next": "MUST make Part 2 payoff 'The Snow Globe's Secret Song' (what song plays inside Tobias's snow globe: cozy music-box mystery, Gran Pearl and Tobias back). Use different sets than plaza/bank/nightstreet if possible, a lead other than Tobias is not required for the payoff but add a new secondary, and avoid a 'Hand to Hand' title shape"
  }
 ]
