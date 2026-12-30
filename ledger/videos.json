@@ -511,5 +511,20 @@
   "hook": "THREE BLINKS ON THE HILL; Ana is the lead (Moss was last), Moss/Juno/Leo back, Nuri new (shy newcomer, tiny), Baker back; twist at ~55% (BUT THEN the prints stop at the bakery door), tag-glow reveal ~85% (Nuri orange); warm resolution + small joke (Baker: keep that sneeze away from my flour) + tail 'Say hello to someone new today!', no cliffhanger; validator est ~91 s (ep49 est 90 s rendered 64 s)",
   "hook_type": "visual clue-first (three blinks of a tiny light on the dark hill in the first shot), linear clue-list structure",
   "next": "Open slot: no promised teaser. Rotate away from mystery and from town/bakery; use bank/hall/plaza/bedroom/nightstreet, a lead other than Ana, a different title shape (a countdown or funny mishap works), and a seasonal tale such as New Year/Three Kings or a contest"
+ },
+ {
+  "code": "ep51_hat",
+  "title": "Why Is Zed Wearing a Flowerpot? Silly Hat Day! #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep51_hat/ep51_hat.mp4",
+  "vidiq_post_id": "5fafe4d5-8ef3-477e-8330-361475ca2dae",
+  "revision": "059ffb9b-9d6c1347",
+  "planned_publish": "2027-01-07T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "funny mishap (Scout idea #5 'Great Jar Mix-Up', reworked as Silly Hat Day): Zed grabs Gran's flowerpot instead of his hat, friends giggle, he almost hides, Dot and Leo/Mia are kind, the seed in the pot sprouts when everyone laughs together and blooms into a sunflower; moral: own your oops, laugh together and don't hide - mistakes can bloom",
+  "setting": "bedroom (dawn glow) > town (day) > academy hall (day) > town (dusk); no plaza/bank/bakery/nightstreet",
+  "hook": "WHY IS ZED WEARING A POT?; Zed is the lead (Ana was last), Mia/Leo/Teacher back, Dot new (tiny, gold paper crown); twist at ~62% (BUT THEN the pot wiggled), sunflower reveal ~88%, warm resolution + viewer question tail 'What would YOU wear on Silly Hat Day?', no cliffhanger; rendered 69.5 s",
+  "hook_type": "question (why is Zed wearing a pot?) after a worried cold open in the bedroom, linear morning structure",
+  "next": "Open slot: no promised teaser. Rotate away from funny mishap and from hall/bedroom; use plaza/bank/bakery/nightstreet, a lead other than Zed, a contest or lost-and-found or helper-saves-the-day archetype, and a different title shape (not a 'Why Is ...?' question); ending can be a cliffhanger or a Next teaser"
  }
 ]
