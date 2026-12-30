@@ -1,0 +1,1149 @@
+{
+ "id": "ep52_globe",
+ "title": "The Snow Globe Rolled Away! Hand to Hand to Home",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "A SNOW GLOBE|IS ROLLING AWAY!",
+  "secs": 2.6,
+  "hl": [
+   "ROLLING",
+   "AWAY"
+  ]
+ },
+ "cast": {
+  "tobias": {
+   "name": "Tobias",
+   "shirt": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "pants": [
+    0.35,
+    0.3,
+    0.25
+   ],
+   "hair": [
+    0.25,
+    0.15,
+    0.08
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.75,
+    0.55,
+    0.4
+   ],
+   "scarf": [
+    0.95,
+    0.45,
+    0.3
+   ],
+   "scale": 0.92
+  },
+  "pearl": {
+   "name": "Gran Pearl",
+   "shirt": [
+    0.65,
+    0.4,
+    0.7
+   ],
+   "pants": [
+    0.3,
+    0.25,
+    0.35
+   ],
+   "hair": [
+    0.82,
+    0.82,
+    0.85
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.9,
+    0.72,
+    0.58
+   ],
+   "scarf": [
+    0.95,
+    0.8,
+    0.85
+   ],
+   "scale": 0.94
+  }
+ },
+ "voices": {
+  "tobias": {
+   "voice": "am_liam",
+   "speed": 0.98,
+   "pitch": 1.08
+  },
+  "pearl": {
+   "voice": "bf_emma",
+   "speed": 0.86,
+   "pitch": 0.9
+  }
+ },
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "What song is hiding inside the snow globe?",
+  "tail_line": "Next: The Snow Globe's Secret Song",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "tobias",
+   "text": "Oh no! My snow globe is rolling away!",
+   "hl": [
+    "rolling",
+    "away"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobias",
+    "move": "push",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "set": "plaza",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.2
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -5,
+      0.9,
+      7.5
+     ],
+     "b": [
+      6,
+      0.9,
+      7.5
+     ],
+     "from_u": 0.15,
+     "to_u": 0.95,
+     "size": 0.45,
+     "col": [
+      0.7,
+      0.9,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "It was Swap Day in Name Tag Town, when friends trade their extra gifts.",
+   "hl": [
+    "Swap Day",
+    "trade"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "tobias",
+     "wren",
+     "baker"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      -3.2,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      0.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      3.2,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "who": "tobias",
+   "text": "I do not need a snow globe. I want the shiny toy train!",
+   "hl": [
+    "not",
+    "toy train"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobias",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "He leaned on the swap table to wave at Wren. Wobble, wobble, wobble!",
+   "hl": [
+    "leaned",
+    "Wobble"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "tobias",
+     "wren"
+    ],
+    "move": "push",
+    "side": 10,
+    "shake": {
+     "at": 2.2,
+     "amp": 0.4
+    }
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      -1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "smile"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.6,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "creak",
+     "at": 1.4
+    },
+    {
+     "kind": "hit",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Roll, roll, roll! Down the steps and across the whole square it went!",
+   "hl": [
+    "Roll",
+    "square"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "tobias",
+     "wren",
+     "baker"
+    ],
+    "move": "pan"
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      -3.2,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      0.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      3.2,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 1.4
+    },
+    {
+     "kind": "step",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -6,
+      0.9,
+      9
+     ],
+     "b": [
+      7,
+      0.9,
+      5.4
+     ],
+     "from_u": 0.05,
+     "to_u": 0.95,
+     "size": 0.45,
+     "col": [
+      0.7,
+      0.9,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Got it! Here, Wren, you are faster than me!",
+   "hl": [
+    "Got it",
+    "faster"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Come on, Tobias! Let us run it to the Toy Shop!",
+   "hl": [
+    "run",
+    "Toy Shop"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "wren",
+     "tobias"
+    ],
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "determined"
+    },
+    {
+     "c": "tobias",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    },
+    {
+     "kind": "step",
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Hand to hand, friend to friend, the little globe rolled all the way there.",
+   "hl": [
+    "Hand to hand",
+    "friend"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "tobias",
+     "wren",
+     "baker"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      -3.2,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      0.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      3.2,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "set": "bank",
+   "time": "dusk",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      6
+     ],
+     "r": 5,
+     "n": 18,
+     "col": [
+      1.0,
+      0.85,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Look inside, Tobias! There is a tiny town in here!",
+   "hl": [
+    "inside",
+    "tiny town"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "wren",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.2
+     ],
+     "r": 2.0,
+     "n": 16,
+     "col": [
+      0.8,
+      0.9,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "tobias",
+   "text": "Huh. I never looked closely before.",
+   "hl": [
+    "never",
+    "closely"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobias",
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Someone made this with so much love. I can tell.",
+   "hl": [
+    "made",
+    "love"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "baker",
+     "tobias"
+    ],
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "tobias",
+     "pos": [
+      1.6,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the globe began to glow, and a tiny tune tinkled out!",
+   "hl": [
+    "BUT THEN",
+    "glow"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "tobias",
+     "wren",
+     "baker"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.2,
+     "amp": 0.4
+    }
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      -3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      0.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.0
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.5,
+     "a": 0.55
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.6
+     ],
+     "r": 4,
+     "n": 28,
+     "col": [
+      0.8,
+      0.9,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "The toy train is right there, Tobias. Do you still want to swap?",
+   "hl": [
+    "toy train",
+    "swap"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "wren",
+     "tobias"
+    ],
+    "move": "pull",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    },
+    {
+     "c": "tobias",
+     "pos": [
+      1.6,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "tobias",
+   "text": "Wait... there is tiny writing under the globe!",
+   "hl": [
+    "Wait",
+    "writing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobias",
+    "move": "push",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "It said, For Tobias, with love, from Gran. She built a whole town inside, just for him.",
+   "hl": [
+    "Gran",
+    "whole town"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobias",
+    "move": "pull",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "glow": false
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.2
+     ],
+     "r": 2.2,
+     "n": 22,
+     "col": [
+      1.0,
+      0.85,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "tobias",
+   "text": "Gran made it. And I almost swapped it away!",
+   "hl": [
+    "Gran",
+    "almost"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "tobias",
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That night, Tobias ran to Gran Pearl's glowing window.",
+   "hl": [
+    "night",
+    "glowing window"
+   ],
+   "cam": {
+    "shot": "establish",
+    "on": [
+     "tobias"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      -3.0,
+      9.0
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "happy",
+     "to": [
+      -1.6,
+      5.6
+     ]
+    }
+   ],
+   "set": "nightstreet",
+   "time": "night",
+   "mood": "calm",
+   "clear": true,
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    },
+    {
+     "kind": "step",
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "who": "tobias",
+   "text": "Thank you, Gran. This is the best gift ever.",
+   "hl": [
+    "Thank you",
+    "best gift"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "tobias",
+     "pearl"
+    ],
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "pearl",
+     "pos": [
+      1.6,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      5.5
+     ],
+     "r": 3,
+     "n": 20
+    }
+   ]
+  },
+  {
+   "who": "pearl",
+   "text": "Oh, Tobi. Now shake it three times, and listen very closely.",
+   "hl": [
+    "shake",
+    "listen"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pearl",
+    "move": "push",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "pearl",
+     "pos": [
+      0.0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Snow swirled, and a song no one in town had ever heard began to play.",
+   "hl": [
+    "Snow swirled",
+    "song"
+   ],
+   "cam": {
+    "shot": "high",
+    "on": [
+     "tobias",
+     "pearl"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "tobias",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock"
+    },
+    {
+     "c": "pearl",
+     "pos": [
+      1.6,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.5
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    },
+    {
+     "kind": "chime",
+     "at": 2.2
+    },
+    {
+     "kind": "gasp",
+     "at": 2.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3.4,
+      5.5
+     ],
+     "b": [
+      0,
+      18,
+      10
+     ],
+     "from_u": 0.2,
+     "to_u": 0.95,
+     "size": 0.7,
+     "col": [
+      0.8,
+      0.9,
+      1.0
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      6,
+      7
+     ],
+     "r": 4,
+     "n": 30,
+     "col": [
+      0.8,
+      0.9,
+      1.0
+     ]
+    }
+   ]
+  }
+ ]
+}
