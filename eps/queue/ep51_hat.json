@@ -1,0 +1,1260 @@
+{
+ "id": "ep51_hat",
+ "title": "Why Is Zed Wearing a Flowerpot? Silly Hat Day!",
+ "style": "cine",
+ "bpm": 84,
+ "hook": {
+  "text": "WHY IS ZED|WEARING A POT?",
+  "secs": 2.6,
+  "hl": [
+   "ZED",
+   "POT"
+  ]
+ },
+ "cast": {
+  "zed": {
+   "hat": "beanie",
+   "hatcol": [
+    0.78,
+    0.4,
+    0.25
+   ],
+   "shirt": [
+    0.55,
+    0.25,
+    0.85
+   ]
+  },
+  "leo": {
+   "hat": "cap",
+   "hatcol": [
+    0.9,
+    0.3,
+    0.3
+   ]
+  },
+  "mia": {
+   "hat": "wizard",
+   "hatcol": [
+    0.5,
+    0.3,
+    0.8
+   ]
+  },
+  "dot": {
+   "name": "Dot",
+   "shirt": [
+    0.95,
+    0.55,
+    0.7
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.35,
+    0.2,
+    0.1
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.9,
+    0.7,
+    0.55
+   ],
+   "hat": "crown",
+   "hatcol": [
+    1.0,
+    0.85,
+    0.2
+   ],
+   "scale": 0.82
+  }
+ },
+ "voices": {
+  "dot": {
+   "voice": "af_nicole",
+   "speed": 1.0,
+   "pitch": 1.15
+  }
+ },
+ "end": {
+  "big": "MISTAKES CAN BLOOM",
+  "small": "Laugh together, own your oops, and never hide.",
+  "tail_line": "What would YOU wear on Silly Hat Day?",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "zed",
+   "text": "Hat Day starts in five minutes! Where is my hat?",
+   "hl": [
+    "Hat Day",
+    "hat"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "set": "bedroom",
+   "time": "dusk",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.2
+    },
+    {
+     "kind": "tick",
+     "at": 0.9
+    },
+    {
+     "kind": "gasp",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Today was Silly Hat Day at Name Tag Academy.",
+   "hl": [
+    "Silly Hat Day"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "zed",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0.4,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 3.5,
+     "n": 18,
+     "col": [
+      1.0,
+      0.85,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Found it! Hat on, tag on, let's go!",
+   "hl": [
+    "Found",
+    "go"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "zed",
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 0.3
+    },
+    {
+     "kind": "ding",
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Zed grabbed Gran's flowerpot by mistake. He never looked in the mirror.",
+   "hl": [
+    "flowerpot",
+    "mirror"
+   ],
+   "cam": {
+    "shot": "establish"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -4,
+      10
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy",
+     "to": [
+      -1.5,
+      6.2
+     ]
+    }
+   ],
+   "set": "town",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.4
+    },
+    {
+     "kind": "step",
+     "at": 1.0
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Zed? Why are you wearing a flowerpot?",
+   "hl": [
+    "flowerpot"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "mia",
+     "zed",
+     "dot"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "dot",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "What? This is my hat... Oh no. It is a pot!",
+   "hl": [
+    "pot"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 1.4,
+     "a": 0.35
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Hee hee! You look like a tiny garden!",
+   "hl": [
+    "tiny",
+    "garden"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "zed"
+    ],
+    "move": "pull",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Everyone is giggling. I think I will hide.",
+   "hl": [
+    "giggling",
+    "hide"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -14,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "sad"
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "dot",
+   "text": "Don't hide! Silly is the whole point today!",
+   "hl": [
+    "hide",
+    "Silly"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "dot",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "dot",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      5.2
+     ],
+     "r": 2,
+     "n": 14
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Zed took a deep breath. He walked into the Academy with his head up.",
+   "hl": [
+    "deep breath",
+    "head up"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "leo",
+     "mia",
+     "dot"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -4.5,
+      9
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "determined",
+     "to": [
+      -1.5,
+      6
+     ]
+    },
+    {
+     "c": "leo",
+     "pos": [
+      -4.8,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "dot",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    },
+    {
+     "kind": "step",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Welcome to Silly Hat Day! Show me your silliest hats!",
+   "hl": [
+    "Welcome",
+    "silliest"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "teacher",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Zed, I think your pot hat is wonderful. It is round and brown and brave!",
+   "hl": [
+    "wonderful",
+    "brave"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mia",
+     "zed"
+    ],
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "leo",
+   "text": "Sorry we giggled, Zed. Your hat is the best one here!",
+   "hl": [
+    "Sorry",
+    "best"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "leo",
+     "zed"
+    ],
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN, the pot wiggled. Something green poked out!",
+   "hl": [
+    "BUT THEN",
+    "green"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "zed",
+    "move": "push",
+    "shake": {
+     "at": 1.8,
+     "amp": 0.5
+    }
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "dot",
+     "pos": [
+      3,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.1
+    },
+    {
+     "kind": "hit",
+     "at": 1.8
+    },
+    {
+     "kind": "gasp",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 1.8,
+     "a": 0.4
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.2,
+      5.4
+     ],
+     "r": 1.6,
+     "n": 16,
+     "col": [
+      0.5,
+      1.0,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "dot",
+   "text": "A sprout! There is a seed in your hat!",
+   "hl": [
+    "sprout",
+    "seed"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "dot",
+    "side": 12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "dot",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "shock"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      5.2
+     ],
+     "r": 2,
+     "n": 14,
+     "col": [
+      0.6,
+      1.0,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Gran's seed! She says it grows when it hears happy laughing!",
+   "hl": [
+    "seed",
+    "happy",
+    "laughing"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": -12,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Then let us all laugh together!",
+   "hl": [
+    "laugh",
+    "together"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "mia",
+     "teacher",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.2
+    },
+    {
+     "kind": "pop",
+     "at": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      6
+     ],
+     "r": 5,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Ha, ha, ha! The sprout grew taller, and taller, and TALLER!",
+   "hl": [
+    "taller",
+    "TALLER"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "zed",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.8,
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.1
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    },
+    {
+     "kind": "chime",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.2,
+      5.4
+     ],
+     "r": 2.2,
+     "n": 24,
+     "col": [
+      0.6,
+      1.0,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "POP! A big golden sunflower bloomed on Zed's head!",
+   "hl": [
+    "POP",
+    "sunflower"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "leo",
+     "mia",
+     "dot",
+     "zed",
+     "teacher"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 0.4,
+     "amp": 0.5
+    }
+   },
+   "actors": [
+    {
+     "c": "leo",
+     "pos": [
+      -5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "shock"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -2.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "shock"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "dot",
+     "pos": [
+      2.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.4
+    },
+    {
+     "kind": "chime",
+     "at": 0.8
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.4,
+     "a": 0.6
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.4,
+      5.4
+     ],
+     "r": 3,
+     "n": 40,
+     "col": [
+      1.0,
+      0.85,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "My mistake grew into a flower! I am so glad I did not hide.",
+   "hl": [
+    "mistake",
+    "flower",
+    "hide"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "side": 10,
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.2
+     ],
+     "r": 2.2,
+     "n": 18,
+     "col": [
+      1.0,
+      0.85,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "That evening, Zed planted his sunflower in Gran's garden.",
+   "hl": [
+    "planted",
+    "garden"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "zed",
+     "dot"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.2,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "gold",
+     "glow": true
+    },
+    {
+     "c": "dot",
+     "pos": [
+      1.6,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    },
+    {
+     "kind": "chime",
+     "at": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      6
+     ],
+     "r": 4,
+     "n": 16,
+     "col": [
+      1.0,
+      0.85,
+      0.35
+     ]
+    }
+   ]
+  }
+ ]
+}
