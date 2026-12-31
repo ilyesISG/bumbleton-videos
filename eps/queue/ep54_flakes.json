@@ -1,0 +1,1390 @@
+{
+ "id": "ep54_flakes",
+ "title": "Catch the Most Snowflakes in 60 Seconds! Who Wins?",
+ "style": "cine",
+ "bpm": 80,
+ "hook": {
+  "text": "5... 4... 3...|SNOWFLAKE CONTEST!",
+  "secs": 2.6,
+  "hl": [
+   "3",
+   "SNOWFLAKE",
+   "CONTEST"
+  ]
+ },
+ "cast": {
+  "ollie": {
+   "name": "Ollie",
+   "shirt": [
+    0.25,
+    0.7,
+    0.75
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.45
+   ],
+   "hair": [
+    0.35,
+    0.2,
+    0.1
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.85,
+    0.65,
+    0.5
+   ],
+   "scarf": [
+    0.95,
+    0.85,
+    0.3
+   ],
+   "scale": 0.9,
+   "hat": "beanie",
+   "hatcol": [
+    0.9,
+    0.35,
+    0.35
+   ]
+  },
+  "priya": {
+   "name": "Priya",
+   "shirt": [
+    0.9,
+    0.4,
+    0.55
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.1,
+    0.07,
+    0.07
+   ],
+   "hairstyle": "long",
+   "skin": [
+    0.62,
+    0.43,
+    0.3
+   ],
+   "scarf": [
+    0.4,
+    0.8,
+    0.5
+   ],
+   "scale": 0.95
+  }
+ },
+ "voices": {
+  "ollie": {
+   "voice": "am_eric",
+   "speed": 0.98,
+   "pitch": 1.1
+  },
+  "priya": {
+   "voice": "af_nova",
+   "speed": 1.02,
+   "pitch": 1.08
+  }
+ },
+ "end": {
+  "big": "LOOK CLOSER",
+  "small": "The tiniest things can be the biggest wonders.",
+  "tail_line": "Happy Snow Day from Name Tag Town!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "teacher",
+   "text": "Five! Four! Three! Two! One! Snow Day contest, everybody outside!",
+   "hl": [
+    "One",
+    "Snow Day"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "teacher",
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "set": "hall",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 0.6
+    },
+    {
+     "kind": "ding",
+     "at": 1.0
+    },
+    {
+     "kind": "ding",
+     "at": 1.4
+    },
+    {
+     "kind": "chime",
+     "at": 1.9
+    },
+    {
+     "kind": "whoosh",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Whoever catches the most snowflakes in one minute wins the Golden Mittens!",
+   "hl": [
+    "one minute",
+    "Golden Mittens"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ollie",
+     "priya",
+     "sam",
+     "teacher"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      -4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "priya",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "set": "plaza",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    },
+    {
+     "kind": "chime",
+     "at": 0.8
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 7,
+     "n": 36,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "priya",
+   "text": "I am going to catch a hundred!",
+   "hl": [
+    "hundred"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 5,
+     "n": 24,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "ollie",
+   "text": "I will try! Ooh... look at that one.",
+   "hl": [
+    "look",
+    "one"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ollie",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 5,
+     "n": 24,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The clock ticked. Priya darted left and right, scooping flakes onto her mitten.",
+   "hl": [
+    "darted",
+    "scooping"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "priya",
+     "sam",
+     "ollie"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      -3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "determined",
+     "to": [
+      -1.0,
+      5.6
+     ]
+    },
+    {
+     "c": "sam",
+     "pos": [
+      0.2,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "happy",
+     "to": [
+      2.0,
+      5.7
+     ]
+    },
+    {
+     "c": "ollie",
+     "pos": [
+      3.4,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.5
+    },
+    {
+     "kind": "step",
+     "at": 1.0
+    },
+    {
+     "kind": "step",
+     "at": 1.5
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 7,
+     "n": 40,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "sam",
+   "text": "Ten! Eleven! Twelve! Snowflakes are fast!",
+   "hl": [
+    "Twelve",
+    "fast"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "sam",
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "sam",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 5,
+     "n": 24,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "ding",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But Ollie just stood still, holding out his mitten, watching each flake float down.",
+   "hl": [
+    "stood still",
+    "float"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ollie",
+    "move": "push",
+    "side": 18
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 5,
+     "n": 28,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "priya",
+   "text": "Ollie, you are not catching any! Hurry!",
+   "hl": [
+    "not catching",
+    "Hurry"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "priya",
+     "ollie"
+    ],
+    "move": "pull",
+    "side": -8
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      -1.7,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry"
+    },
+    {
+     "c": "ollie",
+     "pos": [
+      1.7,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 5,
+     "n": 28,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "ollie",
+   "text": "Each one is different. I want to see every single one.",
+   "hl": [
+    "different",
+    "every single"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ollie",
+    "move": "static",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 5,
+     "n": 22,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Time's up! Priya caught thirty-seven. Sam caught twelve. Ollie caught... none.",
+   "hl": [
+    "thirty-seven",
+    "none"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "priya",
+     "sam",
+     "ollie",
+     "teacher"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      -4.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "ollie",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      4.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.2
+    },
+    {
+     "kind": "ding",
+     "at": 1.6
+    },
+    {
+     "kind": "ding",
+     "at": 2.6
+    },
+    {
+     "kind": "hit",
+     "at": 3.6
+    }
+   ]
+  },
+  {
+   "who": "teacher",
+   "text": "Priya wins the Golden Mittens! Well done, everyone!",
+   "hl": [
+    "Priya",
+    "Golden Mittens"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "teacher",
+     "priya"
+    ],
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "priya",
+     "pos": [
+      1.6,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.6,
+      5.7
+     ],
+     "r": 3,
+     "n": 18,
+     "col": [
+      1.0,
+      0.85,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN the clouds opened, and the plaza turned gold. One huge snowflake drifted onto Ollie's mitten.",
+   "hl": [
+    "BUT THEN",
+    "huge snowflake"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "ollie",
+     "priya",
+     "sam"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 1.0,
+     "amp": 0.25
+    }
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      -3.0,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "priya",
+     "pos": [
+      0.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "time": "dusk",
+   "mood": "magic",
+   "riser": 1.4,
+   "sfx": [
+    {
+     "kind": "riser",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    },
+    {
+     "kind": "chime",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "orb",
+     "a": [
+      -3,
+      8,
+      6.5
+     ],
+     "b": [
+      -3,
+      3.0,
+      5.4
+     ],
+     "from_u": 0.1,
+     "to_u": 0.9,
+     "size": 0.6,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4.0,
+      6
+     ],
+     "r": 6,
+     "n": 26,
+     "col": [
+      1.0,
+      0.85,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "ollie",
+   "text": "Shh... it has six perfect points. Come and look.",
+   "hl": [
+    "six",
+    "perfect points"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "ollie",
+    "move": "push",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5.4
+     ],
+     "r": 2.0,
+     "n": 16,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Priya leaned in. Sam leaned in. Soon the whole square was holding its breath.",
+   "hl": [
+    "leaned in",
+    "holding its breath"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ollie",
+     "priya",
+     "sam",
+     "teacher"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      -1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "priya",
+     "pos": [
+      -4.5,
+      5.9
+     ],
+     "yaw": 160,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.5,
+      5.9
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      4.5,
+      6
+     ],
+     "yaw": 200,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 7,
+     "n": 30,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "priya",
+   "text": "I caught thirty-seven snowflakes, but I never really saw one.",
+   "hl": [
+    "thirty-seven",
+    "never really saw"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 5,
+     "n": 20,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "who": "priya",
+   "text": "Ollie should get the Golden Mittens.",
+   "hl": [
+    "Ollie",
+    "Golden Mittens"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "determined",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5.2
+     ],
+     "r": 2.0,
+     "n": 14,
+     "col": [
+      1.0,
+      0.85,
+      0.6
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "ollie",
+   "text": "They come as a pair! You wear one, I will wear one.",
+   "hl": [
+    "pair",
+    "one"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "ollie",
+     "priya"
+    ],
+    "move": "pull",
+    "side": -8
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      -1.7,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "priya",
+     "pos": [
+      1.7,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Then Ollie's tag glowed a soft, shining cyan. Cyan means curious.",
+   "hl": [
+    "glowed",
+    "curious"
+   ],
+   "cam": {
+    "shot": "high",
+    "on": [
+     "ollie",
+     "priya",
+     "sam",
+     "teacher"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      -4.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "priya",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      4.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "riser": 1.4,
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.0
+    },
+    {
+     "kind": "chime",
+     "at": 1.4
+    },
+    {
+     "kind": "boom",
+     "at": 2.0
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.8,
+     "a": 0.45
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 7,
+     "n": 34,
+     "col": [
+      1.0,
+      0.85,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "The biggest wonders are sometimes the tiniest. You just have to look.",
+   "hl": [
+    "tiniest",
+    "look"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "ollie",
+     "priya",
+     "sam",
+     "teacher"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "ollie",
+     "pos": [
+      -4.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "cyan",
+     "glow": true
+    },
+    {
+     "c": "priya",
+     "pos": [
+      -1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "sam",
+     "pos": [
+      1.5,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "teacher",
+     "pos": [
+      4.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5.0,
+      6.5
+     ],
+     "r": 7,
+     "n": 30,
+     "col": [
+      0.92,
+      0.96,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  }
+ ]
+}
