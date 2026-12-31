@@ -541,5 +541,20 @@
   "hook": "A SNOW GLOBE IS ROLLING AWAY!; Tobias is the lead (new, Zed was last), Wren and Baker back, Gran Pearl new; twist at ~55% (BUT THEN the globe began to glow), Gran's-name reveal ~75%, Next teaser cliffhanger; rendered 69.8 s",
   "hook_type": "action-first (a rolling object and a gasp in the very first shot), opens mid-action then a quick backstory",
   "next": "MUST make Part 2 payoff 'The Snow Globe's Secret Song' (what song plays inside Tobias's snow globe: cozy music-box mystery, Gran Pearl and Tobias back). Use different sets than plaza/bank/nightstreet if possible, a lead other than Tobias is not required for the payoff but add a new secondary, and avoid a 'Hand to Hand' title shape"
+ },
+ {
+  "code": "ep53_song",
+  "title": "The Snow Globe's Secret Song Has One Note Missing #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep53_song/ep53_song.mp4",
+  "vidiq_post_id": "9faeb1c0-1bc1-4db6-a6ac-f19e1ebd8cba",
+  "revision": "5feb1301-b8aa204c",
+  "planned_publish": "2027-01-08T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "gentle musical mystery + courage (Part 2 payoff of ep52 teaser 'The Snow Globe's Secret Song'): the globe's song stops one note short, Lark's flute guesses fail, at Lantern Evening Tobias shyly hums the missing note, and Gran Pearl reveals she left it empty on purpose for him; moral: be brave and share your part, a gift is finished when it is shared",
+  "hook": "ONE NOTE IS MISSING!; Tobias lead again (payoff episode), Gran Pearl back, Lark new (flute girl), Baker back; twist at ~63% (BUT THEN silence after seven notes), gold-glow reveal ~79%, Gran's on-purpose reveal ~84%, warm resolution + small joke (Baker's oven mitt) + viewer question; est. validator 91 s, rendered ~72 s",
+  "hook_type": "surprising statement (the song always stops one note too soon) with a chime-run that cuts to silence in the first shot",
+  "setting": "bakery (day) > town (dusk, Lantern Evening); no plaza/bank/nightstreet/bedroom/hall",
+  "next": "Open slot: no promised teaser. Rotate away from music/gift mystery and from bakery/town-dusk; use bank/hall/plaza/bedroom/nightstreet, a lead other than Tobias, a contest or helper-saves-the-day or team puzzle archetype, a countdown or question hook, and a different title shape (not 'X Has One Note Missing')"
  }
 ]
