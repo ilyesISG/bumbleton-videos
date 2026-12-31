@@ -556,5 +556,20 @@
   "hook_type": "surprising statement (the song always stops one note too soon) with a chime-run that cuts to silence in the first shot",
   "setting": "bakery (day) > town (dusk, Lantern Evening); no plaza/bank/nightstreet/bedroom/hall",
   "next": "Open slot: no promised teaser. Rotate away from music/gift mystery and from bakery/town-dusk; use bank/hall/plaza/bedroom/nightstreet, a lead other than Tobias, a contest or helper-saves-the-day or team puzzle archetype, a countdown or question hook, and a different title shape (not 'X Has One Note Missing')"
+ },
+ {
+  "code": "ep54_flakes",
+  "title": "Catch the Most Snowflakes in 60 Seconds! Who Wins? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep54_flakes/ep54_flakes.mp4",
+  "vidiq_post_id": "b30c754b-e0e9-431b-885c-28c3a659c8bd",
+  "revision": "60fdf093-a5011e17",
+  "planned_publish": "2027-01-08T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "contest + ticking clock (Scout evening idea #1, reworked as a Snow Day contest): Priya catches 37 flakes, Ollie catches none because he watches each one, a huge golden-hour flake lands on his mitten, Priya admits she never really saw one and gives him the Golden Mittens, Ollie shares them as a pair; moral: noticing small wonders beats winning, and a prize shared is bigger. Stand-alone, no teaser",
+  "hook": "5... 4... 3... SNOWFLAKE CONTEST!; Ollie lead (new), Priya new, Teacher and Sam back; twist at ~63% (BUT THEN golden light + huge snowflake), cyan-tag reveal ~89%, warm resolution with no joke and no teaser; validator est. 83 s, rendered 68 s",
+  "hook_type": "countdown (teacher counts five-to-one in the first shot, then a one-minute ticking clock)",
+  "setting": "hall (day) > plaza (day) > plaza (dusk golden light); no bakery/town/bank/nightstreet/bedroom",
+  "next": "Open slot: no promised teaser (stand-alone). Rotate away from contest and from plaza/dusk; try a helper-saves-the-day (Scout idea #3 cocoa pot) or friendship repair (idea #5), a sound-first hook, sets nightstreet/bedroom/bank/bakery, a lead other than Ollie/Priya, and a title that is not a question or countdown"
  }
 ]
