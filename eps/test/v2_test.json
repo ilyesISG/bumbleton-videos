@@ -1,0 +1,406 @@
+{
+ "id": "v2_test",
+ "title": "t",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "TEST|V2",
+  "secs": 1.0,
+  "hl": [
+   "V2"
+  ]
+ },
+ "end": {
+  "big": "END",
+  "small": "x",
+  "tail_line": "y",
+  "tail": 1.0
+ },
+ "shots": [
+  {
+   "who": "narrator",
+   "text": "Daytime, three friends close up with glossy plastic look.",
+   "hl": [
+    "glossy"
+   ],
+   "set": "town",
+   "time": "day",
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "pip",
+     "mia",
+     "leo"
+    ],
+    "move": "push",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "look": "cam"
+    }
+   ]
+  },
+  {
+   "who": "pip",
+   "text": "Look at me!",
+   "hl": [
+    "me"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "pip",
+    "move": "static",
+    "side": -20
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "blue",
+     "glow": true
+    },
+    {
+     "c": "mia",
+     "pos": [
+      9,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "hide": true
+    },
+    {
+     "c": "leo",
+     "pos": [
+      12,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Crane shot rising over the fountain square with a crowd.",
+   "hl": [
+    "Crane"
+   ],
+   "cam": {
+    "shot": "crane",
+    "on": [
+     "pip",
+     "mia",
+     "leo"
+    ],
+    "dir": "up"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "crowd": {
+    "n": 24,
+    "mode": "gather",
+    "focus": [
+     0,
+     6
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Blue hour crowd cheers.",
+   "hl": [
+    "cheers"
+   ],
+   "time": "dusk",
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "pip",
+     "mia",
+     "leo"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      0,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "crowd": {
+    "n": 30,
+    "mode": "cheer",
+    "focus": [
+     0,
+     6
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Crane coming down at night.",
+   "hl": [
+    "down"
+   ],
+   "time": "night",
+   "cam": {
+    "shot": "crane",
+    "on": [
+     "pip",
+     "mia"
+    ],
+    "dir": "down"
+   },
+   "actors": [
+    {
+     "c": "pip",
+     "pos": [
+      -2,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      2,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "crowd": {
+    "n": 12,
+    "mode": "stream"
+   }
+  },
+  {
+   "who": "teacher",
+   "text": "Classroom with glossy plastic and bevels.",
+   "hl": [
+    "Classroom"
+   ],
+   "set": "hall",
+   "time": "day",
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "teacher",
+     "sam"
+    ]
+   },
+   "actors": [
+    {
+     "c": "teacher",
+     "pos": [
+      -2,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    },
+    {
+     "c": "sam",
+     "pos": [
+      2,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "look": "teacher"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Bakery.",
+   "hl": [
+    "Bakery"
+   ],
+   "set": "bakery",
+   "time": "day",
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mia",
+     "leo"
+    ]
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -2,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      2,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "look": "mia"
+    }
+   ]
+  },
+  {
+   "who": "mia",
+   "text": "Plaza at dusk.",
+   "hl": [
+    "Plaza"
+   ],
+   "set": "plaza",
+   "time": "dusk",
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "mia",
+     "leo",
+     "pip"
+    ]
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "leo",
+     "pos": [
+      0,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "pip",
+     "pos": [
+      3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ]
+  }
+ ]
+}
