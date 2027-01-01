@@ -586,5 +586,20 @@
   "hook_type": "sound-first (CLINK, CLINK of a spoon scraping the empty pot in the first shot) + ticking clock (lanterns about to light)",
   "setting": "bank set as the Cocoa Hut (dusk) > nightstreet (dusk > night) > bank (night); no plaza/town/hall/bakery/bedroom",
   "next": "MUST make 'Why Is Everyone Whispering Tonight?' (Scout 12-31 evening idea #4: Hana's Winter Moon picnic, everyone whispers because it is a quiet full-moon evening; Hana lead, gentle and cozy, nobody scared; moral: quiet time together is a gift). Use bedroom window > plaza or town > hilltop/hall (avoid bank/nightstreet), question hook is fine but make the title not a repeat of 'Why Is...?' pattern from ep51, a lead other than Priya, and a different archetype from helper (seasonal tale is the fit)"
+ },
+ {
+  "code": "ep56_whisper",
+  "title": "Shh! The Whole Town Is Whispering Tonight. Guess Why? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep56_whisper/ep56_whisper.mp4",
+  "vidiq_post_id": "4b00307f-d85a-495b-bcb6-f7c317c38a1f",
+  "revision": "22e53393-d17cf0a8",
+  "planned_publish": "2027-01-09T21:30:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "seasonal tale + gentle listening mystery (payoff of ep55 teaser 'Why Is Everyone Whispering Tonight?'): on Winter Moon night the snow sings only for a quiet town; loud Zed shouts at the moon and the singing stops, Hana invites him to sit and listen together, the snow sings again and the Moon Lantern lights; moral: a quiet moment shared together is a gift, and kindness helps a friend fix an oops. Small joke ending (Zed whispers loudly). Stand-alone warm resolution, no next-episode promise",
+  "hook": "Shh... why is the whole town whispering tonight? Hana lead (new lead, Priya absent), Zed loud-joker lead of the conflict, Wren, Baker, Mayor back; twist at ~45% (BUT THEN the snow went silent), moon-lantern glow reveal ~80%; validator est. 94 s, vidIQ import 79.3 s",
+  "hook_type": "question in a quiet opening (Shh... why is the whole town whispering?) from Hana at the moonlit bedroom window",
+  "setting": "bedroom (dusk, moon in window) > town green (dusk > night); no bank/nightstreet/plaza/hall/bakery",
+  "next": "No promised teaser. Free choice next; prefer a stand-alone, brighter daytime story with a different lead than Hana and a set other than bedroom/town (e.g. hall, plaza, bakery, bank), and a title form not using 'Shh!', 'Why is', 'CLINK' or a countdown. Scout 01-01 evening ideas available: 'SPLASH! Puddle Problem' (funny mishap), 'Mr. Otto Lost His Voice' (helper), 'Seven Days, One Seed' (patience), 'Lulu's Kazoo' (contest), 'Who Broke the Snow Globe' (mystery; avoid snow globe repeat from ep52/53)"
  }
 ]
