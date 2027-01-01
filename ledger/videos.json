@@ -571,5 +571,20 @@
   "hook_type": "countdown (teacher counts five-to-one in the first shot, then a one-minute ticking clock)",
   "setting": "hall (day) > plaza (day) > plaza (dusk golden light); no bakery/town/bank/nightstreet/bedroom",
   "next": "Open slot: no promised teaser (stand-alone). Rotate away from contest and from plaza/dusk; try a helper-saves-the-day (Scout idea #3 cocoa pot) or friendship repair (idea #5), a sound-first hook, sets nightstreet/bedroom/bank/bakery, a lead other than Ollie/Priya, and a title that is not a question or countdown"
+ },
+ {
+  "code": "ep55_cocoa",
+  "title": "CLINK! The Cocoa Pot Is Empty and the Town Is Coming! #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep55_cocoa/ep55_cocoa.mp4",
+  "vidiq_post_id": "df7a4d5d-9b39-40cc-9a40-364cf812e192",
+  "revision": "94058999-cbbef70f",
+  "planned_publish": "2027-01-09T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "helper-saves-the-day + seasonal Cocoa Evening (Scout 12-31 evening idea #3 'CLINK! The Cocoa Pot Is Empty!'): Priya runs door to door for one spoonful of cocoa from each neighbour (Baker, Mayor), the pot is still nearly empty, shy new Hana arrives late with a tiny spoonful, Priya says every spoonful counts, Hana's spoon makes the pot glow and fill to the brim; moral: small gifts from many hands fill a big pot, and the tiniest gift counts. Small joke (Zed's warm water + giant marshmallow)",
+  "hook": "CLINK, CLINK! Oh no, the cocoa pot is empty!; Priya lead again (Ollie led ep54), Hana new (tiny girl, pink glow tag at reveal), Wren, Zed, Baker, Mayor back; twist at ~59% (BUT THEN the pot still looks almost empty), glow reveal ~82%; ends with a next-episode teaser; validator est. 93 s, rendered 75 s",
+  "hook_type": "sound-first (CLINK, CLINK of a spoon scraping the empty pot in the first shot) + ticking clock (lanterns about to light)",
+  "setting": "bank set as the Cocoa Hut (dusk) > nightstreet (dusk > night) > bank (night); no plaza/town/hall/bakery/bedroom",
+  "next": "MUST make 'Why Is Everyone Whispering Tonight?' (Scout 12-31 evening idea #4: Hana's Winter Moon picnic, everyone whispers because it is a quiet full-moon evening; Hana lead, gentle and cozy, nobody scared; moral: quiet time together is a gift). Use bedroom window > plaza or town > hilltop/hall (avoid bank/nightstreet), question hook is fine but make the title not a repeat of 'Why Is...?' pattern from ep51, a lead other than Priya, and a different archetype from helper (seasonal tale is the fit)"
  }
 ]
