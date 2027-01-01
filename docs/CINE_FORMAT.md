@@ -42,3 +42,15 @@ Props (shot key `props`): `{k:"cake",pos:[x,z],y,frosting}`, `{k:"countdown",pos
 SFX: click, creak, scratch, wind, tick, heartbeat, hum (four-note hum), plus whoosh/hit/boom/riser/shimmer.
 Story recipe: hook rule -> normal life -> the rule everyone follows -> a friend changes -> clues counted by the hero -> the secret reveal at 60% -> the plan -> climax at the doors -> cliffhanger. Keep it a gentle mystery for kids: nobody is hurt; the "scary" part is people who stopped laughing.
 Beware: wall objects are sorted by their centre; give back walls a centre behind everything in front of them.
+
+
+## Look v2 (default since 2027-01-01) - set `"look":"classic"` on an episode to get the old flat look
+The renderer is still a flat-shaded quad rasteriser (cairo), so these effects are *approximations* of the real techniques:
+- **Beveled edges**: screen-space chamfer rims (light on lit edges, dark on the others) on blocks bigger than ~16 px.
+- **Modular buildings** (`engine/cine_kit.py`): houses are assembled from modules (plinth, door bay, shop bay with striped awning and hanging sign, upper floors with shutters, flower boxes and curtains, timber bands, jetty, gable/hip/mansard roofs, dormers, chimneys), seeded per house. Windows are lit at blue hour and night.
+- **Face rig with eyeline**: sclera, iris, pupil, catchlight, upper eyelids (mood + blink), brows that lift while talking. Actors look at the talker, the talker looks at the nearest listener, plus micro-saccades; the head leads and the eyes finish the turn. Override per actor per shot with `"look": "<cast id>" | "cam" | [x, z]`; `"address":"cam"` on a talker makes them look at the lens near the end of the line.
+- **Clearcoat plastic + roughness map**: per-face material (roughness, clearcoat, bevel). A glossy highlight travels across faces as the camera moves, broken up by a scuff/scratch roughness texture, plus a fresnel rim.
+- **Blue hour**: `"time":"bluehour"`. In v2 `"dusk"` is rendered as blue hour (cool key, warm lamps and windows, glowing light pools on the ground, cool/warm grade). `"warm_dusk": true` on the episode keeps the old orange dusk.
+- **Global illumination (baked)**: ray-baked ambient occlusion and one-bounce colour bleeding for static sets (`engine/gi.py`, cached in `engine/out/_gi`), hemisphere ambient for moving objects, soft contact shadows under every character.
+- **Crowd simulation** (`engine/cine_crowd.py`): steering agents (seek/arrival, separation, avoidance of the cast and the fountain). Default: 10 townsfolk wandering in `town` and `plaza`. Episode or shot key `"crowd": {"n": 24, "mode": "wander|stream|gather|cheer|watch", "focus": [x, z], "area": [x0, z0, x1, z1], "speed": 1.0, "dir": 1}`; `"crowd": false` turns it off (use it for an empty street). A spec stays active until the next one or a set change.
+- **Crane shot**: `"cam": {"shot": "crane", "on": [...], "dir": "up" | "down", "sweep": 42, "dist": 9, "h0": 6, "h1": 44, "fov0": 46, "fov1": 54}` rides a jib arc around the subject while rising or sinking and lengthening the arm.

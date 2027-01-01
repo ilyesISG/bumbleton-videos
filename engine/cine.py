@@ -12,6 +12,10 @@ import cairo
 from r3d import Camera, draw_soups, W, H, norm, rot_y
 import cine_world as cw
 import cine_sets as cs
+import cine_crowd as cc
+import gi as gimod
+import zlib
+from r3d import draw_soups_v2
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_part import text, twidth, circle, star4, clamp, lerp, smooth, pop   # noqa
@@ -56,6 +60,7 @@ DEFAULT_CAST = {
 # ------------------------------------------------------------------ episode loading
 def load_ep(path):
     ep = json.load(open(path))
+    cw.V2 = (ep.get('look', 'v2') != 'classic')
     ep.setdefault('bpm', 78)
     voices = {k: dict(v) for k, v in DEFAULT_VOICES.items()}
     for k, v in ep.get('voices', {}).items():
@@ -338,16 +343,57 @@ def make_audio(epath, outdir):
 STATIC = {}
 
 
+GI_DIR = os.path.join(HERE, 'out', '_gi')
+
+
+def static_class(tod):
+    """Which static build to use: 'night' builds have lit windows and lamps (night, blue hour and, in v2, dusk)."""
+    if cw.V2:
+        return 'night' if tod in ('night', 'bluehour', 'dusk') else 'day'
+    return 'night' if tod == 'night' else 'day'
+
+
+def resolve_ltod(ep, setname, tod):
+    ltod = cs.SET_LIGHT.get(setname) or tod
+    if cw.V2 and ltod == 'dusk' and not ep.get('warm_dusk'):
+        ltod = 'bluehour'                      # look v2: evening scenes get cool blue-hour light with warm practicals
+    return ltod
+
+
 def get_static(setname, tod):
-    key = (setname, tod)
+    key = (setname, tod, cw.V2)
     if key not in STATIC:
+        cw.BUILD_TOD = tod
         if setname == 'hall':
-            STATIC[key] = cw.build_hall(tod)
+            st = cw.build_hall(tod)
         elif setname in cs.SETS:
-            STATIC[key] = cs.SETS[setname](tod)
+            st = cs.SETS[setname](tod)
         else:
-            STATIC[key] = cw.build_town(tod)
+            st = cw.build_town(tod)
+        if cw.V2:
+            bake_gi_cached(st, f'{setname}_{tod}')
+        STATIC[key] = st
     return STATIC[key]
+
+
+def bake_gi_cached(st, name):
+    """Ray-baked ambient occlusion and colour bounce for a static set (about 10-20 s), cached on disk for the worker processes."""
+    os.makedirs(GI_DIR, exist_ok=True)
+    f = os.path.join(GI_DIR, name + '.npz')
+    if os.path.exists(f):
+        try:
+            z = np.load(f)
+            if len(z['OU']) == len(st.Q):
+                st.GI = dict(OU=z['OU'], OH=z['OH'], BG=z['BG'], BC=z['BC']); return
+        except Exception:
+            pass
+    gimod.bake(st)
+    if st.GI is not None:
+        try:
+            tmp = f + f'.{os.getpid()}.tmp.npz'
+            np.savez(tmp, **st.GI); os.replace(tmp, f)
+        except Exception:
+            pass
 
 
 class Show:
@@ -391,6 +437,7 @@ class Show:
                 state[k] = v2
         for r in self.shots:
             r['cam'] = self.resolve_cam(r)
+        self.crowd = cc.CrowdPlan(self) if cw.V2 else None
 
     def actor_pos(self, a, u):
         p0 = a.get('pos', [0, 0]); p1 = a.get('to', p0)
@@ -420,6 +467,29 @@ class Show:
                 px, pz = a.get('pos', [0, 0])
                 a['yaw'] = math.degrees(math.atan2(tx - px, tz - pz))
 
+    def crane_cam(self, r, c, cx, cz, yaw, side, dist, ty):
+        """Jib-arm move: the camera rides an arc around the subject while rising (dir 'up') or sinking (dir 'down'),
+        the arm lengthens, the lens widens a little. Keys: dir, sweep (deg), dist, h0/h1 (elevation deg), fov0/fov1."""
+        up = c.get('dir', 'up') != 'down'
+        sweep = math.radians(c.get('sweep', 42)); dd_ = c.get('dist', max(9.0, dist)); R0 = dd_ * 0.82; R1 = dd_ * 1.7
+        el0, el1 = math.radians(c.get('h0', 6)), math.radians(c.get('h1', 44))
+        f0, f1 = c.get('fov0', 46), c.get('fov1', 54)
+        outdoor = r['set'] in ('town', 'plaza')
+        pts = []
+        n = 9
+        for j in range(n):
+            t = j / (n - 1); e = smooth(t)
+            if not up:
+                e = 1 - e
+            el = lerp(el0, el1, e); R = lerp(R0, R1, e); az = yaw + side + lerp(-sweep / 2, sweep / 2, t if up else 1 - t)
+            hd = R * math.cos(el)
+            eye = [cx + math.sin(az) * hd, max(0.9, 0.9 + R * math.sin(el)), cz + math.cos(az) * hd]
+            if outdoor:
+                eye[0] = max(-10.5, min(10.5, eye[0]))
+            tgt = [cx, lerp(3.0, 2.3, e) + (ty - 3.2) * 0.3, cz]
+            pts.append(dict(eye=eye, tgt=tgt, fov=lerp(f0, f1, e)))
+        return dict(path=pts, a=pts[0], b=pts[-1], shake=c.get('shake'))
+
     def resolve_cam(self, r):
         sh = r['sh']; self.resolve_yaws(r)
         c = sh.get('cam', {'shot': 'medium'})
@@ -448,6 +518,8 @@ class Show:
         dist, ey, ty, fov = P
         if len(pts) > 1:
             dist = max(dist, (2 * spread + 3.0) / 0.52)
+        if shot == 'crane':
+            return self.crane_cam(r, c, cx, cz, yaw, side, dist, ty)
         if shot in ('aerial', 'drone'):
             x0 = c.get('x', 0)
             if shot == 'aerial':
@@ -549,7 +621,19 @@ def draw_orb(ctx, cam, a, b, u, col=(1.0, 0.8, 0.3), size=0.9):
     circle(ctx, float(sx[0]), float(sy[0]), r, (1, 1, 0.9), 1.0)
 
 
+def _cr(p0, p1, p2, p3, t):
+    return [0.5 * ((2 * p1[i]) + (-p0[i] + p2[i]) * t + (2 * p0[i] - 5 * p1[i] + 4 * p2[i] - p3[i]) * t * t + (-p0[i] + 3 * p1[i] - 3 * p2[i] + p3[i]) * t ** 3) for i in range(len(p1))]
+
+
 def keyframe(c, u):
+    if c.get('path'):
+        pts = c['path']; n = len(pts) - 1
+        f = clamp(u) * n; j = min(int(f), n - 1); t = f - j
+        g = lambda k_, key: pts[max(0, min(n, k_))][key]
+        eye = _cr(g(j - 1, 'eye'), g(j, 'eye'), g(j + 1, 'eye'), g(j + 2, 'eye'), t)
+        tgt = _cr(g(j - 1, 'tgt'), g(j, 'tgt'), g(j + 1, 'tgt'), g(j + 2, 'tgt'), t)
+        fov = lerp(pts[j]['fov'], pts[j + 1]['fov'], t)
+        return eye, tgt, fov
     k = smooth(u)
     a, b = c['a'], c['b']
     eye = [lerp(a['eye'][i], b['eye'][i], k) for i in range(3)]
@@ -612,6 +696,165 @@ def draw_hook(ctx, hk, t):
     ctx.restore()
 
 
+
+# ------------------------------------------------------------------ eyeline (look v2)
+def _seed(name):
+    return (zlib.crc32(name.encode()) % 1000) / 37.0
+
+
+def _head_pt(show, r, k, u):
+    a = r['acts'][k]; p = show.actor_pos(a, u)
+    sc = a.get('scale', 1.0) * show.ep['cast'].get(k, {}).get('scale', 1.0)
+    return np.array([p[0], 3.05 * sc, p[1]])
+
+
+def gaze_target(show, r, k, u, eye):
+    """World point an actor looks at: explicit "look" key, else the talker (listeners) or the nearest listener (talker)."""
+    a = r['acts'][k]; sh = r['sh']
+    acts = {kk: v for kk, v in r['acts'].items() if not v.get('hide')}
+    lk = a.get('look')
+    if lk is not None:
+        if lk == 'cam':
+            return np.array(eye, dtype=float)
+        if isinstance(lk, str) and lk in acts and lk != k:
+            return _head_pt(show, r, lk, u)
+        if isinstance(lk, (list, tuple)):
+            return np.array([lk[0], 2.6, lk[1]]) if len(lk) == 2 else np.array(lk, dtype=float)
+    me = _head_pt(show, r, k, u)
+    others = [kk for kk in acts if kk != k]
+    near = min(others, key=lambda kk: np.linalg.norm(_head_pt(show, r, kk, u) - me)) if others else None
+    talker = sh.get('who') if sh.get('text') else None
+    if talker == k:
+        if near is None or u > 0.86 and a.get('address') == 'cam':
+            return np.array(eye, dtype=float)
+        return _head_pt(show, r, near, u)
+    if talker in acts:
+        return _head_pt(show, r, talker, u)
+    if near is not None and np.linalg.norm(_head_pt(show, r, near, u) - me) < 11:
+        return _head_pt(show, r, near, u)
+    return np.array(eye, dtype=float)
+
+
+def _angles(hp, tgt, yaw):
+    v = tgt - hp
+    c, sn = math.cos(yaw), math.sin(yaw)
+    lx = v[0] * c - v[2] * sn; lz = v[0] * sn + v[2] * c
+    yr = math.atan2(lx, lz); pitch = math.atan2(v[1], math.hypot(lx, lz))
+    return max(-2.2, min(2.2, yr)), pitch
+
+
+def gaze_state(show, idx, k, u, T, yaw, eye, talking, emo):
+    """(gx, gy, head_yaw, head_pitch) for actor k: head leads, eyes finish the turn, plus micro-saccades and glances."""
+    r = show.shots[idx]
+    hp = _head_pt(show, r, k, u)
+    tgt = gaze_target(show, r, k, u, eye)
+    yr, pitch = _angles(hp, tgt, yaw)
+    sd = _seed(k)
+    # saccades: a new small offset every ~0.9 s, eased over 0.15 s
+    n = math.floor(T / 0.9 + sd); ph = (T / 0.9 + sd) - n
+    rr = lambda m: (math.sin(m * 12.9898 + sd * 78.233) * 43758.5453) % 1.0
+    e = smooth(clamp(ph / 0.17))
+    ox = lerp(rr(n - 1), rr(n), e) - 0.5; oy = lerp(rr(n + 77), rr(n + 78), e) - 0.5
+    if emo in ('sad', 'worry') and talking < 0.05:                 # look down / aside when upset and not speaking
+        yr += 0.35 * (1 if sd % 2 < 1 else -1); pitch -= 0.35
+    hy = max(-0.6, min(0.6, yr * 0.5)); hpch = max(-0.4, min(0.35, -pitch * 0.5))
+    gx = (yr - hy) / 0.55 + ox * 0.28; gy = (pitch * 0.5) / 0.3 + oy * 0.22
+    hpch += 0.05 * math.sin(T * 7.0 + sd) * talking                # a little nod while speaking
+    return max(-1, min(1, gx)), max(-1, min(1, gy)), hy, hpch
+
+
+# ------------------------------------------------------------------ look v2 extras: contact shadows, light pools, glows, grade
+def _ground_poly(cam, x, z, rx, rz, n=16, y=0.03):
+    ang = np.linspace(0, 2 * math.pi, n, endpoint=False)
+    P = np.stack([x + rx * np.cos(ang), np.full(n, y), z + rz * np.sin(ang)], 1)
+    if ((P - cam.eye) @ cam.f).min() < 0.5:
+        return None
+    sx, sy, _ = cam.project(P)
+    return sx, sy
+
+
+def draw_ground_decals(ctx, cam, static, shadow_pts, crowd_marks, ltod, T):
+    """Soft contact shadows under cast and crowd, and warm light pools under lamps and shop windows after dark."""
+    for (x, z, sc) in shadow_pts:
+        pl = _ground_poly(cam, x, z, 1.25 * sc, 1.05 * sc)
+        if pl is None:
+            continue
+        sx, sy = pl; cx_, cy_ = float(sx.mean()), float(sy.mean()); rad = float(max(sx.max() - sx.min(), sy.max() - sy.min())) / 2
+        g = cairo.RadialGradient(cx_, cy_, 0, cx_, cy_, max(rad, 2.0))
+        g.add_color_stop_rgba(0, 0, 0, 0.05, 0.46); g.add_color_stop_rgba(0.6, 0, 0, 0.05, 0.26); g.add_color_stop_rgba(1, 0, 0, 0.05, 0.0)
+        ctx.move_to(sx[0], sy[0])
+        for j in range(1, len(sx)):
+            ctx.line_to(sx[j], sy[j])
+        ctx.close_path(); ctx.set_source(g); ctx.fill()
+    for (x, z, sc) in crowd_marks:
+        pl = _ground_poly(cam, x, z, 0.9, 0.75, n=10)
+        if pl is None:
+            continue
+        sx, sy = pl; cx_, cy_ = float(sx.mean()), float(sy.mean()); rad = float(max(sx.max() - sx.min(), sy.max() - sy.min())) / 2
+        g = cairo.RadialGradient(cx_, cy_, 0, cx_, cy_, max(rad, 2.0))
+        g.add_color_stop_rgba(0, 0, 0, 0.05, 0.34); g.add_color_stop_rgba(1, 0, 0, 0.05, 0.0)
+        ctx.move_to(sx[0], sy[0])
+        for j in range(1, len(sx)):
+            ctx.line_to(sx[j], sy[j])
+        ctx.close_path(); ctx.set_source(g); ctx.fill()
+    if ltod in ('night', 'bluehour', 'dusk'):
+        a_ = 0.30 if ltod == 'bluehour' else 0.36
+        ctx.save(); ctx.set_operator(cairo.OPERATOR_ADD)
+        for e in static.emit:
+            if not e['pool']:
+                continue
+            x, y, z = e['pos']
+            pl = _ground_poly(cam, x, z, e['r'], e['r'] * 0.9, n=18, y=0.04)
+            if pl is None:
+                continue
+            sx, sy = pl
+            if sx.max() < -50 or sx.min() > W + 50 or sy.max() < -50 or sy.min() > H + 50:
+                continue
+            cx_, cy_ = float(sx.mean()), float(sy.mean()); rad = float(max(sx.max() - sx.min(), sy.max() - sy.min())) / 2
+            col = e['col']
+            g = cairo.RadialGradient(cx_, cy_, 0, cx_, cy_, max(rad, 2.0))
+            g.add_color_stop_rgba(0, col[0], col[1], col[2], a_); g.add_color_stop_rgba(0.5, col[0], col[1], col[2], a_ * 0.42); g.add_color_stop_rgba(1, col[0], col[1], col[2], 0)
+            ctx.move_to(sx[0], sy[0])
+            for j in range(1, len(sx)):
+                ctx.line_to(sx[j], sy[j])
+            ctx.close_path(); ctx.set_source(g); ctx.fill()
+        ctx.restore()
+
+
+def draw_emitter_glows(ctx, cam, static, ltod, T):
+    if ltod not in ('night', 'bluehour', 'dusk') or not static.emit:
+        return
+    k = 0.55 if ltod == 'bluehour' else 0.7
+    for e in static.emit:
+        d = np.array(e['pos']) - cam.eye
+        z = float(d @ cam.f)
+        if z < 1.5 or z > 110:
+            continue
+        sx, sy, _ = cam.project(np.array(e['pos']))
+        x, y = float(sx[0]), float(sy[0])
+        if x < -200 or x > W + 200 or y < -200 or y > H + 200:
+            continue
+        r = float(cam.focal * e['r'] * (0.55 if e['kind'] == 'window' else 0.7) / z)
+        flick = 1.0 + (0.04 * math.sin(T * 9 + e['pos'][0]) if e['kind'] == 'lamp' else 0.0)
+        glow_sprite(ctx, x, y, r, e['col'], (0.30 if e['kind'] == 'window' else 0.42) * k * flick)
+
+
+def grade(ctx, ltod):
+    """Cheap colour grade with blend modes: cool shadows / warm horizon at blue hour, a touch of contrast elsewhere."""
+    ctx.save()
+    if ltod == 'bluehour':
+        g = cairo.LinearGradient(0, 0, 0, H)
+        g.add_color_stop_rgba(0, 0.30, 0.40, 1.0, 0.34); g.add_color_stop_rgba(0.55, 0.55, 0.55, 0.85, 0.10); g.add_color_stop_rgba(1, 1.0, 0.62, 0.42, 0.22)
+        ctx.set_operator(cairo.OPERATOR_SOFT_LIGHT); ctx.set_source(g); ctx.paint()
+    elif ltod == 'night':
+        ctx.set_operator(cairo.OPERATOR_SOFT_LIGHT); ctx.set_source_rgba(0.35, 0.45, 1.0, 0.22); ctx.paint()
+    else:
+        g = cairo.LinearGradient(0, 0, 0, H)
+        g.add_color_stop_rgba(0, 0.9, 0.95, 1.0, 0.10); g.add_color_stop_rgba(1, 1.0, 0.9, 0.75, 0.12)
+        ctx.set_operator(cairo.OPERATOR_SOFT_LIGHT); ctx.set_source(g); ctx.paint()
+    ctx.restore()
+
+
 def draw_frame(ctx, T, show, cache):
     ep = show.ep; tl = show.tl
     n = len(show.shots)
@@ -635,11 +878,11 @@ def draw_frame(ctx, T, show, cache):
             tgt = [tgt[0] + dec * math.sin(q * 53), tgt[1] + dec * math.cos(q * 71), tgt[2]]
     # end-card slow push on the last shot
     cam = Camera(eye, tgt, fov)
-    ltod = cs.SET_LIGHT.get(r['set']) or tod
+    ltod = resolve_ltod(ep, r['set'], tod)
     light = cw.make_light(ltod)
     cw.draw_sky(ctx, cam, ltod, T)
-    static = get_static(r['set'], 'night' if tod == 'night' else 'day')
-    soups = [static]; fxp = []
+    static = get_static(r['set'], static_class(ltod if r['set'] not in cs.INDOOR else tod))
+    soups = [static]; fxp = []; shadow_pts = []
     talker = sh.get('who') if sh.get('text') else None
     speaking = bool(sh.get('text')) and T < ti['speech_end']
     for k, a in r['acts'].items():
@@ -668,12 +911,29 @@ def draw_frame(ctx, T, show, cache):
         glw = a.get('glow')
         if glw and a.get('glow_at') is not None and lt < a['glow_at'] * dur:
             glw = None
-        sp, fxs = cw.build_actor(look, pos, yaw, anim, T, talking, emo, tag, glw, scale=a.get('scale', 1.0), blink_seed=hash(a['c']) % 10 / 3.0,
-                                 sink=a.get('sink', 0.0), opts=dict(hold=a.get('hold'), tally=a.get('tally')))
+        gz = (0.0, 0.0); hd = (0.0, 0.0)
+        if cw.V2:
+            g0 = gaze_state(show, idx, k, u, T, yaw, eye, talking, emo)
+            if lt < 0.22 and idx > 0 and show.shots[idx - 1]['set'] == r['set'] and k in show.shots[idx - 1]['acts'] and not show.shots[idx - 1]['acts'][k].get('hide'):
+                g1 = gaze_state(show, idx - 1, k, 1.0, T, yaw, eye, 0.0, emo)
+                e_ = smooth(clamp(lt / 0.22)); g0 = tuple(lerp(g1[i], g0[i], e_) for i in range(4))
+            gz = (g0[0], g0[1]); hd = (g0[2], g0[3])
+        sp, fxs = cw.build_actor(look, pos, yaw, anim, T, talking, emo, tag, glw, scale=a.get('scale', 1.0), blink_seed=_seed(a['c']) / 3.0,
+                                 sink=a.get('sink', 0.0), opts=dict(hold=a.get('hold'), tally=a.get('tally')), gaze=gz, head=hd)
         soups.append(sp); fxp.extend(fxs)
+        shadow_pts.append((pos[0], pos[1], a.get('scale', 1.0) * look.get('scale', 1.0)))
     for pp in sh.get('props', []):
         soups.append(cs.build_prop(pp, T))
-    draw_soups(ctx, cam, light, soups)
+    if cw.V2:
+        crowd_marks = []
+        if show.crowd is not None:
+            csoup, crowd_marks = show.crowd.soup_at(T, cam)
+            soups.append(csoup)
+        hook = lambda c_, cam_: draw_ground_decals(c_, cam_, static, shadow_pts, crowd_marks, ltod, T)
+        draw_soups_v2(ctx, cam, light, soups, cfg=dict(bevel=True, gloss=True), hook=hook)
+        draw_emitter_glows(ctx, cam, static, ltod, T)
+    else:
+        draw_soups(ctx, cam, light, soups)
     for (pos, col, rad) in fxp:
         sx, sy, z = cam.project(pos)
         glow_sprite(ctx, float(sx[0]), float(sy[0]), float(cam.focal * rad * 1.5 / z[0]), col, 0.65)
@@ -701,6 +961,8 @@ def draw_frame(ctx, T, show, cache):
         elif kind == 'darken':
             ctx.set_source_rgba(0, 0, 0, f.get('a', 0.4)); ctx.paint()
     vignette(ctx, 0.42 if tod in ('night', 'storm') else 0.30)
+    if cw.V2:
+        grade(ctx, ltod)
     # hook banner (cold open)
     draw_hook(ctx, ep.get('hook'), T)
     # captions
@@ -777,6 +1039,11 @@ def main():
         show = setup(epath, outdir); worker(show, int(sys.argv[3]), int(sys.argv[4]), sys.argv[5])
     elif cmd == 'build':
         total = make_audio(epath, outdir); n = int(total * FPS)
+        if cw.V2:    # bake the GI of every static set once, before the workers start (they load it from disk)
+            show0 = setup(epath, outdir)
+            for r0 in show0.shots:
+                lt0 = resolve_ltod(ep, r0['set'], r0['tod'])
+                get_static(r0['set'], static_class(lt0 if r0['set'] not in cs.INDOOR else r0['tod']))
         parts = int(os.environ.get('PARTS', '4')); edges = [round(i * n / parts) for i in range(parts + 1)]
         ps = [subprocess.Popen([sys.executable, __file__, 'part', epath, str(edges[i]), str(edges[i + 1]), f'{outdir}/p{i}.mp4']) for i in range(parts)]
         for p_ in ps:
