@@ -54,3 +54,10 @@ The renderer is still a flat-shaded quad rasteriser (cairo), so these effects ar
 - **Global illumination (baked)**: ray-baked ambient occlusion and one-bounce colour bleeding for static sets (`engine/gi.py`, cached in `engine/out/_gi`), hemisphere ambient for moving objects, soft contact shadows under every character.
 - **Crowd simulation** (`engine/cine_crowd.py`): steering agents (seek/arrival, separation, avoidance of the cast and the fountain). Default: 10 townsfolk wandering in `town` and `plaza`. Episode or shot key `"crowd": {"n": 24, "mode": "wander|stream|gather|cheer|watch", "focus": [x, z], "area": [x0, z0, x1, z1], "speed": 1.0, "dir": 1}`; `"crowd": false` turns it off (use it for an empty street). A spec stays active until the next one or a set change.
 - **Crane shot**: `"cam": {"shot": "crane", "on": [...], "dir": "up" | "down", "sweep": 42, "dist": 9, "h0": 6, "h1": 44, "fov0": 46, "fov1": 54}` rides a jib arc around the subject while rising or sinking and lengthening the arm.
+
+### Producer checklist for Look v2 (use these so episodes look varied, not templated)
+- Use ONE `crane` shot per episode where it fits (opening establish of the set, or the big reveal), not in every episode.
+- In town/plaza scenes, set a `crowd` spec that matches the story beat: `gather` + `focus` when something is discovered, `cheer` at a happy payoff, `watch` during a contest, `stream` for a parade or race; use `"crowd": false` for an empty or hushed street.
+- Use per-shot `"look"` eyeline targets on key beats (a character glancing at a clue, at a friend, or `"cam"` for a joke); `"address":"cam"` for a line spoken to the audience.
+- Vary `time` between `day`, `bluehour` and `night` across consecutive episodes; avoid repeating the same time of day as the previous episode when the story allows.
+- Do not use `"look":"classic"` unless a render problem forces it. Keep all content kid-safe: crowds are cheerful townsfolk only.
