@@ -1,0 +1,1325 @@
+{
+ "id": "ep55_cocoa",
+ "title": "CLINK! The Cocoa Pot Is Empty and the Town Is Coming",
+ "style": "cine",
+ "bpm": 76,
+ "hook": {
+  "text": "THE COCOA POT|IS EMPTY!",
+  "secs": 2.6,
+  "hl": [
+   "COCOA",
+   "EMPTY"
+  ]
+ },
+ "cast": {
+  "priya": {
+   "name": "Priya",
+   "shirt": [
+    0.9,
+    0.4,
+    0.55
+   ],
+   "pants": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.1,
+    0.07,
+    0.07
+   ],
+   "hairstyle": "long",
+   "skin": [
+    0.62,
+    0.43,
+    0.3
+   ],
+   "scarf": [
+    0.4,
+    0.8,
+    0.5
+   ],
+   "scale": 0.95
+  },
+  "hana": {
+   "name": "Hana",
+   "shirt": [
+    0.7,
+    0.6,
+    0.95
+   ],
+   "pants": [
+    0.35,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.12,
+    0.08,
+    0.1
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.9,
+    0.72,
+    0.55
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.6,
+    0.75
+   ],
+   "scarf": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "scale": 0.78
+  }
+ },
+ "voices": {
+  "priya": {
+   "voice": "af_nova",
+   "speed": 1.02,
+   "pitch": 1.08
+  },
+  "hana": {
+   "voice": "af_jessica",
+   "speed": 1.0,
+   "pitch": 1.22
+  }
+ },
+ "shots": [
+  {
+   "who": "priya",
+   "text": "CLINK, CLINK! Oh no, the cocoa pot is empty!",
+   "hl": [
+    "CLINK",
+    "empty"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "green",
+     "glow": true
+    }
+   ],
+   "set": "bank",
+   "time": "dusk",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.2
+    },
+    {
+     "kind": "hit",
+     "at": 0.75
+    },
+    {
+     "kind": "gasp",
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "It was Cocoa Evening, and Priya was in charge of the big pot.",
+   "hl": [
+    "Cocoa Evening",
+    "big pot"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "priya",
+     "wren",
+     "zed"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      -3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.5,
+      7
+     ],
+     "r": 4,
+     "n": 18
+    }
+   ]
+  },
+  {
+   "who": "priya",
+   "text": "The town comes when the lanterns light. That is almost now!",
+   "hl": [
+    "lanterns",
+    "now"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": -15
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      -1.6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "hide": true
+    },
+    {
+     "c": "zed",
+     "hide": true
+    }
+   ],
+   "mood": "tense",
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 1.2
+    },
+    {
+     "kind": "tick",
+     "at": 2.1
+    },
+    {
+     "kind": "tick",
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "The shops are closed. We will never find enough cocoa!",
+   "hl": [
+    "closed",
+    "never"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "wren",
+     "priya"
+    ],
+    "move": "static",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    },
+    {
+     "c": "priya",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Warm water with one giant marshmallow?",
+   "hl": [
+    "warm water",
+    "marshmallow"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "move": "push",
+    "side": -18
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile"
+    },
+    {
+     "c": "priya",
+     "hide": true
+    },
+    {
+     "c": "wren",
+     "hide": true
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "priya",
+   "text": "No! Wait... what if we ask every door for just one spoonful?",
+   "hl": [
+    "every door",
+    "one spoonful"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "priya",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      0,
+      5.1
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "zed",
+     "hide": true
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.2,
+      5
+     ],
+     "r": 2,
+     "n": 16
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So off they ran, knocking on every door in town.",
+   "hl": [
+    "ran",
+    "knocking"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      -3,
+      9
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "determined",
+     "to": [
+      -3,
+      5.5
+     ]
+    },
+    {
+     "c": "wren",
+     "pos": [
+      0,
+      10
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "happy",
+     "to": [
+      0,
+      5.8
+     ]
+    }
+   ],
+   "set": "nightstreet",
+   "time": "dusk",
+   "mood": "bright",
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.4
+    },
+    {
+     "kind": "step",
+     "at": 0.9
+    },
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "priya",
+   "text": "Knock, knock! Could you spare one spoonful of cocoa, please?",
+   "hl": [
+    "Knock",
+    "spoonful"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      -1.5,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "smile"
+    },
+    {
+     "c": "wren",
+     "hide": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "click",
+     "at": 0.2
+    },
+    {
+     "kind": "click",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Of course! One spoonful, with a pinch of cinnamon on top!",
+   "hl": [
+    "spoonful",
+    "cinnamon"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "baker",
+     "priya"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "priya",
+     "pos": [
+      -1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      1.5,
+      3.5,
+      5.5
+     ],
+     "r": 1.6,
+     "n": 14,
+     "col": [
+      1.0,
+      0.7,
+      0.3
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Here is my spoonful. I love Cocoa Evening!",
+   "hl": [
+    "spoonful",
+    "favorite"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "mayor",
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      1.5,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "priya",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "hide": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -4.4,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "hide": true
+    },
+    {
+     "c": "baker",
+     "hide": true
+    }
+   ],
+   "time": "night",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Door after door, spoonful after spoonful, while the lanterns waited.",
+   "hl": [
+    "Door after door",
+    "lanterns"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "priya",
+     "wren",
+     "baker"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      -3,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "determined",
+     "to": [
+      -1,
+      5.8
+     ]
+    },
+    {
+     "c": "wren",
+     "pos": [
+      -5.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "run",
+     "emo": "happy",
+     "to": [
+      -3.5,
+      6.2
+     ]
+    },
+    {
+     "c": "baker",
+     "pos": [
+      3,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      5.5,
+      6.4
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "hide": true
+    }
+   ],
+   "walk": true,
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "r": 5,
+     "n": 24
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Back at the Cocoa Hut, Priya poured in every spoonful.",
+   "hl": [
+    "poured",
+    "every spoonful"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "priya",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      3,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "hide": true
+    }
+   ],
+   "set": "bank",
+   "time": "night",
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.6
+    },
+    {
+     "kind": "ding",
+     "at": 1.4
+    },
+    {
+     "kind": "ding",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN... the big pot still looked almost empty.",
+   "hl": [
+    "BUT THEN",
+    "empty"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": 8,
+    "shake": {
+     "at": 0.5,
+     "amp": 0.4
+    }
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "wren",
+     "hide": true
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.8,
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "priya",
+   "text": "All that running, and it is only a tiny puddle!",
+   "hl": [
+    "running",
+    "puddle"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": -20
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "narrator",
+   "text": "Then the lanterns lit, and the town came in with empty mugs.",
+   "hl": [
+    "lanterns",
+    "empty mugs"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "baker",
+     "mayor",
+     "priya",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      -1.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "priya",
+     "pos": [
+      1.5,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      7,
+      6.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "hide": true
+    }
+   ],
+   "time": "night",
+   "sfx": [
+    {
+     "kind": "step",
+     "at": 0.3
+    },
+    {
+     "kind": "step",
+     "at": 0.8
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "hana",
+   "text": "I missed your knock. Mine is only a tiny spoonful.",
+   "hl": [
+    "missed",
+    "tiny"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hana",
+    "move": "push",
+    "side": 15
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "hide",
+     "emo": "worry",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "priya",
+     "hide": true
+    },
+    {
+     "c": "wren",
+     "hide": true
+    },
+    {
+     "c": "baker",
+     "hide": true
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "priya",
+   "text": "Every spoonful counts, Hana. Please, add yours in!",
+   "hl": [
+    "counts",
+    "yours"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "hana",
+     "hide": true
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "narrator",
+   "text": "Plink! The tiniest spoonful dropped in, and the pot began to glow!",
+   "hl": [
+    "Plink",
+    "glow"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "hana",
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "shock",
+     "tag": "white",
+     "tag_to": "pink",
+     "tag_at": 0.9,
+     "glow": true,
+     "glow_at": 0.9
+    },
+    {
+     "c": "priya",
+     "hide": true
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.2,
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.3
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 2.5,
+     "a": 0.7
+    },
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3,
+      6
+     ],
+     "b": [
+      0,
+      9,
+      8
+     ],
+     "from_u": 0.3,
+     "to_u": 0.9,
+     "size": 0.9
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 3,
+     "n": 30,
+     "col": [
+      1,
+      0.6,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "It is rising! The cocoa is rising to the very top!",
+   "hl": [
+    "rising",
+    "top"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "baker",
+     "hana",
+     "priya",
+     "wren"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "shock"
+    },
+    {
+     "c": "hana",
+     "pos": [
+      -1.5,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "happy",
+     "glow": true
+    },
+    {
+     "c": "priya",
+     "pos": [
+      1.5,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "shock"
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "shock"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      8,
+      6.5
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "hide": true
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 5,
+     "n": 36,
+     "col": [
+      1,
+      0.6,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "A spoonful from every door. That is the best cocoa ever!",
+   "hl": [
+    "every door",
+    "best"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "baker",
+     "priya"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "priya",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hana",
+     "pos": [
+      -4.4,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.6,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "priya",
+   "text": "Small gifts from many hands can fill a very big pot.",
+   "hl": [
+    "Small gifts",
+    "big pot"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "priya",
+    "move": "push",
+    "side": 12
+   },
+   "actors": [
+    {
+     "c": "priya",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    },
+    {
+     "c": "wren",
+     "hide": true
+    },
+    {
+     "c": "baker",
+     "hide": true
+    },
+    {
+     "c": "hana",
+     "hide": true
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.4,
+      5
+     ],
+     "r": 2,
+     "n": 16
+    }
+   ]
+  },
+  {
+   "who": "hana",
+   "text": "Shh... very soon, everyone will be whispering. Do you know why?",
+   "hl": [
+    "Shh",
+    "whispering"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hana",
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "glow": true
+    },
+    {
+     "c": "priya",
+     "hide": true
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.8
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "TO BE CONTINUED...",
+  "small": "Why is everyone whispering?",
+  "tail_line": "Next: Why Is Everyone Whispering Tonight?",
+  "tail": 2.6
+ }
+}
