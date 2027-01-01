@@ -1,0 +1,1340 @@
+{
+ "id": "ep56_whisper",
+ "title": "Shh! The Whole Town Is Whispering Tonight",
+ "style": "cine",
+ "bpm": 72,
+ "hook": {
+  "text": "SHHH... EVERYONE|IS WHISPERING",
+  "secs": 2.6,
+  "hl": [
+   "SHHH",
+   "WHISPERING"
+  ]
+ },
+ "cast": {
+  "hana": {
+   "name": "Hana",
+   "shirt": [
+    0.7,
+    0.6,
+    0.95
+   ],
+   "pants": [
+    0.35,
+    0.3,
+    0.5
+   ],
+   "hair": [
+    0.12,
+    0.08,
+    0.1
+   ],
+   "hairstyle": "bun",
+   "skin": [
+    0.9,
+    0.72,
+    0.55
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    0.95,
+    0.6,
+    0.75
+   ],
+   "scarf": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "scale": 0.78
+  }
+ },
+ "voices": {
+  "hana": {
+   "voice": "af_jessica",
+   "speed": 0.97,
+   "pitch": 1.22
+  }
+ },
+ "end": {
+  "big": "SHHH... GOODNIGHT",
+  "small": "Sweet dreams, Name Tag Town",
+  "tail_line": "Goodnight, Name Tag Town!",
+  "tail": 2.6
+ },
+ "shots": [
+  {
+   "who": "hana",
+   "text": "Shh... why is the whole town whispering tonight?",
+   "hl": [
+    "Shh",
+    "whispering"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hana",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      3.4,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "pink",
+     "glow": false
+    }
+   ],
+   "set": "bedroom",
+   "time": "dusk",
+   "mood": "calm",
+   "clear": true,
+   "sfx": [
+    {
+     "kind": "wind",
+     "at": 0.1
+    },
+    {
+     "kind": "chime",
+     "at": 1.9,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Tonight was Winter Moon night, and the big round moon was rising.",
+   "hl": [
+    "Winter Moon",
+    "moon"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "hana",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      -1.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile",
+     "tag": "pink",
+     "glow": false
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      5,
+      7.5,
+      11
+     ],
+     "r": 2.5,
+     "n": 20,
+     "col": [
+      0.9,
+      0.95,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Outside, the whole town stood on the snowy green, and everyone was whispering.",
+   "hl": [
+    "snowy green",
+    "whispering"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      -1.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      1.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "hana",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "pink",
+     "glow": false
+    }
+   ],
+   "set": "town",
+   "time": "dusk",
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      7
+     ],
+     "r": 6,
+     "n": 24
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "wind",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "who": "wren",
+   "text": "Psst, Hana! Why is everyone whispering? Nobody will tell me!",
+   "hl": [
+    "Psst",
+    "whispering"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "wren",
+     "hana"
+    ],
+    "move": "push",
+    "side": 8
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "worry"
+    },
+    {
+     "c": "hana",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "pink",
+     "glow": false
+    },
+    {
+     "c": "baker",
+     "hide": true
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    }
+   ]
+  },
+  {
+   "who": "hana",
+   "text": "I only know a little. Grandma said the snow sings, if we are quiet.",
+   "hl": [
+    "snow sings",
+    "quiet"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hana",
+    "move": "push",
+    "side": -14
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "pink",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "hide": true
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 2.6,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Yes! On Winter Moon night, the snow sings for a quiet town.",
+   "hl": [
+    "snow sings",
+    "quiet town"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "mayor",
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      0,
+      5.3
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hana",
+     "hide": true
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.0
+    },
+    {
+     "kind": "chime",
+     "at": 3.0,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Snow can't sing! Whispering is boring. Watch me!",
+   "hl": [
+    "boring",
+    "Watch me"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "zed",
+     "mayor"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      -1.6,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "smile",
+     "tag": "purple",
+     "glow": true
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      1.8,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Zed took a giant, giant breath.",
+   "hl": [
+    "giant",
+    "breath"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "move": "push",
+    "side": 0
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.1
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "determined",
+     "tag": "purple",
+     "glow": true
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.6,
+   "sfx": [
+    {
+     "kind": "gasp",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "HELLO, MOON! CAN YOU HEAR ME?",
+   "hl": [
+    "HELLO",
+    "HEAR"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": "zed",
+    "move": "rise",
+    "shake": {
+     "at": 0.4,
+     "amp": 0.3
+    }
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.1
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "boom",
+     "at": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "flash",
+     "at": 0.4,
+     "a": 0.3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "BUT THEN... the tiny twinkly sound stopped. The snow went silent.",
+   "hl": [
+    "BUT THEN",
+    "silent"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "wren",
+     "baker",
+     "mayor",
+     "zed"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      -1.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      1.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "purple",
+     "glow": false
+    }
+   ],
+   "time": "night",
+   "mood": "tense",
+   "fx": [
+    {
+     "k": "darken"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Oh no. I made the snow stop singing.",
+   "hl": [
+    "made",
+    "stop"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "sad",
+     "tag": "purple",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "hide": true
+    },
+    {
+     "c": "baker",
+     "hide": true
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "who": "wren",
+   "text": "It is okay, Zed. Everyone makes a noise sometimes.",
+   "hl": [
+    "okay",
+    "everyone"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "wren",
+     "zed"
+    ],
+    "move": "static",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "wren",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "worry",
+     "tag": "purple",
+     "glow": false
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "hana",
+   "text": "Come sit by me, Zed. Let's close our eyes and listen together.",
+   "hl": [
+    "sit by me",
+    "listen"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "hana",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      0,
+      5.1
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy",
+     "tag": "pink",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "hide": true
+    },
+    {
+     "c": "zed",
+     "hide": true
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "So Zed sat down, and closed his eyes. It felt very strange to be so quiet.",
+   "hl": [
+    "closed",
+    "quiet"
+   ],
+   "cam": {
+    "shot": "high",
+    "on": [
+     "hana",
+     "zed",
+     "wren"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      -2.0,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "pink",
+     "glow": false
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.0,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "tag": "purple",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "pos": [
+      4.0,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "r": 5,
+     "n": 12
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "I hear... my own heartbeat. And a teeny, tiny tinkle!",
+   "hl": [
+    "heartbeat",
+    "tinkle"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "shock",
+     "tag": "purple",
+     "glow": false
+    },
+    {
+     "c": "hana",
+     "hide": true
+    },
+    {
+     "c": "wren",
+     "hide": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 2.4,
+     "gain": 0.6
+    },
+    {
+     "kind": "chime",
+     "at": 3.0,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "who": "hana",
+   "text": "That is the snow, clearing its throat. Keep listening.",
+   "hl": [
+    "clearing",
+    "listening"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "hana",
+     "zed"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      -1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "pink",
+     "glow": false
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "purple",
+     "glow": false
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 1.2,
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Tink, tink, tinkle! One by one, the snowflakes began to sing.",
+   "hl": [
+    "tinkle",
+    "sing"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      -4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "pink",
+     "glow": false
+    },
+    {
+     "c": "zed",
+     "pos": [
+      -1.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.5,
+      6.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      4.5,
+      6.2
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy"
+    }
+   ],
+   "mood": "magic",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      7
+     ],
+     "r": 7,
+     "n": 50,
+     "col": [
+      0.85,
+      0.95,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 0.9
+    },
+    {
+     "kind": "chime",
+     "at": 1.5
+    },
+    {
+     "kind": "shimmer",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "And high above, the Moon Lantern glowed, soft and silver, for the whole quiet town.",
+   "hl": [
+    "Moon Lantern",
+    "glowed"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "hana",
+     "zed"
+    ],
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "hana",
+     "pos": [
+      -1.6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "power",
+     "emo": "shock",
+     "tag": "pink",
+     "tag_to": "pink",
+     "glow": true,
+     "glow_at": 0.8
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.6,
+      5.6
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "hide": true
+    },
+    {
+     "c": "baker",
+     "hide": true
+    }
+   ],
+   "mood": "magic",
+   "riser": 2.0,
+   "fx": [
+    {
+     "k": "flash",
+     "at": 2.2,
+     "a": 0.6
+    },
+    {
+     "k": "orb",
+     "a": [
+      0,
+      3,
+      6
+     ],
+     "b": [
+      0,
+      11,
+      9
+     ],
+     "from_u": 0.3,
+     "to_u": 0.9,
+     "size": 1.0,
+     "col": [
+      0.85,
+      0.9,
+      1.0
+     ]
+    },
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      4,
+      6
+     ],
+     "r": 4,
+     "n": 36,
+     "col": [
+      0.85,
+      0.92,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "A quiet moment together is a gift we give each other.",
+   "hl": [
+    "quiet moment",
+    "gift"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "mayor",
+     "hana",
+     "zed"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      -3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hana",
+     "pos": [
+      0,
+      5.7
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "pink",
+     "glow": true
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3.0,
+      5.8
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "hide": true
+    },
+    {
+     "c": "baker",
+     "hide": true
+    }
+   ],
+   "mood": "bright",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.6,
+      6
+     ],
+     "r": 3,
+     "n": 18
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Am I whispering? I think I am whispering VERY well!",
+   "hl": [
+    "whispering",
+    "VERY"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "move": "push",
+    "side": 8
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      0,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": false
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    },
+    {
+     "c": "hana",
+     "hide": true
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "baker",
+   "text": "Shhh! Yes, Zed. You are whispering, a teeny bit loudly.",
+   "hl": [
+    "Shhh",
+    "loudly"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "baker",
+     "zed",
+     "wren",
+     "hana"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      -1.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "purple",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "hana",
+     "pos": [
+      4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "pink",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "And the snow sang softly all night long.",
+   "hl": [
+    "snow sang",
+    "softly"
+   ],
+   "cam": {
+    "shot": "establish",
+    "move": "rise"
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "pos": [
+      -4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      -1.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "purple",
+     "glow": false
+    },
+    {
+     "c": "wren",
+     "pos": [
+      1.5,
+      5.9
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile"
+    },
+    {
+     "c": "hana",
+     "pos": [
+      4.5,
+      6.1
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "smile",
+     "tag": "pink",
+     "glow": true
+    }
+   ],
+   "mood": "calm",
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      5,
+      7
+     ],
+     "r": 7,
+     "n": 40,
+     "col": [
+      0.85,
+      0.95,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.4,
+     "gain": 0.6
+    },
+    {
+     "kind": "chime",
+     "at": 1.6,
+     "gain": 0.5
+    }
+   ]
+  }
+ ]
+}
