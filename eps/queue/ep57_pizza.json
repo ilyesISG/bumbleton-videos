@@ -1,0 +1,1827 @@
+{
+ "id": "ep57_pizza",
+ "title": "A Pizza as Big as a Door! Can Bao Carry It Alone?",
+ "style": "cine",
+ "bpm": 86,
+ "hook": {
+  "text": "A PIZZA|AS BIG AS A DOOR",
+  "secs": 2.6,
+  "hl": [
+   "BIG",
+   "DOOR"
+  ]
+ },
+ "cast": {
+  "bao": {
+   "name": "Bao",
+   "shirt": [
+    0.95,
+    0.45,
+    0.25
+   ],
+   "pants": [
+    0.2,
+    0.4,
+    0.45
+   ],
+   "hair": [
+    0.08,
+    0.06,
+    0.07
+   ],
+   "hairstyle": "short",
+   "skin": [
+    0.92,
+    0.74,
+    0.55
+   ],
+   "hat": "cap",
+   "hatcol": [
+    0.95,
+    0.85,
+    0.3
+   ],
+   "scarf": [
+    0.35,
+    0.8,
+    0.5
+   ],
+   "scale": 0.82
+  },
+  "juno": {
+   "name": "Juno",
+   "shirt": [
+    0.15,
+    0.72,
+    0.68
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.45
+   ],
+   "hair": [
+    0.1,
+    0.08,
+    0.08
+   ],
+   "hairstyle": "curly",
+   "skin": [
+    0.78,
+    0.55,
+    0.4
+   ],
+   "hat": "beanie",
+   "hatcol": [
+    1.0,
+    0.55,
+    0.2
+   ],
+   "scarf": [
+    1.0,
+    0.85,
+    0.3
+   ],
+   "scale": 0.96
+  }
+ },
+ "voices": {
+  "bao": {
+   "voice": "af_kore",
+   "speed": 1.02,
+   "pitch": 1.2
+  },
+  "juno": {
+   "voice": "af_nova",
+   "speed": 0.98,
+   "pitch": 1.0
+  }
+ },
+ "shots": [
+  {
+   "who": "bao",
+   "text": "I asked for a big pizza... not a DOOR!",
+   "hl": [
+    "big",
+    "DOOR"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "bao",
+     "baker"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "pos": [
+      -1.5,
+      3.0
+     ],
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "shock",
+     "tag": "white",
+     "glow": false
+    },
+    {
+     "c": "baker",
+     "pos": [
+      3.0,
+      3.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    }
+   ],
+   "set": "bakery",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      1.5,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.75,
+      8.1
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.75,
+      8.1
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -1.5,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.75,
+      5.5
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.75,
+      5.5
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "ding",
+     "at": 0.2
+    },
+    {
+     "kind": "gasp",
+     "at": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.0,
+      6.5
+     ],
+     "r": 3,
+     "n": 14,
+     "col": [
+      1,
+      0.95,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "who": "baker",
+   "text": "Big? This is my biggest pizza ever, and still warm!",
+   "hl": [
+    "biggest",
+    "warm"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "baker",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "baker",
+     "anim": "cheer",
+     "emo": "happy",
+     "yaw": 185
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "Pizza Party starts when the noon bell rings. Only ten minutes to go!",
+   "hl": [
+    "noon bell",
+    "ten minutes"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "bao",
+     "baker"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "anim": "idle",
+     "emo": "worry",
+     "yaw": 180
+    },
+    {
+     "c": "baker",
+     "anim": "idle",
+     "emo": "smile",
+     "yaw": 185
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      1.5,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.75,
+      8.1
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.75,
+      8.1
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -1.5,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.75,
+      5.5
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.75,
+      5.5
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "countdown",
+     "pos": [
+      0,
+      11.2
+     ],
+     "y": 7.0,
+     "text": "10",
+     "w": 5.0,
+     "h": 2.0,
+     "col": [
+      1.0,
+      0.8,
+      0.2
+     ]
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.4
+    },
+    {
+     "kind": "tick",
+     "at": 1.2
+    },
+    {
+     "kind": "tick",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "who": "bao",
+   "text": "I can carry it myself! It's MY pizza!",
+   "hl": [
+    "carry",
+    "MY"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "bao",
+    "move": "push",
+    "side": -12
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "anim": "idle",
+     "emo": "determined",
+     "yaw": 175
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "narrator",
+   "text": "Bao pushed. Bao pulled. The big pizza did not move one crumb.",
+   "hl": [
+    "pushed",
+    "pulled",
+    "crumb"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "bao",
+    "move": "pull",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "pos": [
+      -1.5,
+      3.0
+     ],
+     "to": [
+      -1.0,
+      3.9
+     ],
+     "anim": "walk",
+     "emo": "determined",
+     "yaw": 150
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      1.5,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.75,
+      8.1
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.75,
+      8.1
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -1.5,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.75,
+      5.5
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.75,
+      5.5
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    }
+   ],
+   "walk": true,
+   "sfx": [
+    {
+     "kind": "scratch",
+     "at": 0.4
+    },
+    {
+     "kind": "scratch",
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Need a hand, Bao?",
+   "hl": [
+    "hand"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "move": "push",
+    "side": 18
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.5,
+      3.2
+     ],
+     "yaw": 165,
+     "anim": "idle",
+     "emo": "happy",
+     "look": "bao",
+     "tag": "orange",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "who": "bao",
+   "text": "No, thanks! I ordered it, so I will carry it!",
+   "hl": [
+    "ordered",
+    "carry"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bao",
+    "move": "static",
+    "side": -18
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "pos": [
+      -1.5,
+      3.0
+     ],
+     "yaw": 190,
+     "anim": "idle",
+     "emo": "determined",
+     "look": "juno"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "She pulled once more. Whoosh! Bao landed in a soft pile of flour.",
+   "hl": [
+    "Whoosh",
+    "flour"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "bao",
+     "juno"
+    ],
+    "move": "pull",
+    "shake": {
+     "at": 1.2,
+     "amp": 0.35
+    }
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "yaw": 180,
+     "anim": "sad",
+     "emo": "shock"
+    },
+    {
+     "c": "juno",
+     "yaw": 170,
+     "anim": "shock",
+     "emo": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.7
+    },
+    {
+     "kind": "hit",
+     "at": 1.2
+    },
+    {
+     "kind": "pop",
+     "at": 1.5
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -1.5,
+      1.6,
+      3.0
+     ],
+     "r": 2.4,
+     "n": 28,
+     "col": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "But then came the real problem. A pizza as big as a door cannot fit through a door!",
+   "hl": [
+    "real problem",
+    "cannot fit"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "juno",
+     "bao",
+     "baker"
+    ],
+    "move": "push",
+    "shake": {
+     "at": 2.6,
+     "amp": 0.45
+    }
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "yaw": 180,
+     "anim": "shock",
+     "emo": "worry"
+    },
+    {
+     "c": "juno",
+     "yaw": 170,
+     "anim": "shock",
+     "emo": "worry"
+    },
+    {
+     "c": "baker",
+     "yaw": 190,
+     "anim": "shock",
+     "emo": "worry"
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      1.5,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.75,
+      8.1
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.75,
+      8.1
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -1.5,
+      6.8
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.75,
+      5.5
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.75,
+      5.5
+     ],
+     "y": 0.0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "countdown",
+     "pos": [
+      0,
+      11.2
+     ],
+     "y": 7.0,
+     "text": "05",
+     "w": 5.0,
+     "h": 2.0,
+     "col": [
+      1.0,
+      0.8,
+      0.2
+     ]
+    }
+   ],
+   "mood": "tense",
+   "riser": 1.8,
+   "sfx": [
+    {
+     "kind": "hit",
+     "at": 2.6
+    },
+    {
+     "kind": "tick",
+     "at": 0.4
+    },
+    {
+     "kind": "tick",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Just squish it! Squish, squish, squish!",
+   "hl": [
+    "squish"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "move": "push",
+    "side": -15
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      6.0,
+      3.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy",
+     "tag": "purple",
+     "glow": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "pop",
+     "at": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 1.0
+    },
+    {
+     "kind": "pop",
+     "at": 1.5
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "mayor",
+   "text": "Only five minutes left, Bao! The whole town is hungry!",
+   "hl": [
+    "five minutes",
+    "hungry"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "mayor",
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "mayor",
+     "pos": [
+      9.0,
+      3.4
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "worry",
+     "look": "bao"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.3
+    },
+    {
+     "kind": "tick",
+     "at": 1.1
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "who": "bao",
+   "text": "I can't carry it alone. Will you please help me?",
+   "hl": [
+    "alone",
+    "help"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bao",
+    "move": "push",
+    "side": 8
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "worry",
+     "emo_to": "determined",
+     "emo_at": 1.7
+    }
+   ],
+   "mood": "calm",
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "who": "juno",
+   "text": "Yes! I'm strong, so I will lift the back!",
+   "hl": [
+    "strong",
+    "lift"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "juno",
+    "move": "push",
+    "side": 14
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "yaw": 170,
+     "anim": "cheer",
+     "emo": "happy",
+     "look": "bao"
+    }
+   ],
+   "mood": "bright"
+  },
+  {
+   "who": "mia",
+   "text": "And I'll keep it level, so no cheese slides off!",
+   "hl": [
+    "level",
+    "cheese"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "mia",
+    "move": "push",
+    "side": -16
+   },
+   "actors": [
+    {
+     "c": "mia",
+     "pos": [
+      -7.5,
+      3.2
+     ],
+     "yaw": 175,
+     "anim": "point",
+     "emo": "happy",
+     "tag": "green",
+     "glow": true
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "And I'll do the loud part! Watch out, pizza coming!",
+   "hl": [
+    "loud",
+    "pizza coming"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "zed",
+    "move": "push",
+    "side": 20
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "yaw": 185,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ]
+  },
+  {
+   "who": "bao",
+   "text": "I'm small, so I'll squeeze out first. Tilt it sideways, like a wheel!",
+   "hl": [
+    "small",
+    "sideways",
+    "wheel"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bao",
+    "move": "push",
+    "side": -10
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "yaw": 180,
+     "anim": "point",
+     "emo": "determined"
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -1.5,
+      3.4,
+      3.0
+     ],
+     "r": 1.6,
+     "n": 16,
+     "col": [
+      1,
+      0.9,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They lifted, they tilted, and POP! The giant pizza squeezed out the door!",
+   "hl": [
+    "lifted",
+    "tilted",
+    "POP"
+   ],
+   "cam": {
+    "shot": "low",
+    "on": [
+     "juno",
+     "mia",
+     "zed",
+     "bao"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "determined"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.5,
+      5.5
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "bao",
+     "pos": [
+      4.5,
+      4.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "hide": true
+    },
+    {
+     "c": "mayor",
+     "hide": true
+    }
+   ],
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      -1.5,
+      5.5
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.4,
+      5.5
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.55,
+      7.15
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -2.45,
+      7.15
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -3.4,
+      5.5
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -2.45,
+      3.85
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.55,
+      3.85
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "at": 0.5
+    },
+    {
+     "kind": "pop",
+     "at": 2.4
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      -1.5,
+      5.5,
+      5.5
+     ],
+     "r": 3.5,
+     "n": 24,
+     "col": [
+      1,
+      0.9,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "text": "They marched to the plaza just as the noon bell began to ring!",
+   "hl": [
+    "marched",
+    "noon bell"
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": [
+     "juno",
+     "mia",
+     "zed",
+     "bao"
+    ],
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -4.5,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -1.5,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      1.5,
+      4.8
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "bao",
+     "pos": [
+      4.5,
+      4.2
+     ],
+     "yaw": 180,
+     "anim": "walk",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "set": "plaza",
+   "time": "day",
+   "mood": "bright",
+   "clear": true,
+   "crowd": {
+    "n": 24,
+    "mode": "stream",
+    "focus": [
+     0,
+     9
+    ],
+    "dir": 1
+   },
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      -1.5,
+      4.8
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      0.4,
+      4.8
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.55,
+      6.45
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -2.45,
+      6.45
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -3.4,
+      4.8
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -2.45,
+      3.15
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -0.55,
+      3.15
+     ],
+     "y": 4.6,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.0
+    },
+    {
+     "kind": "chime",
+     "at": 1.7
+    },
+    {
+     "kind": "step",
+     "at": 0.5
+    },
+    {
+     "kind": "step",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "who": "mayor",
+   "text": "Welcome, everyone! Behold the biggest pizza in Name Tag Town!",
+   "hl": [
+    "Welcome",
+    "biggest pizza"
+   ],
+   "cam": {
+    "shot": "crane",
+    "on": [
+     "juno",
+     "mia",
+     "bao",
+     "zed"
+    ],
+    "dir": "up",
+    "sweep": 42,
+    "dist": 9,
+    "h0": 6,
+    "h1": 44,
+    "fov0": 46,
+    "fov1": 54
+   },
+   "actors": [
+    {
+     "c": "juno",
+     "pos": [
+      -6,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mia",
+     "pos": [
+      -3,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "bao",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "zed",
+     "pos": [
+      3,
+      5.2
+     ],
+     "yaw": 180,
+     "anim": "cheer",
+     "emo": "happy"
+    },
+    {
+     "c": "mayor",
+     "pos": [
+      6,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "point",
+     "emo": "happy"
+    },
+    {
+     "c": "baker",
+     "pos": [
+      9,
+      5.4
+     ],
+     "yaw": 180,
+     "anim": "wave",
+     "emo": "happy"
+    }
+   ],
+   "crowd": {
+    "n": 24,
+    "mode": "gather",
+    "focus": [
+     0,
+     9
+    ]
+   },
+   "props": [
+    {
+     "k": "cake",
+     "pos": [
+      0,
+      9.4
+     ],
+     "y": 0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      2.0,
+      9.4
+     ],
+     "y": 0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      1.0,
+      11.13
+     ],
+     "y": 0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -1.0,
+      11.13
+     ],
+     "y": 0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -2.0,
+      9.4
+     ],
+     "y": 0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      -1.0,
+      7.67
+     ],
+     "y": 0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    },
+    {
+     "k": "cake",
+     "pos": [
+      1.0,
+      7.67
+     ],
+     "y": 0,
+     "frosting": [
+      1.0,
+      0.74,
+      0.22
+     ]
+    }
+   ],
+   "mood": "magic",
+   "sfx": [
+    {
+     "kind": "shimmer",
+     "at": 0.3
+    },
+    {
+     "kind": "chime",
+     "at": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "k": "sparkle",
+     "at": [
+      0,
+      3.0,
+      9.4
+     ],
+     "r": 6,
+     "n": 40,
+     "col": [
+      1,
+      0.9,
+      0.5
+     ]
+    },
+    {
+     "k": "flash",
+     "at": 0.35,
+     "a": 0.35
+    }
+   ]
+  },
+  {
+   "who": "bao",
+   "text": "I thought I had to do it alone. But big jobs need big friends!",
+   "hl": [
+    "alone",
+    "big friends"
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "bao",
+    "move": "push",
+    "side": 10
+   },
+   "actors": [
+    {
+     "c": "bao",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 180,
+     "anim": "idle",
+     "emo": "happy",
+     "tag": "white",
+     "glow": false
+    }
+   ],
+   "address": "cam",
+   "mood": "calm",
+   "crowd": {
+    "n": 24,
+    "mode": "cheer",
+    "focus": [
+     0,
+     9
+    ]
+   },
+   "sfx": [
+    {
+     "kind": "chime",
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "who": "zed",
+   "text": "Knock, knock! Who's there? A pizza as big as a door!",
+   "hl": [
+    "Knock",
+    "door"
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": [
+     "zed",
+     "bao"
+    ],
+    "move": "pull"
+   },
+   "actors": [
+    {
+     "c": "zed",
+     "pos": [
+      3,
+      5.2
+     ],
+     "yaw": 185,
+     "anim": "point",
+     "emo": "happy",
+     "look": "cam"
+    },
+    {
+     "c": "bao",
+     "pos": [
+      0,
+      5.0
+     ],
+     "yaw": 175,
+     "anim": "cheer",
+     "emo": "happy"
+    }
+   ],
+   "mood": "bright",
+   "sfx": [
+    {
+     "kind": "click",
+     "at": 0.3
+    },
+    {
+     "kind": "click",
+     "at": 0.8
+    },
+    {
+     "kind": "pop",
+     "at": 3.6
+    }
+   ]
+  }
+ ],
+ "end": {
+  "big": "ASK FOR HELP",
+  "small": "Every friend's strength helps a big job fit through a small door.",
+  "tail_line": "What would YOU put on a door-sized pizza?",
+  "tail": 2.6
+ }
+}
