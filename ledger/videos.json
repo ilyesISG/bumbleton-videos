@@ -601,5 +601,20 @@
   "hook_type": "question in a quiet opening (Shh... why is the whole town whispering?) from Hana at the moonlit bedroom window",
   "setting": "bedroom (dusk, moon in window) > town green (dusk > night); no bank/nightstreet/plaza/hall/bakery",
   "next": "No promised teaser. Free choice next; prefer a stand-alone, brighter daytime story with a different lead than Hana and a set other than bedroom/town (e.g. hall, plaza, bakery, bank), and a title form not using 'Shh!', 'Why is', 'CLINK' or a countdown. Scout 01-01 evening ideas available: 'SPLASH! Puddle Problem' (funny mishap), 'Mr. Otto Lost His Voice' (helper), 'Seven Days, One Seed' (patience), 'Lulu's Kazoo' (contest), 'Who Broke the Snow Globe' (mystery; avoid snow globe repeat from ep52/53)"
+ },
+ {
+  "code": "ep57_pizza",
+  "title": "A Pizza as Big as a Door! Can Bao Carry It Alone? #Shorts",
+  "style": "cine",
+  "release": "https://github.com/ilyesISG/bumbleton-videos/releases/download/ep57_pizza/ep57_pizza.mp4",
+  "vidiq_post_id": "97d38392-2116-4a46-b839-557454374a6d",
+  "revision": "65b111fb-fdb0511e",
+  "planned_publish": "2027-01-10T17:00:00+01:00",
+  "status": "DRAFT_SAVED_PRIVATE",
+  "archetype": "team puzzle + ticking clock (Scout 01-02 idea #3 'A Pizza as Big as a Door', reworked): Bao wants to carry the door-sized pizza alone and refuses Juno's offer, flops in the flour, then finds it cannot fit through the door; she chooses to ask for help, each friend brings a strength (Juno lifts, Mia keeps it level, Zed is the loud lookout, tiny Bao squeezes out first and calls the tilt) and they reach the plaza as the noon bell rings; moral: ask for help, every friend's strength fits a big job through a small door. Stand-alone, no teaser; no tag-glow ending (Bao's tag stays plain)",
+  "setting": "bakery (day) > plaza (day); props: giant pizza from cake props, 10/05 minute countdown board; first episode with all-daytime, no bedroom/bank/nightstreet/town/hall",
+  "hook": "A PIZZA AS BIG AS A DOOR; Bao is the lead (new), Juno back, Baker/Mayor/Mia/Zed back; opens mid-problem on the already-baked giant pizza; twist at ~40% (BUT THEN the pizza cannot fit through the door), choice to ask for help ~55%, crane-shot plaza reveal ~85% with a gathering crowd; warm resolution + knock-knock joke (Zed), tail asks 'What would YOU put on a door-sized pizza?'; validator est. 93 s, vidIQ import 72.5 s",
+  "hook_type": "surprising statement + visual gag (a pizza as big as a door) and a character mistake (Bao asked for 'big', got 'biggest') in the first shot, with a visible minute countdown clock",
+  "next": "Open slot: no promised teaser. Rotate away from team puzzle and from bakery/plaza/daytime; try bedroom/hall/bank/nightstreet or town at bluehour/night, a lead other than Bao, a friendship repair (Scout 01-02 idea #4 'CRASH! Nia's Block Tower Fell', bank set as the Block Corner > plaza) or back-to-school tale (idea #1 'Ravi's Show-and-Tell Box Is Empty', hall), a sound-first hook, and a title shape that is not 'X! Can Y?'; make the next episode shorter (~60 s) or drop the twist for variety"
  }
 ]
